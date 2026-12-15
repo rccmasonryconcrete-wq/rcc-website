@@ -1,0 +1,279 @@
+import { Phone, CheckCircle2, AlertTriangle, Hammer, ShieldAlert, Zap, Building2, ChevronDown, Heart } from "lucide-react";
+import { QUOTE_FORM_URL } from "@/lib/quoteForm";
+import { useState } from "react";
+import { Button } from "@/components/ui/button";
+import { Link } from "wouter";
+import SEO from "@/components/SEO";
+import Footer from "@/components/Footer";
+import ProudlyServingSection from "@/components/ProudlyServingSection";
+import { getReviewsByService } from "@/data/reviewData";
+
+import logoImage from "@assets/rcc-logo_1772650162043.webp";
+import { assistedLivingMasonryFaqItems as faqItems } from "@/data/faqData";
+
+export default function AssistedLivingMasonry() {
+  const [expandedFaq, setExpandedFaq] = useState<number | null>(null);
+
+  return (
+    <div className="min-h-screen bg-concrete-pattern font-sans text-foreground">
+      <SEO
+        title="Assisted Living Masonry Contractor | McHenry County, IL"
+        description="Specialized masonry contractor for assisted living facilities in McHenry & Lake County, IL. Tuckpointing, brick restoration & structural repair with minimal disruption. Call (224) 441-5284."
+        canonical="/assisted-living-masonry-contractor"
+        faqItems={faqItems}
+        serviceSchema={{ name: "Assisted Living Masonry Services", description: "Specialized masonry contractor for assisted living and senior care facilities providing tuckpointing repair, brick restoration, chimney repair, and structural masonry repair in McHenry and Lake County, Illinois.", url: "/assisted-living-masonry-contractor" }}
+        reviews={getReviewsByService("Masonry Services")}
+      />
+
+      <section className="relative pt-20 pb-32 md:pt-32 md:pb-40 overflow-hidden">
+        <div className="absolute inset-0 z-0">
+          <img src="/images/brick_veneer_1.webp" alt="Assisted living facility masonry repair and restoration in Grayslake IL" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
+          <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/70 to-transparent"></div>
+        </div>
+        <div className="container mx-auto px-4 md:px-6 relative z-20">
+          <div className="max-w-3xl">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/90 text-white text-sm font-bold mb-6 tracking-wide shadow-lg">
+              <Heart className="h-4 w-4" />
+              Care Facility Specialists
+            </div>
+            <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
+              Assisted Living <span className="text-primary">Masonry Contractor</span>
+            </h1>
+            <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
+              Specialized masonry services for assisted living facilities, nursing homes, and senior care buildings. Tuckpointing repair, brick restoration, and structural masonry repair performed with minimal disruption to residents and staff.
+            </p>
+            <div className="flex flex-col sm:flex-row gap-4">
+              <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-bold text-lg px-8 h-14 shadow-xl" asChild>
+                <a href="tel:224-441-5284" data-testid="btn-hero-call">
+                  <Phone className="mr-2 h-5 w-5" />
+                  Call (224) 441-5284 Now
+                </a>
+              </Button>
+              <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 text-white border-white/30 backdrop-blur font-bold text-lg px-8 h-14" asChild>
+                <a href="#why-specialist" data-testid="btn-hero-learn">
+                  Why a Care Facility Specialist?
+                </a>
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="why-specialist" className="py-20 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative rounded-xl overflow-hidden shadow-2xl group">
+              <div className="absolute inset-0 border-4 border-primary/20 z-10 rounded-xl pointer-events-none group-hover:border-primary/40 transition-colors"></div>
+              <img src="/images/brick_veneer_2.webp" alt="Brick veneer repair on senior living facility in Mundelein IL" className="w-full aspect-4/3 object-cover" loading="lazy" decoding="async" width="600" height="450" />
+              <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6 z-10">
+                <p className="text-white font-medium">Expert brick restoration performed safely at occupied care facilities</p>
+              </div>
+            </div>
+            <div>
+              <h2 className="text-3xl md:text-4xl font-black text-foreground mb-6">
+                Why Care Facilities Need a Masonry Specialist
+              </h2>
+              <p className="text-lg text-slate-600 mb-6 leading-relaxed">
+                Assisted living facilities present unique challenges that general masonry contractors aren't equipped to handle. Residents with mobility limitations need clear, safe pathways at all times. Noise and dust must be carefully managed around vulnerable populations. Life Safety Code and ADA compliance requirements add complexity that requires experience.
+              </p>
+              <p className="text-lg text-slate-600 mb-8 leading-relaxed">
+                RCC has extensive experience performing brickwork repairs, tuckpointing repair, and structural masonry repair at occupied care facilities across McHenry and Lake County. We work around your residents' schedules and your facility's operational needs — not the other way around.
+              </p>
+              <div className="bg-slate-50 border-l-4 border-primary p-6 rounded-r-lg">
+                <h3 className="font-bold text-xl mb-4 flex items-center gap-2 text-primary">
+                  <Heart className="h-5 w-5" />
+                  Our Care Facility Services:
+                </h3>
+                <ul className="space-y-3">
+                  {[
+                    "Tuckpointing repair on exterior brick walls and entryways",
+                    "Brick restoration and replacement on facades and common areas",
+                    "Lintel repair above windows and doorways",
+                    "Chimney repair and rebuilding",
+                    "ADA-compliant walkway and ramp masonry",
+                    "Masonry waterproofing to prevent interior moisture issues",
+                    "Emergency structural masonry repair for safety hazards"
+                  ].map((item, i) => (
+                    <li key={i} className="flex items-start gap-3">
+                      <div className="mt-1 bg-primary/10 p-1 rounded-full text-primary shrink-0">
+                        <Zap className="h-3 w-3" />
+                      </div>
+                      <span className="font-medium text-slate-700">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white relative">
+        <div className="absolute inset-0 opacity-5 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-primary via-transparent to-transparent"></div>
+        <div className="container mx-auto px-4 md:px-6 relative z-10">
+          <div className="text-center max-w-3xl mx-auto mb-16">
+            <h2 className="text-3xl md:text-5xl font-black mb-6 text-primary">Our Care Facility Approach</h2>
+            <p className="text-xl text-slate-600">
+              We've developed a specialized process for masonry work at assisted living and care facilities that prioritizes resident safety, comfort, and facility operations.
+            </p>
+          </div>
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                title: "1. Facility Coordination",
+                desc: "We meet with facility management to understand resident schedules, sensitive areas, emergency access requirements, and operational priorities. We develop a work plan that minimizes disruption and maintains safety at all times.",
+                icon: Hammer
+              },
+              {
+                title: "2. Safe Execution",
+                desc: "Protective barriers separate work zones from resident areas. Dust containment systems keep air quality safe. We schedule loud work during appropriate hours and maintain clear accessible pathways throughout the project.",
+                icon: ShieldAlert
+              },
+              {
+                title: "3. Clean Completion",
+                desc: "We clean work areas daily — no debris left overnight near resident pathways. Final inspection includes facility staff walkthrough. We provide documentation of all repairs for facility maintenance records and compliance files.",
+                icon: CheckCircle2
+              }
+            ].map((step, i) => (
+              <div key={i} className="bg-primary text-primary-foreground border border-primary-foreground/10 p-8 rounded-2xl relative overflow-hidden group hover:bg-primary/95 transition-colors shadow-lg">
+                <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:scale-110 transition-transform">
+                  <step.icon className="w-32 h-32" />
+                </div>
+                <div className="bg-white text-primary w-12 h-12 rounded-full flex items-center justify-center mb-6 relative z-10 font-black text-xl shadow-sm">
+                  {i + 1}
+                </div>
+                <h3 className="text-2xl font-bold mb-4 relative z-10">{step.title}</h3>
+                <p className="text-primary-foreground/90 leading-relaxed relative z-10">{step.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-slate-50">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4 font-heading text-center">Common Issues at Care Facilities</h2>
+          <p className="text-lg text-slate-600 text-center mb-12 max-w-2xl mx-auto">Problems we solve for assisted living and senior care buildings.</p>
+          <div className="grid md:grid-cols-2 gap-6">
+            {[
+              { issue: "Crumbling Entryway Brick", detail: "High-traffic entryways deteriorate faster. We restore brick and mortar to maintain a welcoming, safe entrance for residents, families, and staff." },
+              { issue: "Water Infiltration", detail: "Deteriorated mortar joints allow water into walls, causing interior damage and mold risk — serious concerns in care facilities. We seal every joint properly." },
+              { issue: "Trip Hazards on Walkways", detail: "Shifted or deteriorated brick walkways create dangerous trip hazards for residents with mobility challenges. We repair and level masonry walkways to safe, ADA-compliant standards." },
+              { issue: "Chimney Deterioration", detail: "Many older care facilities have masonry chimneys that require tuckpointing, crown repair, or cap installation to prevent water damage and safety hazards." },
+              { issue: "Failed Lintels", detail: "Steel lintels above windows and doors corrode and fail, causing visible cracking and potential brick displacement. We replace failed lintels and rebuild the brickwork above." },
+              { issue: "Settlement & Structural Cracks", detail: "Foundation settlement causes diagonal cracks in masonry structures. We assess the severity, perform structural masonry repair, and stabilize affected areas." }
+            ].map((item, i) => (
+              <div key={i} className="flex gap-4 p-6 bg-white rounded-xl border border-slate-200 shadow-sm">
+                <div className="w-2 bg-primary rounded-full shrink-0"></div>
+                <div>
+                  <h3 className="font-bold text-slate-900 mb-1">{item.issue}</h3>
+                  <p className="text-slate-600 text-sm leading-relaxed">{item.detail}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <ProudlyServingSection serviceName="Assisted Living Masonry" />
+
+      <section className="py-24 bg-primary relative overflow-hidden">
+        <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>
+        <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
+          <h2 className="text-4xl md:text-5xl font-black text-white mb-6 drop-shadow-md">
+            Protect Your Facility & Your Residents.
+          </h2>
+          <p className="text-xl text-primary-foreground/90 mb-10 max-w-2xl mx-auto font-medium">
+            Deteriorating masonry at a care facility is more than a cosmetic problem — it's a safety concern. Let RCC restore your building with the care and professionalism your residents deserve.
+          </p>
+          <div className="flex flex-col sm:flex-row gap-6 justify-center items-center">
+            <Button size="lg" className="bg-white text-primary hover:bg-slate-100 font-black text-xl px-10 h-16 shadow-xl w-full sm:w-auto" asChild>
+              <a href="tel:224-441-5284" data-testid="btn-footer-call">
+                <Phone className="mr-3 h-6 w-6" />
+                Call (224) 441-5284
+              </a>
+            </Button>
+            <span className="text-white/80 font-bold uppercase tracking-widest text-sm">OR</span>
+            <div className="text-white text-lg font-medium text-left">
+              Based in <strong className="font-black">Lakemoor, IL</strong><br />
+              RCC Masonry & Concrete
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-20 bg-white">
+        <div className="container mx-auto px-4 md:px-6 max-w-3xl">
+          <div className="text-center mb-16">
+            <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4 font-heading">Frequently Asked Questions</h2>
+            <p className="text-lg text-slate-600">Common questions about masonry work at assisted living facilities.</p>
+          </div>
+          <div className="space-y-4">
+            {faqItems.map((item, i) => (
+              <div key={i} className="border border-slate-200 rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                <button
+                  onClick={() => setExpandedFaq(expandedFaq === i ? null : i)}
+                  className="w-full px-6 py-4 text-left flex items-center justify-between bg-white hover:bg-slate-50 transition-colors"
+                  data-testid={`btn-faq-toggle-${i}`}
+                >
+                  <h3 className="font-bold text-slate-900 text-lg">{item.question}</h3>
+                  <ChevronDown className={`h-6 w-6 text-primary shrink-0 transition-transform ${expandedFaq === i ? "rotate-180" : ""}`} />
+                </button>
+                {expandedFaq === i && (
+                  <div className="px-6 py-4 bg-slate-50 border-t border-slate-200">
+                    <p className="text-slate-700 leading-relaxed">{item.answer}</p>
+                  </div>
+                )}
+              </div>
+            ))}
+          </div>
+          <div className="mt-12 p-8 bg-primary/10 border border-primary/20 rounded-xl text-center">
+            <h3 className="text-xl font-bold text-foreground mb-3">Still Have Questions?</h3>
+            <p className="text-slate-600 mb-6">Contact us directly — we're happy to discuss your care facility's masonry needs.</p>
+            <Button className="bg-primary hover:bg-primary/90 text-white font-bold px-8 h-12" asChild>
+              <a href="tel:224-441-5284" data-testid="btn-faq-call">
+                <Phone className="mr-2 h-5 w-5" />
+                Call (224) 441-5284
+              </a>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      <section className="py-16 bg-slate-100 border-t border-slate-200">
+        <div className="container mx-auto px-4 md:px-6 max-w-5xl">
+          <h2 className="text-2xl font-black text-slate-900 mb-8 font-heading text-center">Explore Our Services</h2>
+          <div className="grid md:grid-cols-3 gap-8">
+            <div>
+              <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Commercial Masonry</h3>
+              <ul className="space-y-2">
+                <li><Link href="/commercial-masonry-contractor" className="text-slate-600 hover:text-primary transition-colors">Commercial Masonry Contractor</Link></li>
+                <li><Link href="/apartment-building-masonry-repair" className="text-slate-600 hover:text-primary transition-colors">Apartment Building Masonry Repair</Link></li>
+                <li><Link href="/brick-building-repair" className="text-slate-600 hover:text-primary transition-colors">Brick Building Repair</Link></li>
+                <li><Link href="/tuckpointing-contractor" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
+                <li><Link href="/masonry-services" className="text-slate-600 hover:text-primary transition-colors">All Masonry Services</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Service Areas</h3>
+              <ul className="space-y-2">
+                <li><Link href="/service-area/crystal-lake" className="text-slate-600 hover:text-primary transition-colors">Masonry in Crystal Lake, IL</Link></li>
+                <li><Link href="/service-area/grayslake" className="text-slate-600 hover:text-primary transition-colors">Masonry in Grayslake, IL</Link></li>
+              </ul>
+            </div>
+            <div>
+              <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Get Started</h3>
+              <ul className="space-y-2">
+                <li><a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-slate-600 hover:text-primary transition-colors">Get a Free Estimate</a></li>
+                <li><Link href="/" className="text-slate-600 hover:text-primary transition-colors">RCC Masonry & Concrete Home</Link></li>
+                <li><Link href="/testimonials" className="text-slate-600 hover:text-primary transition-colors">Read Customer Reviews</Link></li>
+                <li><Link href="/projects" className="text-slate-600 hover:text-primary transition-colors">View Our Project Portfolio</Link></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+      <Footer />
+    </div>
+  );
+}

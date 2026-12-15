@@ -1,0 +1,50 @@
+name: Build and publish website
+
+# Runs on every change pushed to main (from GitHub, GitHub Desktop, or Claude),
+# and can also be started by hand from the Actions tab ("Run workflow").
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Only one publish at a time; a newer push replaces a queued older one.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      # Builds the React site, then renders every page in the sitemap to its
+      # own HTML file with its SEO tags, plus the old-URL redirect pages.
+      - run: npm run build:static
+        env:
+          # Optional: set a repository variable GA4_MEASUREMENT_ID (G-XXXX)
+          # under Settings -> Secrets and variables -> Actions -> Variables.
+          GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
