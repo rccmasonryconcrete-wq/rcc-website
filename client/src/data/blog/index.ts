@@ -5,12 +5,14 @@ import { concreteBlogMeta } from "@/data/blog/concreteBlog.meta";
 import { howToCaseStudyMeta } from "@/data/blog/howToCaseStudy.meta";
 import { questionBlogMeta } from "@/data/blog/questionBlog.meta";
 import { concreteFactsMeta } from "@/data/blog/concreteFacts.meta";
+import { autoBlogMeta } from "@/data/blog/autoBlog.meta";
 
 export type { BlogArticleMeta, ArticleBody, BlogArticleFull, FaqItem } from "@/data/blog/types";
 
 // Retired near-me posts stay in the data files (for history) but are hidden
 // everywhere; their URLs 301 via shared/redirects.ts.
 export const blogMeta: BlogArticleMeta[] = [
+  ...autoBlogMeta,
   ...existingMeta,
   ...concreteBlogMeta.filter((m) => !isRetiredBlogSlug(m.slug)),
   ...howToCaseStudyMeta,
@@ -18,9 +20,10 @@ export const blogMeta: BlogArticleMeta[] = [
   ...concreteFactsMeta,
 ];
 
-type Group = "existing" | "concreteBlog" | "howToCaseStudy" | "questionBlog" | "concreteFacts";
+type Group = "autoBlog" | "existing" | "concreteBlog" | "howToCaseStudy" | "questionBlog" | "concreteFacts";
 
 const groupLoaders: Record<Group, () => Promise<Record<string, ArticleBody>>> = {
+  autoBlog: () => import("@/data/blog/autoBlog.content").then((m) => m.autoBlogContent),
   existing: () => import("@/data/blog/existing.content").then((m) => m.existingContent),
   concreteBlog: () => import("@/data/blog/concreteBlog.content").then((m) => m.concreteBlogContent),
   howToCaseStudy: () => import("@/data/blog/howToCaseStudy.content").then((m) => m.howToCaseStudyContent),
@@ -29,6 +32,7 @@ const groupLoaders: Record<Group, () => Promise<Record<string, ArticleBody>>> = 
 };
 
 const slugToGroup: Record<string, Group> = {};
+for (const m of autoBlogMeta) slugToGroup[m.slug] = "autoBlog";
 for (const m of existingMeta) slugToGroup[m.slug] = "existing";
 for (const m of concreteBlogMeta) slugToGroup[m.slug] = "concreteBlog";
 for (const m of howToCaseStudyMeta) slugToGroup[m.slug] = "howToCaseStudy";
