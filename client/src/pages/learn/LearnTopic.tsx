@@ -52,7 +52,7 @@ export default function LearnTopic() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {articles.map((a) => (
             <Link key={a.slug} href={`/blog/${a.slug}`} className="group flex flex-col rounded-2xl border border-slate-200 overflow-hidden bg-white hover:shadow-lg hover:border-primary/40 transition-all">
-              {a.heroImage && <img src={a.heroImage} alt="" loading="lazy" decoding="async" width={400} height={225} className="w-full aspect-video object-cover" />}
+              {a.heroImage && <img src={a.heroImage} alt={a.title} loading="lazy" decoding="async" width={400} height={225} className="w-full aspect-video object-cover" />}
               <div className="p-5 flex flex-col flex-1">
                 <h3 className="font-bold text-slate-900 leading-snug group-hover:text-primary">{a.title}</h3>
                 <p className="text-sm text-slate-600 mt-2 flex-1 line-clamp-3">{a.excerpt}</p>

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
 import { type ReviewItem, getReviewSchema, AGGREGATE_RATING } from "@/data/reviewData";
 
@@ -48,6 +49,18 @@ interface SEOProps {
   localBusiness?: LocalBusinessSchemaProps;
   brandSuffix?: string;
 }
+
+// The prerendered HTML carries a description written by server/meta.ts for the
+// URL the visitor landed on. Capture it before React mounts so that, on that
+// first page, Helmet re-emits the SAME text instead of adding a second,
+// different description tag (crawlers that run JS would otherwise see two).
+const normalizePath = (p: string) => p.replace(/\/$/, "") || "/";
+const ssrDescription: { path: string; text: string } | null = (() => {
+  if (typeof document === "undefined") return null;
+  const tag = document.querySelector('meta[name="description"][data-ssr]');
+  const text = tag?.getAttribute("content") ?? "";
+  return text ? { path: normalizePath(window.location.pathname), text } : null;
+})();
 
 export default function SEO({ 
   title, 
@@ -280,14 +293,31 @@ export default function SEO({
   // crawlers that execute JS). Helmet replaces existing tags by attribute,
   // so this does not produce duplicates on the client either.
   const isBrowser = typeof window !== "undefined";
+  const onLandingPage = isBrowser && ssrDescription?.path === normalizePath(window.location.pathname);
+  const effectiveDescription = onLandingPage && ssrDescription ? ssrDescription.text : description;
   const resolvedOgTitle = ogTitle ?? fullTitle;
-  const resolvedOgDescription = ogDescription ?? description;
+  const resolvedOgDescription = ogDescription ?? effectiveDescription;
+
+  // Helmet usually adds its own tags beside the prerendered ones (sometimes
+  // React reuses the prerendered tag instead). Remove a prerendered tag only
+  // when a second tag of the same kind exists, so exactly one always remains.
+  useEffect(() => {
+    const dedupe = () => {
+      for (const sel of ['meta[name="description"]', 'meta[property="og:description"]', 'meta[name="twitter:description"]']) {
+        const tags = Array.from(document.querySelectorAll(sel));
+        if (tags.length > 1) tags.filter((t) => t.hasAttribute("data-ssr")).forEach((t) => t.remove());
+      }
+    };
+    dedupe();
+    const timer = window.setTimeout(dedupe, 500);
+    return () => window.clearTimeout(timer);
+  }, [effectiveDescription]);
   const resolvedOgImage = ogImage ?? `${siteUrl}/images/og-default.jpg`;
 
   return (
     <Helmet>
       {isBrowser && <title>{fullTitle}</title>}
-      {isBrowser && <meta name="description" content={description} />}
+      {isBrowser && <meta name="description" content={effectiveDescription} />}
       {isBrowser && <link rel="canonical" href={fullCanonical} />}
       {isBrowser && <meta property="og:title" content={resolvedOgTitle} />}
       {isBrowser && <meta property="og:description" content={resolvedOgDescription} />}
