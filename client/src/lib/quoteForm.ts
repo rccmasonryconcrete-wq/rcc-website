@@ -1,4 +1,4 @@
-export const QUOTE_FORM_URL = "https://rcccrm.com/intake/3";
+export const QUOTE_FORM_URL = "https://rcccrm.com/intake/1";
 
 /**
  * Fire-and-forget log of a "Request a Quote" CTA click to the backend.
