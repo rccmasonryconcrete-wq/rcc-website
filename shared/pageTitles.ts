@@ -2,6 +2,7 @@
 // Used by server/meta.ts so SSR <title> matches the client-side title for the same page.
 
 export const blogTitles: Record<string, string> = {
+  "what-are-weep-holes-in-brick-walls": "What Are Weep Holes in Brick? | RCC Masonry & Concrete",
   "cost-of-tuckpointing": "Tuckpointing Cost Guide 2026",
   "how-to-find-brick-repair-contractors": "Find Brick Repair Contractors",
   "concrete-driveway-repair-guide": "Concrete Driveway Repair Guide",

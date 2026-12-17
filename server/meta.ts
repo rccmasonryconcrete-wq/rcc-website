@@ -800,6 +800,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "what-are-weep-holes-in-brick-walls": {
+    title: "What Are Weep Holes in Brick Walls?",
+    description: "Small gaps near the base of a brick wall are weep holes. They let water drain out from behind the brick. Why they matter and why you should never fill them.",
+    datePublished: "2026-12-17",
+  },
   "lime-mortar-vs-portland-cement-historic-brick": {
     title: "Lime Mortar vs Portland Cement for Historic Brick",
     description: "Portland cement mortar damages pre-1920s brick. Why lime mortar matters for historic homes, how to spot cement damage, and how repointing saves brick.",
