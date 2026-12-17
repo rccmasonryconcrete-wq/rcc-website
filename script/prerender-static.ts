@@ -38,7 +38,7 @@ async function page(url: string) {
 }
 function redirectHtml(to: string) {
   const abs = SITE + to;
-  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="${abs}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)}+location.search+location.hash)</script></head><body><a href="${to}">Continue to ${abs}</a></body></html>`;
+  return `<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Redirecting…</title><link rel="canonical" href="${abs}"><meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)}+location.search+location.hash)</script></head><body><a href="${to}">Continue to ${abs}</a></body></html>`;
 }
 
 const sitemap = buildSitemap();
