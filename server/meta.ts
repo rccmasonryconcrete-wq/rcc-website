@@ -682,7 +682,7 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
         },
         priceRange: "$$",
         aggregateRating: aggregateRatingSchema,
-        review: reviews.map(getReviewSchema),
+        ...(reviews.length > 0 ? { review: reviews.map(getReviewSchema) } : {}),
       },
       makeBreadcrumb("Testimonials", "/testimonials"),
     ],

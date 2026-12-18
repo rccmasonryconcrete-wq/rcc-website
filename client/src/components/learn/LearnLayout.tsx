@@ -33,7 +33,6 @@ export function ToolCard({ tool }: { tool: LearnTool }) {
       className="group flex flex-col p-6 bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-lg hover:border-primary/40 transition-all"
       data-testid={`card-learn-${tool.slug}`}
     >
-      <span className="text-4xl mb-3" aria-hidden="true">{tool.emoji}</span>
       <span className="font-black text-lg text-slate-900 font-heading group-hover:text-primary transition-colors">{tool.name}</span>
       <span className="text-slate-600 text-sm mt-1 flex-1">{tool.tagline}</span>
       <span className="mt-4 inline-flex items-center gap-1 text-primary font-bold text-sm">
@@ -63,7 +62,7 @@ export default function LearnLayout({ tool, intro, children }: { tool: LearnTool
             <GraduationCap className="h-4 w-4" /> Interactive guide · {tool.minutes}
           </div>
           <h1 className="text-3xl md:text-5xl font-black text-slate-900 font-heading leading-tight mb-4">
-            <span aria-hidden="true">{tool.emoji} </span>{tool.name}
+            {tool.name}
           </h1>
           <div className="text-lg text-slate-600 max-w-3xl">{intro}</div>
         </div>

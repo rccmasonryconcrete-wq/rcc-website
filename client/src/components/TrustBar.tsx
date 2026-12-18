@@ -2,7 +2,7 @@ import { Users, Briefcase, Award, Star } from "lucide-react";
 import { AGGREGATE_RATING } from "@shared/reviews";
 
 const stats = [
-  { icon: Star, value: `${AGGREGATE_RATING.ratingValue.toFixed(1)}★`, label: `Google Rating (${AGGREGATE_RATING.reviewCount} reviews)` },
+  { icon: Star, value: `${AGGREGATE_RATING.ratingValue.toFixed(1)}`, label: `Google Rating (${AGGREGATE_RATING.reviewCount} reviews)` },
   { icon: Briefcase, value: "500+", label: "Projects Completed" },
   { icon: Users, value: "350+", label: "Customers Served" },
   { icon: Award, value: "15+", label: "Years of Field Experience" },

@@ -91,7 +91,7 @@ export default function About() {
               </h3>
               <ul className="space-y-4">
                 {[
-                  "Founded in 2016 in Lakemoor, IL",
+                  "Founded in 2020 in Lakemoor, IL",
                   "Family-owned and operated",
                   "15+ years combined masonry experience",
                   "500+ projects completed across Northern IL",
@@ -216,6 +216,7 @@ export default function About() {
         </div>
       </section>
 
+      {displayReviews.length > 0 && (
       <section className="py-20 bg-slate-50 border-y border-slate-200">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
           <div className="text-center mb-16">
@@ -247,6 +248,7 @@ export default function About() {
           </div>
         </div>
       </section>
+      )}
 
       <section className="py-24 bg-primary relative overflow-hidden">
         <div className="absolute inset-0 opacity-20" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '32px 32px' }}></div>

@@ -463,7 +463,7 @@ export const existingContent: Record<string, ArticleBody> = {
         </p>
         <div className="grid md:grid-cols-2 gap-6 mb-6">
           <div className="bg-green-50 rounded-xl p-6 border border-green-200">
-            <h4 className="font-bold text-green-800 mb-3">✓ Repair When:</h4>
+            <h4 className="font-bold text-green-800 mb-3">Repair When:</h4>
             <ul className="space-y-2 text-slate-600 text-sm">
               <li>• Damage is isolated to one area or section</li>
               <li>• Cracks are narrow (under ½ inch) and limited</li>
@@ -474,7 +474,7 @@ export const existingContent: Record<string, ArticleBody> = {
             </ul>
           </div>
           <div className="bg-red-50 rounded-xl p-6 border border-red-200">
-            <h4 className="font-bold text-red-800 mb-3">✗ Replace When:</h4>
+            <h4 className="font-bold text-red-800 mb-3">Replace When:</h4>
             <ul className="space-y-2 text-slate-600 text-sm">
               <li>• Cracking is widespread throughout the entire slab</li>
               <li>• Significant heaving or settlement (over 1–2 inches)</li>

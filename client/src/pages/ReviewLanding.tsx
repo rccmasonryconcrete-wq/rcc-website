@@ -1,3 +1,4 @@
+import { Star } from "lucide-react";
 import { useEffect, useState } from "react";
 import { useRoute } from "wouter";
 
@@ -73,7 +74,7 @@ export default function ReviewLanding() {
           aria-label="5 star rating"
           data-testid="display-stars"
         >
-          <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+          <Star className="h-[1em] w-[1em] fill-current" /><Star className="h-[1em] w-[1em] fill-current" /><Star className="h-[1em] w-[1em] fill-current" /><Star className="h-[1em] w-[1em] fill-current" /><Star className="h-[1em] w-[1em] fill-current" />
         </div>
 
         <p className="text-gray-700 text-lg leading-relaxed mb-3">

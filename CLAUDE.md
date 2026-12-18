@@ -15,6 +15,8 @@ builds the site and publishes it. Nothing needs to be uploaded by hand.
    Actions tab for the "Build and publish website" run.
 
 ## Notes
+- No emojis anywhere on the site, blog posts included: the owner says they make it
+  look fake. Use plain words.
 - `server/` is no longer deployed as a server. It is still used at build time:
   `server/meta.ts` (SEO tags), `server/sitemap.ts`, `server/ssr-fallback.ts`.
   The Express routes (review-request emails, CTA click tracking, admin page)

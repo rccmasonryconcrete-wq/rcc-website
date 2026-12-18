@@ -6,7 +6,6 @@ export interface LearnTool {
   tagline: string;         // one-line card blurb
   metaTitle: string;       // <title> (≤ 60 chars)
   metaDescription: string; // ≤ 160 chars
-  emoji: string;           // card icon
   minutes: string;         // "2 min"
   relatedService: { label: string; href: string };
 }
@@ -18,7 +17,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Tap what you see on your wall — get the cause, how urgent it is, and the fix.",
     metaTitle: "Brick Doctor: Diagnose Brick & Mortar Damage",
     metaDescription: "Interactive brick wall: tap cracked mortar, spalling, white stains, stair-step cracks or a leaning chimney to learn the cause, urgency and fix.",
-    emoji: "🩺",
     minutes: "2 min",
     relatedService: { label: "Masonry Repair", href: "/masonry-repair" },
   },
@@ -28,7 +26,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Five quick questions. Honest answer — including when you don't need us yet.",
     metaTitle: "Does My House Need Tuckpointing? 5-Question Quiz",
     metaDescription: "Answer 5 quick questions about your brick and mortar to find out if you need tuckpointing now, soon, or not at all. Free from RCC Masonry & Concrete.",
-    emoji: "✅",
     minutes: "1 min",
     relatedService: { label: "Tuckpointing", href: "/tuckpointing" },
   },
@@ -38,7 +35,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Ballpark ranges for driveways, patios, tuckpointing, walls and more.",
     metaTitle: "Masonry & Concrete Cost Estimator for Northern IL",
     metaDescription: "Get a ballpark price range for concrete driveways, stamped patios, sidewalks, tuckpointing, retaining walls and brick or stone work in Northern Illinois.",
-    emoji: "🧮",
     minutes: "1 min",
     relatedService: { label: "Get an exact quote", href: "/contact-us" },
   },
@@ -48,7 +44,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Peel back every layer of a driveway built to survive Illinois winters.",
     metaTitle: "Anatomy of a Concrete Driveway (Interactive)",
     metaDescription: "See every layer of a concrete driveway — subgrade, compacted base, reinforcement, concrete, joints and sealer — and what cheap contractors skip.",
-    emoji: "🛣️",
     minutes: "3 min",
     relatedService: { label: "Driveways & Patios", href: "/driveways-patios" },
   },
@@ -58,7 +53,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Watch one drop of water crack a mortar joint — and how to stop it.",
     metaTitle: "Freeze-Thaw Damage Explained: Why Brick Cracks",
     metaDescription: "Animated guide: how water gets into mortar, freezes, expands about 9% and cracks brick in Northern Illinois winters — and how tuckpointing stops it.",
-    emoji: "🧊",
     minutes: "2 min",
     relatedService: { label: "Tuckpointing", href: "/tuckpointing" },
   },
@@ -68,7 +62,6 @@ export const learnTools: LearnTool[] = [
     tagline: "Slide day by day: when to walk, drive, seal and salt new concrete.",
     metaTitle: "New Concrete Curing Timeline: Walk, Drive, Seal",
     metaDescription: "Interactive timeline for new concrete: when you can walk on it, drive on it, seal it and use de-icers — so your new driveway or patio lasts.",
-    emoji: "⏱️",
     minutes: "2 min",
     relatedService: { label: "Concrete Services", href: "/concrete-services" },
   },
@@ -78,7 +71,6 @@ export const learnTools: LearnTool[] = [
     tagline: "See the hidden drainage and reinforcement — and why walls lean and fail.",
     metaTitle: "Retaining Wall Anatomy: Drainage & Failure",
     metaDescription: "Interactive retaining wall cross-section: base, drainage stone, drain pipe, fabric and geogrid — plus the warning signs of a failing wall.",
-    emoji: "🧱",
     minutes: "3 min",
     relatedService: { label: "Retaining Walls", href: "/retaining-walls" },
   },

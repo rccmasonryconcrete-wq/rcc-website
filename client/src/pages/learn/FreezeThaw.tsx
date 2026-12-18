@@ -60,7 +60,7 @@ function Scene({ s }: { s: number }) {
       )}
       {ice && <text x="318" y="152" fontSize="15" fontWeight="800" fill="#0369a1">ice expands ~9%</text>}
       {water && <text x="318" y="160" fontSize="15" fontWeight="800" fill="#0284c7">water soaks in</text>}
-      {fixed && <text x="300" y="232" textAnchor="middle" fontSize="15" fontWeight="800" fill="#ffffff">fresh, sealed mortar joint ✓</text>}
+      {fixed && <text x="300" y="232" textAnchor="middle" fontSize="15" fontWeight="800" fill="#ffffff">fresh, sealed mortar joint</text>}
       {s === 0 && <text x="300" y="232" textAnchor="middle" fontSize="15" fontWeight="800" fill="#ffffff">water runs off ↓</text>}
     </svg>
   );

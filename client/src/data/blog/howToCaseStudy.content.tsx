@@ -73,14 +73,14 @@ export const howToCaseStudyContent: Record<string, ArticleBody> = {
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Your Spring Inspection Checklist</h2>
         <div className="bg-slate-50 rounded-xl p-6 mb-6 border border-slate-200">
           <ul className="space-y-3 text-slate-600">
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Walk all four sides of your home — examine every brick surface at eye level</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Use binoculars to check upper stories, gable ends, and chimney</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Run a finger along mortar joints — note any that crumble or are recessed</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Sight along walls from corners to detect bowing or bulging</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Check for white deposits (efflorescence) and note their location</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Inspect window sills, lintels, and arches for cracks or separation</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Look at interior walls backing up to exterior masonry for moisture signs</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Photograph any damage for comparison year-over-year</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Walk all four sides of your home — examine every brick surface at eye level</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Use binoculars to check upper stories, gable ends, and chimney</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Run a finger along mortar joints — note any that crumble or are recessed</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Sight along walls from corners to detect bowing or bulging</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Check for white deposits (efflorescence) and note their location</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Inspect window sills, lintels, and arches for cracks or separation</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Look at interior walls backing up to exterior masonry for moisture signs</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Photograph any damage for comparison year-over-year</li>
           </ul>
         </div>
 
@@ -398,14 +398,14 @@ export const howToCaseStudyContent: Record<string, ArticleBody> = {
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Your Fall Masonry Checklist</h2>
         <div className="bg-slate-50 rounded-xl p-6 mb-6 border border-slate-200">
           <ul className="space-y-3 text-slate-600">
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Tuckpoint any deteriorated mortar joints</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Repair chimney crown cracks and replace missing flashing</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Install chimney cap if missing</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Seal cracks in bricks, stone, and around frames</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Clean gutters and extend downspouts</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Verify window sills and lintels drain properly</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Apply breathable sealer to masonry in good condition</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Check foundation walls for new cracks</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Tuckpoint any deteriorated mortar joints</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Repair chimney crown cracks and replace missing flashing</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Install chimney cap if missing</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Seal cracks in bricks, stone, and around frames</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Clean gutters and extend downspouts</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Verify window sills and lintels drain properly</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Apply breathable sealer to masonry in good condition</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Check foundation walls for new cracks</li>
           </ul>
         </div>
 
@@ -1655,12 +1655,12 @@ export const howToCaseStudyContent: Record<string, ArticleBody> = {
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Warning Signs Your Historic Brick Has the Wrong Mortar</h2>
         <div className="bg-slate-50 rounded-xl p-6 mb-6 border border-slate-200">
           <ul className="space-y-3 text-slate-600">
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Brick faces flaking, crumbling, or popping off — while the mortar joints look perfect</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Hard gray mortar sitting proud of, or smeared over, soft older brick edges</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Cracks running through the bricks themselves rather than following the joints</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> White salt deposits (efflorescence) concentrated on brick faces near repointed areas</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Patches of obviously newer, darker gray mortar on a pre-1920s building</li>
-            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">✓</span> Damp interior plaster walls that appeared after an exterior "tuckpointing" job</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Brick faces flaking, crumbling, or popping off — while the mortar joints look perfect</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Hard gray mortar sitting proud of, or smeared over, soft older brick edges</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Cracks running through the bricks themselves rather than following the joints</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> White salt deposits (efflorescence) concentrated on brick faces near repointed areas</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Patches of obviously newer, darker gray mortar on a pre-1920s building</li>
+            <li className="flex items-start gap-2"><span className="text-primary font-bold mt-0.5">•</span> Damp interior plaster walls that appeared after an exterior "tuckpointing" job</li>
           </ul>
         </div>
         <p className="text-slate-600 leading-relaxed mb-6">

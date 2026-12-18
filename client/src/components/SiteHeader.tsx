@@ -83,7 +83,7 @@ export default function SiteHeader() {
             <span className="hidden md:flex items-center gap-1.5"><MapPin className="w-4 h-4 text-primary" /> McHenry County · Lake County · North Shore</span>
           </div>
           <a href={GOOGLE_REVIEWS_URL} target="_blank" rel="noreferrer" className="flex items-center gap-1 text-yellow-400 font-bold hover:text-yellow-300">
-            <Star className="w-4 h-4 fill-current" /> 4.8★ on Google — read reviews
+            <Star className="w-4 h-4 fill-current" /> 4.8 on Google — read reviews
           </a>
         </div>
       </div>

@@ -12,7 +12,7 @@ export default function BeforeAfterSlider({ pair }: { pair: BeforeAfterPair }) {
           <img src={pair.before} alt={`Before: ${pair.title}`} loading="lazy" decoding="async" className="absolute inset-0 h-full object-cover max-w-none" style={{ width: `${10000 / Math.max(pos, 1)}%` }} />
         </div>
         <div className="absolute inset-y-0 w-1 bg-white shadow" style={{ left: `calc(${pos}% - 2px)` }} aria-hidden="true">
-          <span className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 left-1/2 h-10 w-10 rounded-full bg-white shadow-lg flex items-center justify-center font-black text-slate-700">⇆</span>
+          <span className="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 left-1/2 h-10 w-10 rounded-full bg-white shadow-lg flex items-center justify-center font-black text-slate-700">&lt; &gt;</span>
         </div>
         <span className="absolute top-3 left-3 px-2 py-1 rounded bg-black/70 text-white text-xs font-bold">BEFORE</span>
         <span className="absolute top-3 right-3 px-2 py-1 rounded bg-primary text-white text-xs font-bold">AFTER</span>

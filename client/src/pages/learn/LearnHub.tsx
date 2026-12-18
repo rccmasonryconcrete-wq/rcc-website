@@ -36,8 +36,8 @@ export default function LearnHub() {
             Free, hands-on tools from the crew that fixes this stuff every day. Diagnose a problem, see what's under a driveway, and get honest price ranges — no sales pitch required.
           </p>
           <div className="flex flex-wrap gap-3 mt-8">
-            <Link href="/learn/brick-doctor" className="inline-flex items-center gap-2 h-12 px-6 rounded-md bg-primary font-bold hover:bg-primary/90">🩺 Diagnose my wall</Link>
-            <Link href="/learn/cost-estimator" className="inline-flex items-center gap-2 h-12 px-6 rounded-md bg-white text-slate-900 font-bold hover:bg-slate-100">🧮 Estimate a project</Link>
+            <Link href="/learn/brick-doctor" className="inline-flex items-center gap-2 h-12 px-6 rounded-md bg-primary font-bold hover:bg-primary/90">Diagnose my wall</Link>
+            <Link href="/learn/cost-estimator" className="inline-flex items-center gap-2 h-12 px-6 rounded-md bg-white text-slate-900 font-bold hover:bg-slate-100">Estimate a project</Link>
           </div>
         </div>
       </section>
