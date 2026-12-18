@@ -1,0 +1,57 @@
+/* Homepage scroll scenes (hero wall, driveway build, mixer, tuckpointing) */
+.hs{--hh:65px;--ph:calc(100vh - var(--hh));--red:hsl(var(--primary));--navy:#0f172a;--con:#d5d4d1}
+@supports(height:100svh){.hs{--ph:calc(100svh - var(--hh))}}
+@media(min-width:768px){.hs{--hh:81px}}
+.hs h1,.hs h2,.hs h3{font-family:Montserrat,sans-serif;font-weight:900;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.hs .pin{position:sticky;top:var(--hh);height:var(--ph);overflow:hidden}
+.hs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;font-weight:700;color:#fff;background:var(--red);transition:background .2s}
+.hs-btn:hover{background:#6f0e17}.hs-btn.alt{background:var(--navy)}.hs-btn.alt:hover{background:#26324d}
+
+.hs-top{--f:.43;--bh:min(2.4vw,calc(var(--ph)*.02846));height:255vh}
+.hs-top .pin{background:linear-gradient(#fff 43%,var(--con) 43%);min-height:560px}
+.hs-top canvas{position:absolute;inset:0;width:100%;height:100%}
+@media(max-width:699px){.hs-top{--f:.37}.hs-top .pin{background:linear-gradient(#fff 37%,var(--con) 37%)}}
+.hs-say{position:absolute;left:0;right:0;top:calc(max(24px,var(--ph)*var(--f) - 13*var(--bh)) + 15*var(--bh));display:grid;justify-items:center;gap:14px;padding:0 20px;text-align:center}
+.hs-say h1{font-size:clamp(27px,4vw,48px);max-width:27ch;color:#14181f}.hs-say p{max-width:54ch;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#14181f}
+.hs-say.two{left:50%;right:auto;transform:translateX(-50%);width:min(700px,calc(100% - 40px));background:var(--navy);padding:26px 24px;visibility:hidden}
+.hs-say.two h2{font-size:clamp(24px,3.2vw,36px);color:#fff}.hs-say.two p{color:#dfe4ee}
+
+.hs-build{height:540vh;background:#ecebe9;color:#14181f}
+.hs-build canvas{position:absolute;right:0;top:0;width:calc(100% - max(20px,4vw,50vw - 620px) - min(390px,34vw) - 12px);height:100%}
+.hs-build .txt{position:absolute;z-index:1;left:max(20px,4vw,calc(50vw - 620px));top:0;bottom:0;width:min(390px,34vw);display:flex;flex-direction:column;justify-content:center;gap:26px}
+.hs-build h2{font-size:clamp(30px,3.5vw,46px)}
+.hs-build ol{display:grid}.hs-build li{grid-area:1/1;opacity:0;transition:opacity .25s}.hs-build li.on{opacity:1}
+.hs-build h3{font-size:23px;color:var(--red);margin-bottom:8px}.hs-build li p{font-size:17px;line-height:1.5}
+.hs-bar{display:flex;gap:5px}.hs-bar i{flex:1;height:7px;background:#c6c4c0;overflow:hidden}.hs-bar b{display:block;height:100%;background:var(--red);transform-origin:0 0;transform:scaleX(0)}
+.hs-build .more{font-weight:700;color:var(--red);text-decoration:underline;text-underline-offset:4px;align-self:flex-start}
+@media(max-width:800px){
+ .hs-build .txt{display:contents}.hs-build h2{position:absolute;z-index:1;top:18px;left:20px;right:20px;font-size:clamp(21px,6.2vw,28px)}
+ .hs-build canvas{top:86px;width:100%;height:calc(100% - 86px - 237px)}
+ .hs-build ol,.hs-bar{position:absolute;left:0;right:0;background:#fff}.hs-build ol{bottom:0;height:230px;padding:16px 20px 0;align-content:start}.hs-bar{bottom:230px;gap:3px}
+ .hs-build .more{position:absolute;z-index:1;bottom:64px;left:20px}
+}
+/* reduced motion, or a device that can't draw the model: plain readable steps */
+.hs-build.flat{height:auto}.hs-build.flat .pin{position:static;height:auto;padding:64px 20px}.hs-build.flat canvas,.hs-build.flat .hs-bar{display:none}
+.hs-build.flat .txt{position:static;display:flex;width:min(760px,100%);margin:auto}.hs-build.flat :is(h2,ol,.more){position:static;height:auto;padding:0;background:none}.hs-build.flat ol{gap:22px}.hs-build.flat li{grid-area:auto;opacity:1}
+
+.hs-stats{background:var(--red);color:#fff;padding-top:clamp(44px,6vw,80px);overflow:hidden}
+.hs-stats dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}.hs-stats dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.hs-stats dd{font:900 clamp(38px,5.6vw,72px)/1 Montserrat,sans-serif;letter-spacing:-.03em}.hs-stats dt{margin-top:8px;font-weight:500}
+@media(max-width:700px){.hs-stats dl{grid-template-columns:1fr 1fr}}
+.hs-road{position:relative;height:clamp(150px,21vw,260px);margin-top:30px}.hs-road::after{content:"";position:absolute;inset:auto 0 0;height:22px;background:var(--navy)}
+.hs-road svg{position:absolute;bottom:14px;left:0;height:calc(100% - 14px);width:auto;max-width:none;will-change:transform}
+
+.hs-fix{background:var(--navy);color:#fff;padding-block:clamp(56px,7vw,100px)}
+.hs-fix .g{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hs-fix h2{font-size:clamp(32px,4.6vw,50px)}
+@media(max-width:800px){.hs-fix .g{grid-template-columns:minmax(0,1fr)}}
+.hs-cmp{position:relative;aspect-ratio:4/3;overflow:hidden;touch-action:pan-y}.hs-cmp canvas{position:absolute;inset:0;width:100%;height:100%}
+.hs-cmp span{position:absolute;top:12px;background:#fff;color:#14181f;font-weight:600;font-size:15px;padding:5px 11px}
+.hs-hd{position:absolute;top:0;bottom:0;width:4px;margin-left:-2px;background:#fff;pointer-events:none}.hs-hd::after{content:"⇆";position:absolute;top:50%;left:50%;width:52px;height:52px;margin:-26px;border-radius:50%;background:#fff;color:var(--red);font:900 26px/52px sans-serif;text-align:center}
+.hs-cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize}.hs-cmp input:focus-visible~.hs-hd::after{outline:3px solid #7fa6ff}
+
+.hs-rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:max(16px,calc(50vw - 624px));scroll-padding-inline:max(16px,calc(50vw - 624px));scrollbar-width:none}
+.hs-rail a{flex:none;scroll-snap-align:start;max-width:84vw}.hs-rail img{height:clamp(320px,52vh,520px);width:auto;max-width:84vw;object-fit:cover}
+.hs-rail b{display:block;padding-top:12px;color:#14181f}.hs-rail a:hover b{color:var(--red)}
+.hs-list a{display:block;border-top:2px solid #14181f;padding:16px 0;height:100%}.hs-list h4{font:800 19px/1.25 Montserrat,sans-serif;margin-bottom:6px;color:#14181f}.hs-list a:hover h4{color:var(--red)}
+@media(prefers-reduced-motion:reduce){.hs *{transition:none!important}}

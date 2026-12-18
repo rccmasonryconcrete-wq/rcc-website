@@ -1130,16 +1130,6 @@ function escapeAttr(str: string): string {
     .replace(/>/g, "&gt;");
 }
 
-const HOME_HERO_PRELOAD = `<link
-      rel="preload"
-      as="image"
-      type="image/webp"
-      href="/images/home_hero-1024.webp"
-      imagesrcset="/images/home_hero-640.webp 640w, /images/home_hero-1024.webp 1024w, /images/home_hero-1600.webp 1600w"
-      imagesizes="(max-width: 640px) 640px, (max-width: 1024px) 1024px, 1600px"
-      fetchpriority="high"
-    />`;
-
 const MASONRY_HERO_PRELOAD = `<link
       rel="preload"
       as="image"
@@ -1162,7 +1152,6 @@ const CONCRETE_HERO_PRELOAD = `<link
 
 function getHeroPreloadFor(url: string): string {
   const pathname = url.split("?")[0].split("#")[0].replace(/\/$/, "") || "/";
-  if (pathname === "/") return HOME_HERO_PRELOAD;
   if (pathname === "/masonry-services") return MASONRY_HERO_PRELOAD;
   if (pathname === "/concrete-services") return CONCRETE_HERO_PRELOAD;
   return "";

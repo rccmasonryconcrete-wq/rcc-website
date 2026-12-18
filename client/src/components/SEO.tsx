@@ -225,15 +225,9 @@ export default function SEO({
     "openingHoursSpecification": [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "07:00",
-        "closes": "18:00"
-      },
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": "Saturday",
-        "opens": "08:00",
-        "closes": "16:00"
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+        "opens": "05:00",
+        "closes": "17:00"
       }
     ],
     "aggregateRating": {
@@ -312,7 +306,7 @@ export default function SEO({
     const timer = window.setTimeout(dedupe, 500);
     return () => window.clearTimeout(timer);
   }, [effectiveDescription]);
-  const resolvedOgImage = ogImage ?? `${siteUrl}/images/og-default.jpg`;
+  const resolvedOgImage = ogImage ?? `${siteUrl}/images/rcc_og_image.png`;
 
   return (
     <Helmet>
@@ -338,7 +332,8 @@ export default function SEO({
       {howToJsonLd && (
         <script type="application/ld+json">{howToJsonLd}</script>
       )}
-      {breadcrumbSchema && (
+      {/* The landing page already carries a breadcrumb from server/meta.ts */}
+      {isBrowser && !onLandingPage && breadcrumbSchema && (
         <script type="application/ld+json">{breadcrumbSchema}</script>
       )}
     </Helmet>

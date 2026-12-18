@@ -42,7 +42,9 @@ function redirectHtml(to: string) {
 }
 
 const sitemap = buildSitemap();
-fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap);
+// Hand-made static page (client/public/subcontractors.html), not a React route
+const STATIC_PAGES = ["/subcontractors.html"];
+fs.writeFileSync(path.join(OUT, "sitemap.xml"), sitemap.replace("</urlset>", STATIC_PAGES.map(p => `  <url>\n    <loc>${SITE}${p}</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`).join("") + "</urlset>"));
 const paths = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1].replace(SITE, "") || "/");
 
 let ok = 0; const problems: string[] = [];

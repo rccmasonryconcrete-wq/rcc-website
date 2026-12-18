@@ -34,6 +34,7 @@ const concreteLinks = [
   { title: "Concrete Repair", href: "/concrete-repair" },
   { title: "Concrete Steps", href: "/concrete-steps" },
   { title: "Commercial Concrete", href: "/commercial-concrete" },
+  { title: "Commercial Foundation Repair", href: "/commercial-foundation-repair" },
   { title: "Bollard Installation & Repair", href: "/commercial-bollard-installation" },
 ];
 
@@ -52,14 +53,13 @@ const serviceAreaLinks = [
   { title: "Concrete Driveways — Lakemoor", href: "/concrete-driveway-lakemoor-il" },
   { title: "Stamped Concrete — McHenry", href: "/stamped-concrete-mchenry-il" },
   { title: "Retaining Walls — Northern Illinois", href: "/retaining-walls-northern-illinois" },
-  { title: "Bollard Installation — Crystal Lake", href: "/commercial-bollard-installation/crystal-lake" },
-  { title: "Bollard Installation — Gurnee", href: "/commercial-bollard-installation/gurnee" },
 ];
 
 const quickLinks = [
   { title: "All Masonry Services", href: "/masonry-services" },
   { title: "All Concrete Services", href: "/concrete-services" },
   { title: "Commercial Services", href: "/commercial-services" },
+  { title: "For General Contractors", href: "/subcontractors.html", static: true },
   { title: "Service Area Map", href: "/service-area" },
   { title: "Project Portfolio", href: "/projects" },
   { title: "Customer Reviews", href: "/testimonials" },
@@ -166,8 +166,8 @@ export default function Footer() {
             <ul className="space-y-2.5 mb-8">
               {quickLinks.map((s, i) => (
                 <li key={i}>
-                  {"external" in s && s.external ? (
-                    <a href={s.href} target="_blank" rel="noopener noreferrer">
+                  {"external" in s || "static" in s ? (
+                    <a href={s.href} {...("external" in s ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
                       <span className="hover:text-primary transition-colors flex items-center gap-2 cursor-pointer text-sm">
                         <ChevronRight className="w-3 h-3 shrink-0" /> {s.title}
                       </span>

@@ -1,92 +1,36 @@
-import { Phone, Star, MapPin, ArrowRight, Clock, ShieldCheck, Wrench, HardHat } from "lucide-react";
+import { Star, MapPin, Clock, ShieldCheck, Wrench, HardHat } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
 import { Helmet } from "react-helmet-async";
 import { mcHenryCountyCities, lakeCountyCities, northShoreCities, cityToSlug } from "./CityPage";
 import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
-import TrustBar from "@/components/TrustBar";
 import NeedPicker from "@/components/home/NeedPicker";
 import LearnTeaser from "@/components/home/LearnTeaser";
+import { HeroWall, DrivewayBuild, MixerStats, TuckpointDemo, JobRail } from "@/components/home/HomeScenes";
+import { projectTitles } from "@shared/pageTitles";
+import { tuckpointingFaqItems, chimneyRepairFaqItems, drivewaysPatiosFaqItems, foundationRepairFaqItems } from "@/data/faqData";
 import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import { beforeAfterPairs } from "@/data/beforeAfter";
 import FinancingBanner from "@/components/FinancingBanner";
 import { homeMasonryServices, homeConcreteServices, serviceCatalog } from "@/data/serviceData";
-import { reviews, getReviewSchema, AGGREGATE_RATING } from "@/data/reviewData";
+import { AGGREGATE_RATING } from "@/data/reviewData";
 import { QUOTE_FORM_URL } from "@/lib/quoteForm";
 
 // Images
 import testimonialImage from "@assets/Screenshot_2026-03-05_at_11.06.43_AM_1772730413169.webp";
 import CityLink from "@/components/CityLink";
 
-const galleryImages = [
-  { src: "/images/rcc_crew_team_photo.webp", alt: "RCC Masonry & Concrete team crew photo on the job site in McHenry County IL" },
-  { src: "/images/rcc_real_5351.webp", alt: "RCC crew on boom lift restoring red window trim on historic limestone building" },
-  { src: "/images/rcc_real_5345.webp", alt: "RCC technician on extended boom lift performing high-elevation masonry repair" },
-  { src: "/images/rcc_real_5370.webp", alt: "Close-up of RCC crew member hand-painting window trim during restoration" },
-  { src: "/images/rcc_stone_veneer_install.webp", alt: "RCC crew installing natural stone veneer on a new construction home in progress" },
-  { src: "/images/rcc_real_5352.webp", alt: "RCC crew member inspecting and detailing window frame on stone building facade" },
-  { src: "/images/rcc_new_driveway_residential.webp", alt: "Broom-finish concrete driveway poured in Wauconda IL" },
-  { src: "/images/rcc_real_5342.webp", alt: "RCC crew operating boom lift platform during commercial masonry restoration" },
-  { src: "/images/rcc_stamped_patio_firepit.webp", alt: "Stamped concrete walkway in cobblestone pattern near Fox Lake" },
-  { src: "/images/rcc_real_5354.webp", alt: "Two RCC technicians on lift restoring window frames on limestone facade" },
-  { src: "/images/rcc_concrete_patio_paver.webp", alt: "Concrete pool deck resurfacing with slip-resistant finish in Lake Zurich" },
-  { src: "/images/rcc_large_driveway_pour.webp", alt: "Commercial concrete flatwork for Cary IL business" },
-  { src: "/images/rcc_real_5343.webp", alt: "RCC crew with Sunbelt Rentals boom lift at large stone block building" },
-  { src: "/images/rcc_finished_driveway.webp", alt: "Two-car concrete driveway with control joints in Huntley IL" },
+const faq = (items: { question: string; answer: string }[], i: number, href: string, label: string) =>
+  ({ q: items[i].question, a: items[i].answer, href, label });
+const homeFaqs = [
+  faq(tuckpointingFaqItems, 3, "/tuckpointing", "More about tuckpointing"),
+  faq(tuckpointingFaqItems, 0, "/blog", "Read our masonry guides"),
+  faq(chimneyRepairFaqItems, 5, "/chimney-repair", "More about chimney repair"),
+  faq(drivewaysPatiosFaqItems, 0, "/driveways-patios", "More about concrete driveways"),
+  faq(drivewaysPatiosFaqItems, 5, "/concrete-repair", "More about concrete repair"),
+  faq(foundationRepairFaqItems, 1, "/foundation-repair", "More about foundation repair"),
 ];
-
-function QuoteForm() {
-  return (
-    <div
-      className="bg-white/95 backdrop-blur rounded-2xl shadow-2xl p-8 md:p-10 border border-white/20 text-center"
-      data-testid="quote-cta-card"
-    >
-      <div className="bg-primary/10 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-5">
-        <Wrench className="h-8 w-8 text-primary" />
-      </div>
-
-      <h2 className="text-2xl md:text-3xl font-black text-slate-900 font-heading mb-2">
-        Request a Free Quote
-      </h2>
-      <p className="text-slate-600 mb-6">
-        Tell us about your project and we&apos;ll respond within 24 hours — no obligation.
-      </p>
-
-      <Button
-        asChild
-        className="w-full bg-primary hover:bg-primary/90 text-white font-black text-base h-12 shadow-lg"
-        data-testid="btn-quote-cta"
-      >
-        <a
-          href={QUOTE_FORM_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2"
-        >
-          Request a Quote
-          <ArrowRight className="h-4 w-4" />
-        </a>
-      </Button>
-
-      <p className="text-sm text-slate-500 mt-5">
-        Prefer to talk?{" "}
-        <a
-          href="tel:224-441-5284"
-          className="text-primary font-bold hover:text-primary/80"
-          data-testid="link-cta-phone"
-        >
-          (224) 441-5284
-        </a>
-      </p>
-
-      <p className="text-xs text-slate-400 mt-4">
-        <ShieldCheck className="inline h-3 w-3 mr-1" />
-        Your info is private — never shared or sold.
-      </p>
-    </div>
-  );
-}
 
 export default function Home() {
 
@@ -146,15 +90,9 @@ export default function Home() {
               "openingHoursSpecification": [
                 {
                   "@type": "OpeningHoursSpecification",
-                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-                  "opens": "07:00",
-                  "closes": "18:00"
-                },
-                {
-                  "@type": "OpeningHoursSpecification",
-                  "dayOfWeek": "Saturday",
-                  "opens": "08:00",
-                  "closes": "16:00"
+                  "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                  "opens": "05:00",
+                  "closes": "17:00"
                 }
               ],
               "serviceArea": [
@@ -226,8 +164,7 @@ export default function Home() {
                 "reviewCount": AGGREGATE_RATING.reviewCount,
                 "bestRating": AGGREGATE_RATING.bestRating,
                 "worstRating": AGGREGATE_RATING.worstRating
-              },
-              "review": reviews.map(getReviewSchema)
+              }
             },
             {
               "@type": "WebPage",
@@ -243,66 +180,16 @@ export default function Home() {
       </Helmet>
 
 
-      {/* Hero Section */}
-      <section id="home" className="relative min-h-[560px] sm:min-h-[640px] lg:min-h-[85vh] flex items-center overflow-hidden py-16 sm:py-20 lg:py-0">
-        <div className="absolute inset-0 z-0">
-          <div className="absolute inset-0 bg-gradient-to-b from-slate-950/85 via-slate-900/75 to-slate-900/55 lg:bg-gradient-to-r lg:from-slate-950/90 lg:via-slate-900/80 lg:to-slate-900/60 z-10"></div>
-          <img
-            loading="eager"
-            fetchPriority="high"
-            src="/images/home_hero-1024.webp"
-            srcSet="/images/home_hero-640.webp 640w, /images/home_hero-1024.webp 1024w, /images/home_hero-1600.webp 1600w"
-            sizes="(max-width: 640px) 640px, (max-width: 1024px) 1024px, 1600px"
-            width={1600}
-            height={1200}
-            alt="Professional residential masonry work in Lakemoor IL"
-            className="absolute inset-0 w-full h-full object-cover object-[center_60%] lg:object-center"
-          />
-        </div>
-        
-        <div className="container mx-auto px-4 relative z-20 max-w-7xl">
-          <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-            <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-primary/90 text-white text-sm font-bold mb-6 tracking-wide uppercase">
-                <HardHat className="h-4 w-4" /> Leading Masonry Experts in Northern IL
-              </div>
-              <h1 className="text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-black text-white leading-[1.1] mb-6 drop-shadow-xl font-heading">
-                RCC Masonry & Concrete
-              </h1>
-              <p className="text-lg md:text-xl text-slate-200 mb-8 font-medium leading-relaxed drop-shadow-md border-l-4 border-primary pl-6">
-                Delivering flawless flatwork, foundations, and structural masonry built with precision, integrity, and pride. From residential driveways to commercial projects, our proven crews ensure strength and on-time completion.
-              </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Button size="lg" className="bg-primary hover:bg-primary/90 text-white font-black text-lg px-8 h-14 shadow-[0_0_40px_-10px_rgba(158,27,34,0.7)]" asChild>
-                  <a href="tel:224-441-5284">
-                    <Phone className="mr-3 h-5 w-5" />
-                    Call (224) 441-5284
-                  </a>
-                </Button>
-                <Button size="lg" variant="outline" className="bg-white/10 hover:bg-white/20 text-white border-white/30 backdrop-blur font-bold text-lg px-8 h-14" asChild>
-                  <a href="#services">Explore Services</a>
-                </Button>
-              </div>
-              
-              <div className="mt-8 flex items-center gap-4">
-                <div className="flex">
-                  {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />)}
-                </div>
-                <p className="text-white font-medium text-sm">Top-rated on Google by local homeowners</p>
-              </div>
-            </div>
-
-            <QuoteForm />
-          </div>
-        </div>
-      </section>
-
-      <TrustBar variant="dark" />
+      <HeroWall />
+      <DrivewayBuild />
+      <MixerStats />
 
       <NeedPicker />
 
+      <TuckpointDemo />
+
       {/* Services List (SEO Links) */}
-      <section id="services" className="py-24 bg-white">
+      <section id="services" className="hs py-20 md:py-24 bg-[#e4e3e0]">
         <div className="container mx-auto px-4 max-w-7xl">
           <div className="text-center max-w-3xl mx-auto mb-16">
             <h2 className="text-4xl md:text-5xl font-black text-slate-900 mb-6 font-heading">Our Expertise</h2>
@@ -310,55 +197,41 @@ export default function Home() {
           </div>
 
           <h3 className="text-2xl font-black text-slate-900 mb-8 border-b pb-4 font-heading">Masonry & Structural Repair</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-            {services.map((service, i) => (
-              <Link key={i} href={service.link}>
-                <div className="group block h-full bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:bg-primary hover:border-primary transition-all duration-300 cursor-pointer shadow-sm hover:shadow-xl">
-                  <h3 className="text-xl font-bold text-slate-900 group-hover:text-white mb-3 flex justify-between items-center">
-                    {service.title}
-                    <ArrowRight className="w-5 h-5 text-primary group-hover:text-white transform group-hover:translate-x-1 transition-transform" />
-                  </h3>
-                  <p className="text-slate-600 group-hover:text-primary-foreground/90 text-sm leading-relaxed">
-                    {service.desc}
-                  </p>
-                </div>
+          <div className="hs-list grid sm:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-2 mb-16">
+            {services.map((service) => (
+              <Link key={service.link} href={service.link}>
+                <h4>{service.title}</h4>
+                <p className="text-slate-600 text-sm leading-relaxed">{service.desc}</p>
               </Link>
             ))}
           </div>
 
           <h3 className="text-2xl font-black text-slate-900 mb-8 border-b pb-4 font-heading">Specialty Construction & Restoration</h3>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <div className="bg-white p-6">
               <h3 className="text-lg font-bold text-slate-900 mb-2">Retaining Walls & Foundations</h3>
               <p className="text-slate-600 text-sm">Build or repair structural retaining walls and foundations using concrete, block, or natural stone. Expert masonry installation for lasting stability.</p>
             </div>
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <div className="bg-white p-6">
               <h3 className="text-lg font-bold text-slate-900 mb-2">Brick Wall Construction & Repair</h3>
               <p className="text-slate-600 text-sm">New brick wall construction, brickwork repairs, and brick restoration for residential and commercial masonry structures.</p>
             </div>
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <div className="bg-white p-6">
               <h3 className="text-lg font-bold text-slate-900 mb-2">Masonry Fireplaces & Outdoor Kitchens</h3>
               <p className="text-slate-600 text-sm">Custom indoor and outdoor fireplace design, outdoor kitchen builds, and stone veneer masonry installation.</p>
             </div>
-            <div className="bg-slate-50 border border-slate-200 rounded-2xl p-6 shadow-sm">
+            <div className="bg-white p-6">
               <h3 className="text-lg font-bold text-slate-900 mb-2">Historic Masonry Restoration & New Construction</h3>
               <p className="text-slate-600 text-sm">Expert masonry restoration of aging structures plus full-scale residential and commercial builds with premium materials.</p>
             </div>
           </div>
 
           <h3 id="concrete" className="text-2xl font-black text-slate-900 mb-8 border-b pb-4 font-heading">Concrete Services</h3>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {concreteServices.map((service, i) => (
-              <Link key={i} href={service.link}>
-                <div className="group block h-full bg-slate-900 border border-slate-700 rounded-2xl p-6 hover:bg-primary hover:border-primary transition-all duration-300 cursor-pointer shadow-sm hover:shadow-xl">
-                  <h3 className="text-xl font-bold text-white mb-3 flex justify-between items-center">
-                    {service.title}
-                    <ArrowRight className="w-5 h-5 text-primary group-hover:text-white transform group-hover:translate-x-1 transition-transform" />
-                  </h3>
-                  <p className="text-slate-400 group-hover:text-white/90 text-sm leading-relaxed">
-                    {service.desc}
-                  </p>
-                </div>
+          <div className="hs-list grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-2">
+            {concreteServices.map((service) => (
+              <Link key={service.link} href={service.link}>
+                <h4>{service.title}</h4>
+                <p className="text-slate-600 text-sm leading-relaxed">{service.desc}</p>
               </Link>
             ))}
           </div>
@@ -421,36 +294,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Self-Moving Gallery */}
-      <section className="py-20 bg-slate-950 overflow-hidden border-y-8 border-primary">
-        <div className="container mx-auto px-4 text-center mb-12">
-          <h2 className="text-3xl md:text-4xl font-black text-white font-heading">Our Crew in Action</h2>
-        </div>
-        
-        {/* Infinite Scroll Container */}
-        <div className="relative w-full flex overflow-hidden">
-          <div className="animate-marquee flex items-center gap-6 px-3 w-max hover:[animation-play-state:paused]">
-            {[...galleryImages, ...galleryImages].map((img, index) => {
-              const thumb = img.src.replace(/\.webp$/, "-400w.webp");
-              return (
-                <img
-                  key={index}
-                  src={thumb}
-                  srcSet={`${thumb} 400w, ${img.src} 1200w`}
-                  sizes="(min-width: 768px) 384px, 288px"
-                  alt={img.alt}
-                  width={384}
-                  height={288}
-                  className="w-72 h-56 md:w-96 md:h-72 object-cover rounded-xl shadow-2xl border-2 border-slate-800 shrink-0 hover:border-primary transition-colors cursor-pointer"
-                  loading="lazy"
-                  decoding="async"
-                  onError={(e) => { (e.target as HTMLImageElement).style.display = 'none'; }}
-                />
-              );
-            })}
-          </div>
-        </div>
-      </section>
+      <JobRail />
 
       {/* Testimonials */}
       <section id="testimonials" className="py-24 bg-slate-50">
@@ -535,6 +379,30 @@ export default function Home() {
       </section>
 
       <FinancingBanner variant="full" />
+
+      {/* Common questions: the same answers as the service pages, each linking to its page */}
+      <section className="py-16 md:py-20 bg-white border-t" data-testid="section-home-faq">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 className="text-3xl md:text-5xl font-black text-slate-900 mb-8 font-heading">Common questions</h2>
+          {homeFaqs.map(({ q, a, href, label }) => (
+            <details key={q} className="border-t-2 border-slate-900 py-4">
+              <summary className="cursor-pointer font-bold text-lg text-slate-900">{q}</summary>
+              <p className="mt-3 text-slate-700 leading-relaxed">{a} <Link href={href} className="text-primary font-semibold underline underline-offset-4">{label}</Link></p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <section className="py-16 bg-slate-50 border-t" data-testid="section-home-projects">
+        <div className="container mx-auto px-4 max-w-7xl">
+          <h2 className="text-2xl md:text-3xl font-black text-slate-900 mb-6 font-heading">Project write-ups by town</h2>
+          <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
+            {Object.entries(projectTitles).map(([slug, title]) => (
+              <li key={slug}><Link href={`/projects/${slug}`} className="block border-t border-slate-300 py-3 font-semibold text-slate-800 hover:text-primary">{title.replace(" - ", ", ").replace(" — ", ", ")}</Link></li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="py-16 bg-slate-100 border-t border-slate-200">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
