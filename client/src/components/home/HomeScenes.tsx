@@ -29,19 +29,19 @@ function pinProgress(el: HTMLElement) {
 }
 
 export function HeroWall() {
-  const root = useRef<HTMLElement>(null), cv = useRef<HTMLCanvasElement>(null), one = useRef<HTMLDivElement>(null), two = useRef<HTMLDivElement>(null);
+  const cv = useRef<HTMLCanvasElement>(null);
   useEffect(() => {
-    const el = root.current!, still = reduced();
-    if (still) el.style.height = "auto";
-    const wall = createWall(cv.current!, one.current!, two.current!, still);
-    const off = onScrollNear(el, () => wall.draw(still ? 0 : pinProgress(el)), wall.resize);
-    return () => { off(); wall.destroy(); };
+    const wall = createWall(cv.current!, reduced());
+    let w = innerWidth;
+    const resize = () => { if (innerWidth !== w) { w = innerWidth; wall.resize(); } };
+    addEventListener("resize", resize);
+    return () => { removeEventListener("resize", resize); wall.destroy(); };
   }, []);
   return (
-    <section id="home" ref={root} className="hs hs-top">
-      <div className="pin">
+    <>
+      <section id="home" className="hs hs-top">
         <canvas ref={cv} role="img" aria-label="The letters RCC laid in brick" />
-        <div className="hs-say" ref={one}>
+        <div className="hs-say">
           <h1>Masonry &amp; concrete contractor in McHenry &amp; Lake County, IL</h1>
           <p>RCC Masonry &amp; Concrete builds and repairs flatwork, foundations and structural masonry, from residential driveways to commercial projects.</p>
           <div className="flex flex-wrap justify-center gap-3">
@@ -49,12 +49,16 @@ export function HeroWall() {
             <a className="hs-btn alt" href="tel:224-441-5284" data-testid="link-cta-phone">Call (224) 441-5284</a>
           </div>
         </div>
-        <div className="hs-say two" ref={two}>
+      </section>
+      <section className="hs hs-area">
+        <img src="/images/rcc_stamped_patio_firepit.webp" alt="Patio with a fire pit and stone seat walls built by RCC" width={1179} height={871} decoding="async" />
+        <div>
           <h2>Serving McHenry County, Lake County and the North Shore</h2>
           <p>Licensed, bonded and insured. Based in Lakemoor, with quotes back within 24 hours.</p>
+          <Link href="/projects" className="hs-btn">See our projects</Link>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
 

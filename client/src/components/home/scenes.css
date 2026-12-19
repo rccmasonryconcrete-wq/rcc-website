@@ -7,14 +7,15 @@
 .hs-btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 22px;border-radius:4px;font-weight:700;color:#fff;background:var(--red);transition:background .2s}
 .hs-btn:hover{background:#6f0e17}.hs-btn.alt{background:var(--navy)}.hs-btn.alt:hover{background:#26324d}
 
-.hs-top{--f:.43;--bh:min(2.4vw,calc(var(--ph)*.02846));height:255vh}
-.hs-top .pin{background:linear-gradient(#fff 43%,var(--con) 43%);min-height:560px}
+.hs-top{--f:.43;--bh:min(2.4vw,calc(var(--ph)*.02846));position:relative;height:var(--ph);overflow:hidden;background:linear-gradient(#fff 43%,var(--con) 43%)}
+.hs.hs-top{--ph:clamp(560px,calc(100vh - var(--hh)),700px)}
 .hs-top canvas{position:absolute;inset:0;width:100%;height:100%}
-@media(max-width:699px){.hs-top{--f:.37}.hs-top .pin{background:linear-gradient(#fff 37%,var(--con) 37%)}}
+@media(max-width:699px){.hs-top{--f:.37;background:linear-gradient(#fff 37%,var(--con) 37%)}.hs.hs-top{--ph:560px}}
 .hs-say{position:absolute;left:0;right:0;top:calc(max(24px,var(--ph)*var(--f) - 13*var(--bh)) + 15*var(--bh));display:grid;justify-items:center;gap:14px;padding:0 20px;text-align:center}
 .hs-say h1{font-size:clamp(27px,4vw,48px);max-width:27ch;color:#14181f}.hs-say p{max-width:54ch;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#14181f}
-.hs-say.two{left:50%;right:auto;transform:translateX(-50%);width:min(700px,calc(100% - 40px));background:var(--navy);padding:26px 24px;visibility:hidden}
-.hs-say.two h2{font-size:clamp(24px,3.2vw,36px);color:#fff}.hs-say.two p{color:#dfe4ee}
+.hs-area{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--navy);color:#fff}.hs-area img{width:100%;height:clamp(300px,42vw,560px);object-fit:cover}
+.hs-area div{display:grid;gap:18px;align-content:center;justify-items:start;padding:44px max(20px,4vw)}.hs-area h2{font-size:clamp(27px,3.2vw,42px)}.hs-area p{color:#dfe4ee;font-size:18px;line-height:1.5}
+@media(max-width:800px){.hs-area{grid-template-columns:minmax(0,1fr)}.hs-area img{height:260px}}
 
 .hs-build{height:540vh;background:#ecebe9;color:#14181f}
 .hs-build canvas{position:absolute;right:0;top:0;width:calc(100% - max(20px,4vw,50vw - 620px) - min(390px,34vw) - 12px);height:100%}
