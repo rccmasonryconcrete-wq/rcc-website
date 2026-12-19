@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "white-stains-on-brick-efflorescence": {
+    title: "White Stains on Brick: What Efflorescence Is Telling You",
+    description: "White powder on brick is usually efflorescence: salt left behind by moving water. What causes it, why it shows up in winter, and how to remove it safely.",
+    datePublished: "2026-12-19",
+  },
   "what-are-weep-holes-in-brick-walls": {
     title: "What Are Weep Holes in Brick Walls?",
     description: "Small gaps near the base of a brick wall are weep holes. They let water drain out from behind the brick. Why they matter and why you should never fill them.",

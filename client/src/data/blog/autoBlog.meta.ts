@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "white-stains-on-brick-efflorescence",
+    category: "masonry",
+    title: "White Stains on Brick: What Efflorescence Is Telling You and How to Remove It",
+    metaTitle: "White Stains on Brick: Efflorescence Guide | RCC Masonry",
+    metaDescription:
+      "White powder on brick is usually efflorescence: salt left behind by moving water. What causes it, why it shows up in winter, and how to remove it safely.",
+    excerpt:
+      "That chalky white film on your brick or block is salt, and it got there by riding on water. Here's how to read what it is telling you, how to clean it without making it worse, and when it points to a bigger problem.",
+    date: "December 19, 2026",
+    dateISO: "2026-12-19",
+    readTime: "7 min read",
+    heroImage: "/images/masonry_cleaning_1.webp",
+  },
+  {
     slug: "what-are-weep-holes-in-brick-walls",
     category: "masonry",
     title: "Quick Fact: Those Gaps at the Bottom of Your Brick Wall Are Supposed to Be There",
