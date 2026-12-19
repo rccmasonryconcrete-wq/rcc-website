@@ -10,7 +10,7 @@ const Rr=['111111.','1111111','11...11','11...11','11...11','11...11','1111111',
 const G=Rr.map((r,i)=>r+'..'+C[i]+'..'+C[i]),w2=wc.getContext('2d');
 let W,H,u,h,ox,oy,B=[],born=performance.now();
 function layWall(){const d=Math.min(devicePixelRatio||1,2);W=wc.clientWidth;H=wc.clientHeight;wc.width=W*d;wc.height=H*d;w2.setTransform(d,0,0,d,0,0);
- u=Math.min(W*.9/25,H*.37/13/.667);h=u*.667;ox=(W-25*u)/2;oy=Math.max(24,H*(W<700?.37:.43)-13*h);
+ u=W<700?W*.9/25:Math.min(W*.9/25,H*.37/13/.667);h=u*.667;ox=(W-25*u)/2;oy=W<700?28:Math.max(24,H*.43-13*h);
  B=[];
  for(let r=0;r<13;r++){let c=0;while(c<25){if(G[r][c]!=='1'){c++;continue}const n=(c+r)%2===0&&G[r][c+1]==='1'?2:1;B.push({r,c,n,s:rnd(r*31+c)});c+=n}}}
 function drawWall(){const t=still?9:(performance.now()-born)/1000,base=oy+13*h,m=Math.max(1,u*.07);

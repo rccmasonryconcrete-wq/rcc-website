@@ -10,8 +10,10 @@
 .hs-top{--f:.43;--bh:min(2.4vw,calc(var(--ph)*.02846));position:relative;height:var(--ph);overflow:hidden;background:linear-gradient(#fff 43%,var(--con) 43%)}
 .hs.hs-top{--ph:clamp(560px,calc(100vh - var(--hh)),700px)}
 .hs-top canvas{position:absolute;inset:0;width:100%;height:100%}
-@media(max-width:699px){.hs-top{--f:.37;background:linear-gradient(#fff 37%,var(--con) 37%)}.hs.hs-top{--ph:560px}}
+
 .hs-say{position:absolute;left:0;right:0;top:calc(max(24px,var(--ph)*var(--f) - 13*var(--bh)) + 15*var(--bh));display:grid;justify-items:center;gap:14px;padding:0 20px;text-align:center}
+/* Phones: the letters sit 28px under the header (same number in homeWall.ts), then the ground and the text. */
+@media(max-width:699px){.hs.hs-top{--bh:2.4vw;--g:calc(28px + 13*var(--bh));height:auto;padding:calc(var(--g) + 2*var(--bh)) 0 28px;background:linear-gradient(#fff var(--g),var(--con) var(--g))}.hs-say{position:relative;top:0}}
 .hs-say h1{font-size:clamp(27px,4vw,48px);max-width:27ch;color:#14181f}.hs-say p{max-width:54ch;font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:#14181f}
 .hs-area{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);background:var(--navy);color:#fff}.hs-area img{width:100%;height:clamp(300px,42vw,560px);object-fit:cover;object-position:50% 60%}
 .hs-area div{display:grid;gap:18px;align-content:center;justify-items:start;padding:44px max(20px,4vw)}.hs-area h2{font-size:clamp(27px,3.2vw,42px)}.hs-area p{color:#dfe4ee;font-size:18px;line-height:1.5}
