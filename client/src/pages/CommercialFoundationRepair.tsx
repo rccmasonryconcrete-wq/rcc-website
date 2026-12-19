@@ -153,10 +153,10 @@ export default function CommercialFoundationRepair() {
           <h2 className="text-2xl font-black text-white mb-8 font-heading text-center">Related Commercial Services</h2>
           <div className="grid md:grid-cols-3 gap-6">
             {[
-              { title: "Foundation Repair Contractor", link: "/foundation-repair-contractor" },
+              { title: "Foundation Repair Contractor", link: "/foundation-repair" },
               { title: "Commercial Masonry Contractor", link: "/commercial-masonry-contractor" },
               { title: "Commercial Building Restoration", link: "/commercial-building-restoration" },
-              { title: "Commercial Concrete Contractor", link: "/commercial-concrete-contractor" },
+              { title: "Commercial Concrete Contractor", link: "/commercial-concrete" },
               { title: "Warehouse Concrete Floors", link: "/warehouse-concrete-floors" },
               { title: "All Commercial Services", link: "/commercial-services" },
             ].map((s, i) => (

@@ -14,7 +14,6 @@ import BeforeAfterSlider from "@/components/BeforeAfterSlider";
 import { beforeAfterPairs } from "@/data/beforeAfter";
 import FinancingBanner from "@/components/FinancingBanner";
 import { homeMasonryServices, homeConcreteServices, serviceCatalog } from "@/data/serviceData";
-import { AGGREGATE_RATING } from "@/data/reviewData";
 import { QUOTE_FORM_URL } from "@/lib/quoteForm";
 
 // Images
@@ -162,14 +161,7 @@ export default function Home() {
                 "Masonry", "Concrete", "Tuckpointing", "Chimney Repair",
                 "Foundation Repair", "Stamped Concrete", "Brick Veneer",
                 "Retaining Walls", "Commercial Flatwork", "Stone Masonry"
-              ],
-              "aggregateRating": {
-                "@type": "AggregateRating",
-                "ratingValue": AGGREGATE_RATING.ratingValue,
-                "reviewCount": AGGREGATE_RATING.reviewCount,
-                "bestRating": AGGREGATE_RATING.bestRating,
-                "worstRating": AGGREGATE_RATING.worstRating
-              }
+              ]
             },
             {
               "@type": "WebPage",

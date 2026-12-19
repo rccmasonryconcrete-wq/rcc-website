@@ -156,7 +156,7 @@ export default function CommercialBuildingRestoration() {
             {[
               { title: "Commercial Masonry Contractor", link: "/commercial-masonry-contractor" },
               { title: "Brick Building Repair", link: "/brick-building-repair" },
-              { title: "Tuckpointing Contractor", link: "/tuckpointing-contractor" },
+              { title: "Tuckpointing Contractor", link: "/tuckpointing" },
               { title: "Apartment Building Masonry", link: "/apartment-building-masonry-repair" },
               { title: "Assisted Living Masonry", link: "/assisted-living-masonry-contractor" },
               { title: "All Commercial Services", link: "/commercial-services" },

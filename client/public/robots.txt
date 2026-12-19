@@ -37,5 +37,5 @@ Allow: /
 Sitemap: https://rccmasonryconcrete.com/sitemap.xml
 
 # AI content files
-LLMs-Txt: https://rccmasonryconcrete.com/llms.txt
-LLMs-Full-Txt: https://rccmasonryconcrete.com/llms-full.txt
+# https://rccmasonryconcrete.com/llms.txt
+# https://rccmasonryconcrete.com/llms-full.txt

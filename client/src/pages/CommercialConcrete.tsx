@@ -19,7 +19,7 @@ export default function CommercialConcrete() {
   return (
     <div className="min-h-screen bg-concrete-pattern font-sans text-foreground">
       <SEO 
-        title="Commercial Concrete in McHenry County, IL"
+        title="Commercial Concrete Contractor | McHenry & Lake County, IL"
         description="Commercial concrete contractor in McHenry & Lake County, IL. Parking lots, loading docks, ADA ramps & industrial slabs built to code. Licensed & insured. Call (224) 441-5284."
         canonical="/commercial-concrete"
         faqItems={faqItems}
@@ -40,7 +40,7 @@ export default function CommercialConcrete() {
               Built for Business
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Commercial <span>Concrete</span>
+              Commercial <span>Concrete Contractor</span>
               <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
@@ -303,7 +303,7 @@ export default function CommercialConcrete() {
             <div>
               <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Related Services</h3>
               <ul className="space-y-2">
-                <li><Link href="/commercial-concrete-contractor" className="text-slate-600 hover:text-primary transition-colors">Commercial Concrete Contractor</Link></li>
+                <li><Link href="/commercial-concrete" className="text-slate-600 hover:text-primary transition-colors">Commercial Concrete Contractor</Link></li>
                 <li><Link href="/parking-lot-concrete" className="text-slate-600 hover:text-primary transition-colors">Parking Lot Concrete</Link></li>
                 <li><Link href="/commercial-bollard-installation" className="text-slate-600 hover:text-primary transition-colors">Bollard Installation & Repair</Link></li>
                 <li><Link href="/warehouse-concrete-floors" className="text-slate-600 hover:text-primary transition-colors">Warehouse Concrete Floors</Link></li>

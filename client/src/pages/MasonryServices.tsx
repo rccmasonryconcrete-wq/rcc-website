@@ -404,8 +404,7 @@ export default function MasonryServices() {
                 <li><Link href="/assisted-living-masonry-contractor" className="text-slate-600 hover:text-primary transition-colors">Assisted Living Masonry</Link></li>
                 <li><Link href="/apartment-building-masonry-repair" className="text-slate-600 hover:text-primary transition-colors">Apartment Building Masonry</Link></li>
                 <li><Link href="/brick-building-repair" className="text-slate-600 hover:text-primary transition-colors">Brick Building Repair</Link></li>
-                <li><Link href="/tuckpointing-contractor" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
-                <li><Link href="/foundation-repair-contractor" className="text-slate-600 hover:text-primary transition-colors">Foundation Repair Contractor</Link></li>
+                <li><Link href="/foundation-repair" className="text-slate-600 hover:text-primary transition-colors">Foundation Repair Contractor</Link></li>
               </ul>
             </div>
             <div>

@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/RelatedReading";
 import ProudlyServingSection from "@/components/ProudlyServingSection";
+import LocalNotes from "@/components/LocalNotes";
 import { reviews, getReviewsByService } from "@/data/reviewData";
 
 import logoImage from "@assets/rcc-logo_1772650162043.webp";
@@ -24,7 +25,7 @@ export default function Tuckpointing() {
   return (
     <div className="min-h-screen bg-concrete-pattern font-sans text-foreground">
       <SEO 
-        title="Tuckpointing Repair in McHenry County, IL"
+        title="Tuckpointing in McHenry & Lake County, IL"
         description="Tuckpointing & mortar joint repair in McHenry & Lake County, IL. Restore brickwork, stop water damage & extend wall life. Call (224) 441-5284 for a free estimate."
         canonical="/tuckpointing"
         faqItems={faqItems}
@@ -272,6 +273,18 @@ export default function Tuckpointing() {
         </div>
       </section>
 
+      <LocalNotes
+        id="local-tuckpointing"
+        heading="Tuckpointing homes in McHenry and Lake County"
+        hub="/masonry-services"
+        towns={["McHenry","Crystal Lake","Woodstock","Algonquin","Cary","Huntley","Lake in the Hills","Lakemoor","Johnsburg","Island Lake","Libertyville","Grayslake","Wauconda","Mundelein","Gurnee"]}
+        notes={[
+          { title: "Older brick needs softer mortar", body: "A farmhouse from the 1890s in Woodstock was built with soft brick and lime mortar. Pack hard modern mortar into those joints and the brick faces pop off within a few winters. A 1990s house in Crystal Lake has harder brick that takes Type N. We check the age of the wall before we mix anything." },
+          { title: "We plan around the weather", body: "Mortar needs temperatures above 40 degrees to cure, so most exterior tuckpointing here happens from April through October. Homes near Wonder Lake, Pistakee Lake and the Fox River dry more slowly, and we check the joints for moisture before we finish them." },
+          { title: "We look for movement first", body: "Clay soil settles unevenly under older homes and can crack a brick wall. New mortar over a moving crack is wasted money. If we see settlement, we tell you and look at the foundation before quoting the mortar work." },
+        ]}
+      />
+
       <ProudlyServingSection serviceName="Tuckpointing" />
 
       {/* Final CTA */}
@@ -429,7 +442,7 @@ export default function Tuckpointing() {
             <div>
               <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Service Areas</h3>
               <ul className="space-y-2">
-                <li><Link href="/tuckpointing-mchenry-county-il" className="text-slate-600 hover:text-primary transition-colors font-semibold">Tuckpointing in McHenry County, IL →</Link></li>
+                <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors font-semibold">Tuckpointing in McHenry County, IL →</Link></li>
                 <li><Link href="/service-area/wauconda" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor in Wauconda, IL</Link></li>
                 <li><Link href="/service-area/fox-lake" className="text-slate-600 hover:text-primary transition-colors">Masonry Services in Fox Lake, IL</Link></li>
               </ul>

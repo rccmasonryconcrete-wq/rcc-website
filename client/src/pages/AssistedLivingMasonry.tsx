@@ -251,7 +251,7 @@ export default function AssistedLivingMasonry() {
                 <li><Link href="/commercial-masonry-contractor" className="text-slate-600 hover:text-primary transition-colors">Commercial Masonry Contractor</Link></li>
                 <li><Link href="/apartment-building-masonry-repair" className="text-slate-600 hover:text-primary transition-colors">Apartment Building Masonry Repair</Link></li>
                 <li><Link href="/brick-building-repair" className="text-slate-600 hover:text-primary transition-colors">Brick Building Repair</Link></li>
-                <li><Link href="/tuckpointing-contractor" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
+                <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
                 <li><Link href="/masonry-services" className="text-slate-600 hover:text-primary transition-colors">All Masonry Services</Link></li>
               </ul>
             </div>

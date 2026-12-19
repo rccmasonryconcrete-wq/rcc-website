@@ -338,11 +338,11 @@ export default function GeoServicePage(props: GeoServicePageProps) {
               <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Service Areas</h3>
               <ul className="space-y-2">
                 <li><Link href="/service-area" className="text-slate-600 hover:text-primary transition-colors">All Cities We Serve</Link></li>
-                <li><Link href="/tuckpointing-mchenry-county-il" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing — McHenry County</Link></li>
+                <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing — McHenry County</Link></li>
                 <li><Link href="/chimney-repair-lake-county-il" className="text-slate-600 hover:text-primary transition-colors">Chimney Repair — Lake County</Link></li>
                 <li><Link href="/concrete-driveway-lakemoor-il" className="text-slate-600 hover:text-primary transition-colors">Concrete Driveways — Lakemoor</Link></li>
                 <li><Link href="/stamped-concrete-mchenry-il" className="text-slate-600 hover:text-primary transition-colors">Stamped Concrete — McHenry</Link></li>
-                <li><Link href="/retaining-walls-northern-illinois" className="text-slate-600 hover:text-primary transition-colors">Retaining Walls — Northern Illinois</Link></li>
+                <li><Link href="/retaining-walls" className="text-slate-600 hover:text-primary transition-colors">Retaining Walls — Northern Illinois</Link></li>
               </ul>
             </div>
             <div>

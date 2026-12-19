@@ -218,7 +218,7 @@ export const existingContent: Record<string, ArticleBody> = {
 
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">When Do You Need a Brick Repair Contractor?</h2>
         <p className="text-slate-600 leading-relaxed mb-4">
-          Not every brick issue requires professional intervention, but most do. Here are the situations where you should call a <Link href="/masonry-contractor-near-me" className="text-primary font-semibold hover:underline">professional masonry contractor</Link>:
+          Not every brick issue requires professional intervention, but most do. Here are the situations where you should call a <Link href="/masonry-services" className="text-primary font-semibold hover:underline">professional masonry contractor</Link>:
         </p>
         <ul className="space-y-3 mb-6">
           {[
@@ -1223,7 +1223,7 @@ export const existingContent: Record<string, ArticleBody> = {
 
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Crystal Lake Neighborhoods We Serve</h2>
         <p className="text-slate-600 leading-relaxed mb-6">
-          RCC Masonry & Concrete provides <Link href="/tuckpointing-contractor" className="text-primary font-semibold hover:underline">tuckpointing services</Link> throughout Crystal Lake and surrounding communities. We regularly work in the downtown Crystal Lake historic district (where older brick buildings need lime-based mortar matching), the Coventry subdivision, Lake in the Hills border areas, Crystal Lake's lakefront neighborhoods, and all residential areas throughout the city.
+          RCC Masonry & Concrete provides <Link href="/tuckpointing" className="text-primary font-semibold hover:underline">tuckpointing services</Link> throughout Crystal Lake and surrounding communities. We regularly work in the downtown Crystal Lake historic district (where older brick buildings need lime-based mortar matching), the Coventry subdivision, Lake in the Hills border areas, Crystal Lake's lakefront neighborhoods, and all residential areas throughout the city.
         </p>
 
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">How to Inspect Your Crystal Lake Home's Brickwork</h2>
@@ -1593,7 +1593,7 @@ export const existingContent: Record<string, ArticleBody> = {
           <Link href="/" className="text-primary font-semibold hover:underline">RCC Masonry & Concrete</Link> provides honest, no-pressure foundation assessments throughout Grayslake and Lake County. We'll tell you what's serious, what's cosmetic, and what can wait — we'd rather earn your trust than sell you repairs you don't need.
         </p>
         <p className="text-slate-600 leading-relaxed">
-          Call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a> for your free assessment, or visit our <Link href="/service-area/grayslake" className="text-primary font-semibold hover:underline">Grayslake service area page</Link> and <Link href="/foundation-repair-contractor" className="text-primary font-semibold hover:underline">foundation repair contractor page</Link> for more information. Financing is available for larger projects.
+          Call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a> for your free assessment, or visit our <Link href="/service-area/grayslake" className="text-primary font-semibold hover:underline">Grayslake service area page</Link> and <Link href="/foundation-repair" className="text-primary font-semibold hover:underline">foundation repair contractor page</Link> for more information. Financing is available for larger projects.
         </p>
       </>
     ),

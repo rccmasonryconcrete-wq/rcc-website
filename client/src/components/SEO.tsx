@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Helmet } from "react-helmet-async";
-import { type ReviewItem, getReviewSchema, AGGREGATE_RATING } from "@/data/reviewData";
+import { type ReviewItem, getReviewSchema } from "@/data/reviewData";
 
 interface FaqItem {
   question: string;
@@ -230,13 +230,6 @@ export default function SEO({
         "closes": "17:00"
       }
     ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": AGGREGATE_RATING.ratingValue,
-      "reviewCount": AGGREGATE_RATING.reviewCount,
-      "bestRating": AGGREGATE_RATING.bestRating,
-      "worstRating": AGGREGATE_RATING.worstRating
-    },
     "knowsAbout": ["Masonry", "Concrete", "Tuckpointing", "Chimney Repair", "Foundation Repair", "Stamped Concrete", "Brick Veneer"]
   }) : null;
 

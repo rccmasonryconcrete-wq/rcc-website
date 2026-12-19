@@ -1,6 +1,7 @@
 import { blogTitles, projectTitles } from "@shared/pageTitles";
 import { learnTools, learnTopics } from "@shared/learnTools";
-import { reviews, AGGREGATE_RATING, getReviewSchema, type ReviewItem } from "@shared/reviews";
+import { reviews, getReviewSchema, type ReviewItem } from "@shared/reviews";
+import { allCities, cityToSlug } from "@shared/cities";
 import { autoBlogMeta } from "@/data/blog/autoBlog.meta";
 import { existingMeta } from "@/data/blog/existing.meta";
 import { concreteBlogMeta } from "@/data/blog/concreteBlog.meta";
@@ -171,15 +172,6 @@ const serviceAreaGeo = [
   },
 ];
 
-const aggregateRatingSchema = {
-  "@type": "AggregateRating",
-  ratingValue: AGGREGATE_RATING.ratingValue,
-  bestRating: AGGREGATE_RATING.bestRating,
-  worstRating: AGGREGATE_RATING.worstRating,
-  ratingCount: AGGREGATE_RATING.ratingCount,
-  reviewCount: AGGREGATE_RATING.reviewCount,
-};
-
 function matchReviewsForService(serviceName: string): ReviewItem[] {
   const lower = serviceName.toLowerCase();
   return reviews.filter(r => {
@@ -212,7 +204,6 @@ function makeServiceSchema(name: string, description: string, urlPath: string): 
     areaServed: fullAreaServed,
     serviceArea: serviceAreaGeo,
     serviceType: name,
-    aggregateRating: aggregateRatingSchema,
     ...(matchedReviews.length > 0 ? { review: matchedReviews.map(getReviewSchema) } : {}),
   };
 }
@@ -237,7 +228,7 @@ interface ServiceRouteConfig {
 
 const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
   "/tuckpointing": {
-    title: "Tuckpointing Repair in McHenry County, IL | RCC Masonry",
+    title: "Tuckpointing in McHenry & Lake County, IL | RCC Masonry",
     description: `Expert tuckpointing in Crystal Lake, Woodstock, Barrington & across McHenry & Lake County, IL. Waterproof your brickwork. Free estimates — ${PHONE}.`,
     serviceName: "Tuckpointing",
     serviceDescription: "Mortar restoration to waterproof and strengthen brickwork.",
@@ -279,7 +270,7 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     serviceDescription: "Masonry and concrete stair rebuilds and resurfacing.",
   },
   "/foundation-repair": {
-    title: "Foundation Repair in McHenry County, IL | RCC Masonry",
+    title: "Foundation Repair in McHenry & Lake County, IL",
     description: `Foundation repair in Crystal Lake, Fox Lake & McHenry/Lake County, IL. Crack injection, wall stabilization & waterproofing. Free estimates: ${PHONE}`,
     serviceName: "Foundation Repair",
     serviceDescription: "Structural crack injection, wall stabilization, and basement waterproofing.",
@@ -301,12 +292,6 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     description: `Masonry repair in Woodstock, Barrington, Libertyville & McHenry/Lake County, IL. Brick replacement & restoration. Free estimates: ${PHONE}`,
     serviceName: "Masonry Repair",
     serviceDescription: "Expert brick repair, masonry restoration, and brick restoration services.",
-  },
-  "/masonry-contractor-near-me": {
-    title: "Masonry Contractor Near Me | McHenry & Lake County, IL",
-    description: `Masonry contractor serving Crystal Lake, Barrington, Grayslake & McHenry/Lake County, IL. Licensed, bonded & insured. Free estimates: ${PHONE}`,
-    serviceName: "Masonry Contractor",
-    serviceDescription: "Trusted local masonry experts serving McHenry and Lake County, IL.",
   },
   "/driveways-patios": {
     title: "Concrete Driveways & Patios in McHenry County, IL",
@@ -339,7 +324,7 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     serviceDescription: "Crack repair, leveling, resurfacing, and patching of damaged concrete surfaces.",
   },
   "/commercial-concrete": {
-    title: "Commercial Concrete in McHenry County, IL | RCC Masonry",
+    title: "Commercial Concrete Contractor | McHenry & Lake County, IL",
     description: `Commercial concrete in Crystal Lake, Barrington & McHenry/Lake County, IL. Parking lots, loading docks, ADA sidewalks & slabs. Free estimates: ${PHONE}`,
     serviceName: "Commercial Concrete",
     serviceDescription: "Large-scale commercial flatwork, parking lots, loading docks, ADA-compliant sidewalks, and industrial slabs.",
@@ -361,12 +346,6 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     description: `Commercial masonry contractor in Crystal Lake, Barrington & McHenry/Lake County, IL. Restoration, tuckpointing & brick repair. Free estimates: ${PHONE}`,
     serviceName: "Commercial Masonry",
     serviceDescription: "Building restoration, tuckpointing, and brick repair for commercial properties.",
-  },
-  "/commercial-concrete-contractor": {
-    title: "Commercial Concrete Contractor | McHenry & Lake County, IL",
-    description: `Commercial concrete contractor in Huntley, Mundelein & McHenry/Lake County, IL. Parking lots, loading docks & industrial slabs. Free estimates: ${PHONE}`,
-    serviceName: "Commercial Concrete Contractor",
-    serviceDescription: "Parking lots, loading docks, ADA sidewalks, and industrial slabs.",
   },
   "/commercial-retaining-walls": {
     title: "Commercial Retaining Walls | McHenry & Lake County, IL",
@@ -421,18 +400,6 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     description: `Brick building repair in Crystal Lake, Barrington, Mundelein & McHenry/Lake County, IL. Licensed masonry pros. Free estimates: ${PHONE}`,
     serviceName: "Brick Building Repair",
     serviceDescription: "Expert brick building repair and restoration services.",
-  },
-  "/tuckpointing-contractor": {
-    title: "Tuckpointing Contractor | McHenry & Lake County, IL",
-    description: `Tuckpointing contractor in Crystal Lake, Woodstock & McHenry/Lake County, IL. Mortar restoration & waterproofing. Free estimates: ${PHONE}`,
-    serviceName: "Tuckpointing Contractor",
-    serviceDescription: "Trusted tuckpointing contractor for mortar restoration, brick repair, and waterproofing.",
-  },
-  "/foundation-repair-contractor": {
-    title: "Foundation Repair Contractor | McHenry & Lake County, IL",
-    description: `Licensed foundation repair contractor in Crystal Lake, Fox Lake & McHenry/Lake County, IL. Crack injection & wall bracing. Free estimates: ${PHONE}`,
-    serviceName: "Foundation Repair Contractor",
-    serviceDescription: "Licensed foundation repair contractor for crack injection, wall stabilization, and waterproofing.",
   },
   "/commercial-services": {
     title: "Commercial Services | McHenry & Lake County, IL",
@@ -584,12 +551,6 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     serviceName: "Foundation Wall Crack Repair",
     serviceDescription: "Professional foundation wall crack repair including epoxy injection, carbon fiber reinforcement, and wall stabilization.",
   },
-  "/tuckpointing-mchenry-county-il": {
-    title: "Tuckpointing in McHenry County, IL | RCC Masonry",
-    description: `Expert tuckpointing across McHenry County, IL — Crystal Lake, Woodstock, McHenry, Cary & more. Waterproof your brick. Free estimates — ${PHONE}.`,
-    serviceName: "Tuckpointing in McHenry County, IL",
-    serviceDescription: "Mortar restoration and tuckpointing across McHenry County, IL — built for freeze-thaw climate.",
-  },
   "/chimney-repair-lake-county-il": {
     title: "Chimney Repair in Lake County, IL | RCC Masonry",
     description: `Chimney repair across Lake County, IL — Libertyville, Grayslake, Wauconda, Lake Zurich & more. Rebuilds, crowns, caps. Free estimates — ${PHONE}.`,
@@ -607,12 +568,6 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     description: `Custom stamped concrete patios, walkways & driveways in McHenry, IL. Slate, cobblestone, wood plank & brick patterns. Free estimates — ${PHONE}.`,
     serviceName: "Stamped Concrete in McHenry, IL",
     serviceDescription: "Decorative stamped concrete patios, walkways, and driveways in McHenry, IL with sealed, color-hardened finishes.",
-  },
-  "/retaining-walls-northern-illinois": {
-    title: "Retaining Walls in Northern Illinois | RCC Masonry",
-    description: `Block, stone & concrete retaining walls in McHenry & Lake County, IL, built for grade changes and erosion control. Free estimates: ${PHONE}`,
-    serviceName: "Retaining Walls in Northern Illinois",
-    serviceDescription: "Block, stone, boulder, and poured concrete retaining walls across Northern Illinois — engineered for clay soil and freeze-thaw.",
   },
 };
 
@@ -681,7 +636,6 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
           addressCountry: "US",
         },
         priceRange: "$$",
-        aggregateRating: aggregateRatingSchema,
         ...(reviews.length > 0 ? { review: reviews.map(getReviewSchema) } : {}),
       },
       makeBreadcrumb("Testimonials", "/testimonials"),
@@ -873,6 +827,8 @@ const questionBlogMeta: Record<string, { title: string; description: string; dat
 };
 
 function slugToTitle(slug: string): string {
+  const town = allCities.find((c) => cityToSlug(c) === slug);
+  if (town) return town; // keeps "McHenry" spelled right
   return slug
     .split("-")
     .map((word) => word.charAt(0).toUpperCase() + word.slice(1))

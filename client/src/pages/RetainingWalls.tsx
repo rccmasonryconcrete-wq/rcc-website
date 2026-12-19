@@ -7,6 +7,7 @@ import SEO from "@/components/SEO";
 import Footer from "@/components/Footer";
 import RelatedReading from "@/components/RelatedReading";
 import ProudlyServingSection from "@/components/ProudlyServingSection";
+import LocalNotes from "@/components/LocalNotes";
 import { reviews, getReviewsByService } from "@/data/reviewData";
 
 import logoImage from "@assets/rcc-logo_1772650162043.webp";
@@ -199,6 +200,18 @@ export default function RetainingWalls() {
         </div>
       </section>
 
+      <LocalNotes
+        id="local-retaining-walls"
+        heading="Why retaining walls fail in Northern Illinois"
+        hub="/service-area"
+        towns={["McHenry","Crystal Lake","Woodstock","Algonquin","Cary","Huntley","Lake in the Hills","Lakemoor","Johnsburg","Island Lake","Libertyville","Grayslake","Wauconda","Mundelein","Gurnee"]}
+        notes={[
+          { title: "Water is usually the cause", body: "Our clay soil holds water after the spring thaw and heavy rain. With nowhere to drain, that water pushes on the back of the wall until it tilts, cracks or falls. Most failing walls we are called to look at have poor drainage behind them." },
+          { title: "What goes behind our walls", body: "We set a 4-inch perforated drain pipe at the base, wrap it in filter fabric and surround it with clean washed stone. The pipe runs out to daylight or to a storm drain, so water leaves before it can build up." },
+          { title: "Taller walls need reinforcement", body: "Block walls over 4 feet get layers of geogrid that reach back into the soil and tie the wall and the ground together. For taller walls, or walls that hold up a driveway, we work with a structural engineer on a stamped design and the permit. RCC is a certified Allan Block and Versa-Lok installer." },
+        ]}
+      />
+
       <section className="py-20 bg-slate-50">
         <div className="container mx-auto px-4 md:px-6 max-w-5xl">
           <h2 className="text-3xl md:text-4xl font-black text-slate-900 mb-4 font-heading text-center">Common Retaining Wall Problems We Solve</h2>
@@ -304,7 +317,7 @@ export default function RetainingWalls() {
             <div>
               <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Service Areas</h3>
               <ul className="space-y-2">
-                <li><Link href="/retaining-walls-northern-illinois" className="text-slate-600 hover:text-primary transition-colors font-semibold">Retaining Walls in Northern Illinois →</Link></li>
+                <li><Link href="/retaining-walls" className="text-slate-600 hover:text-primary transition-colors font-semibold">Retaining Walls in Northern Illinois →</Link></li>
                 <li><Link href="/service-area/cary" className="text-slate-600 hover:text-primary transition-colors">Masonry Contractor in Cary, IL</Link></li>
                 <li><Link href="/service-area/round-lake" className="text-slate-600 hover:text-primary transition-colors">Retaining Walls in Round Lake</Link></li>
               </ul>

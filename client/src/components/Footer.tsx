@@ -48,11 +48,9 @@ const problemLinks = [
 ];
 
 const serviceAreaLinks = [
-  { title: "Tuckpointing — McHenry County", href: "/tuckpointing-mchenry-county-il" },
   { title: "Chimney Repair — Lake County", href: "/chimney-repair-lake-county-il" },
   { title: "Concrete Driveways — Lakemoor", href: "/concrete-driveway-lakemoor-il" },
   { title: "Stamped Concrete — McHenry", href: "/stamped-concrete-mchenry-il" },
-  { title: "Retaining Walls — Northern Illinois", href: "/retaining-walls-northern-illinois" },
 ];
 
 const quickLinks = [

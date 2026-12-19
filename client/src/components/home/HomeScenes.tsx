@@ -91,9 +91,11 @@ export function DrivewayBuild() {
       import("@/lib/driveway3d")
         .then((m) => { if (!gone) { model = m.createDriveway(cv.current); draw(); } })
         .catch(() => { if (!gone) { off(); setFlat(true); } });
-    }, { rootMargin: "1200px 0px" });
-    io.observe(el);
-    return () => { gone = true; off(); io.disconnect(); model?.destroy(); };
+    }, { rootMargin: "900px 0px" });
+    // The 3D code is large: fetch it once the visitor starts scrolling, not during the first view.
+    const start = () => { removeEventListener("scroll", start); if (!gone) io.observe(el); };
+    if (scrollY > 0) start(); else addEventListener("scroll", start, { passive: true });
+    return () => { gone = true; removeEventListener("scroll", start); off(); io.disconnect(); model?.destroy(); };
   }, []);
   return (
     <section ref={root} className={`hs hs-build${flat ? " flat" : ""}`} data-testid="section-driveway-build">

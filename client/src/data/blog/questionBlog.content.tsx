@@ -928,7 +928,7 @@ export const questionBlogContent: Record<string, ArticleBody> = {
 
         <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Get a Free Foundation Assessment</h2>
         <p className="text-slate-600 leading-relaxed mb-6">
-          Not sure how serious your foundation issue is? <Link href="/" className="text-primary font-semibold hover:underline">RCC Masonry & Concrete</Link> provides free foundation assessments throughout <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County</Link>. We'll evaluate the damage, explain your repair options, and provide a transparent written estimate. No pressure, no obligation. Call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a> or contact your trusted <Link href="/foundation-repair-contractor" className="text-primary font-semibold hover:underline">foundation repair contractor</Link>.
+          Not sure how serious your foundation issue is? <Link href="/" className="text-primary font-semibold hover:underline">RCC Masonry & Concrete</Link> provides free foundation assessments throughout <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County</Link>. We'll evaluate the damage, explain your repair options, and provide a transparent written estimate. No pressure, no obligation. Call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a> or contact your trusted <Link href="/foundation-repair" className="text-primary font-semibold hover:underline">foundation repair contractor</Link>.
         </p>
       </>
     ),

@@ -30,7 +30,7 @@ export const concreteNav: NavItem[] = [
 export const commercialNav: NavItem[] = [
   { label: "All Commercial Services", href: "/commercial-services" },
   { label: "Commercial Masonry", href: "/commercial-masonry-contractor" },
-  { label: "Commercial Concrete", href: "/commercial-concrete-contractor" },
+  { label: "Commercial Concrete", href: "/commercial-concrete" },
   { label: "Parking Lots", href: "/parking-lot-concrete" },
   { label: "Warehouse & Industrial Slabs", href: "/warehouse-concrete-floors" },
   { label: "Loading Docks", href: "/loading-dock-concrete" },

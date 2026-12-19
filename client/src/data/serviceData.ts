@@ -27,7 +27,6 @@ export const homeMasonryServices: ServiceItem[] = [
   { title: "Stair Repair", link: "/stair-repair", desc: "Masonry repair to eliminate tripping hazards with permanent stair fixes." },
   { title: "Foundation Repair", link: "/foundation-repair", desc: "Structural masonry repair, crack injection, and wall stabilization." },
   { title: "Masonry Repair", link: "/masonry-repair", desc: "Expert brick repair, brick restoration, and masonry restoration services." },
-  { title: "Contractor Near Me", link: "/masonry-contractor-near-me", desc: "Trusted local masonry contractor for brickwork repairs in your area." },
 ];
 
 export const homeConcreteServices: ServiceItem[] = [
@@ -97,7 +96,6 @@ export const masonryServicesPageItems: ServiceItem[] = [
   { title: "Stair Repair", link: "/stair-repair", desc: "Rebuild crumbling brick or concrete steps — expert masonry repair to eliminate tripping hazards and restore curb appeal." },
   { title: "Foundation Repair", link: "/foundation-repair", desc: "Structural masonry repair including crack injection, wall stabilization, and waterproofing for your foundation." },
   { title: "Masonry Repair", link: "/masonry-repair", desc: "Expert brick repair, brick restoration, and masonry restoration of masonry structures to original strength and beauty." },
-  { title: "Local Masonry Contractor", link: "/masonry-contractor-near-me", desc: "Your trusted local partner for all masonry services — brickwork repairs and masonry installation in Northern IL." },
 ];
 
 export interface ServiceCatalogItem {
@@ -129,7 +127,6 @@ export const serviceCatalog: ServiceCatalogItem[] = [
   { name: "Concrete Repair", url: "/concrete-repair" },
   { name: "Commercial Concrete", url: "/commercial-concrete" },
   { name: "Commercial Masonry Contractor", url: "/commercial-masonry-contractor" },
-  { name: "Commercial Concrete Contractor", url: "/commercial-concrete-contractor" },
   { name: "Parking Lot Concrete", url: "/parking-lot-concrete" },
   { name: "Commercial Bollard Installation & Repair", url: "/commercial-bollard-installation" },
   { name: "Warehouse Concrete Floors", url: "/warehouse-concrete-floors" },
@@ -139,8 +136,6 @@ export const serviceCatalog: ServiceCatalogItem[] = [
   { name: "Assisted Living Masonry Contractor", url: "/assisted-living-masonry-contractor" },
   { name: "Apartment Building Masonry Repair", url: "/apartment-building-masonry-repair" },
   { name: "Brick Building Repair", url: "/brick-building-repair" },
-  { name: "Tuckpointing Contractor", url: "/tuckpointing-contractor" },
-  { name: "Foundation Repair Contractor", url: "/foundation-repair-contractor" },
   { name: "Commercial Building Restoration", url: "/commercial-building-restoration" },
   { name: "Commercial Sidewalks & Curbs", url: "/commercial-sidewalks-curbs" },
   { name: "Commercial Foundation Repair", url: "/commercial-foundation-repair" },

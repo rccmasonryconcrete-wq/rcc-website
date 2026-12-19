@@ -28,3 +28,13 @@ builds the site and publishes it. Nothing needs to be uploaded by hand.
 - Custom domain is set in the repo's Pages settings; `CNAME` is also written
   by the prerender script.
 - Keep owner-facing explanations in plain language — the owner is not a developer.
+
+## Search (SEO) rules
+- One page per search. Pages merged into a stronger one are listed in
+  `RETIRED_PAGE_REDIRECTS` (`shared/redirects.ts`); don't recreate them.
+- Don't put star-rating (`aggregateRating`) data in the search markup: Google
+  doesn't allow a business to mark up its own rating. Showing it as text is fine.
+- Fonts are served from `client/public/fonts`; the 3D driveway code loads only
+  after the visitor scrolls. Keep both: they are what make phones load fast.
+- The publish workflow tells Bing and others about new pages (IndexNow). Running
+  it by hand from the Actions tab sends every page.

@@ -34,6 +34,16 @@ jobs:
           # Optional: set a repository variable GA4_MEASUREMENT_ID (G-XXXX)
           # under Settings -> Secrets and variables -> Actions -> Variables.
           GA4_MEASUREMENT_ID: ${{ vars.GA4_MEASUREMENT_ID }}
+      # Addresses that are new since the last publish (all of them when started by
+      # hand), so Bing and other IndexNow search engines can be told about them.
+      - name: List new pages
+        run: |
+          grep -o '<loc>[^<]*' site/sitemap.xml | sed 's/<loc>//' | sort > new.txt
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then : > old.txt; else
+            curl -fsS https://rccmasonryconcrete.com/sitemap.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' | sort > old.txt || cp new.txt old.txt; fi
+          comm -23 new.txt old.txt > urls.txt; wc -l urls.txt
+      - uses: actions/upload-artifact@v4
+        with: { name: new-urls, path: urls.txt }
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -48,3 +58,11 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+      - uses: actions/download-artifact@v4
+        with: { name: new-urls }
+      - name: Tell search engines about new pages (IndexNow)
+        continue-on-error: true
+        run: |
+          [ -s urls.txt ] || exit 0
+          jq -Rn '{host:"rccmasonryconcrete.com", key:"7c1f0e5ad2b94d6f8e3a4b5c6d7e8f90", urlList:[inputs]}' urls.txt > body.json
+          curl -sS -o /dev/null -w "IndexNow answered %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d @body.json

@@ -4,7 +4,7 @@ import { createRequire } from "module";
 import { injectMeta } from "../server/meta";
 import { buildSitemap } from "../server/sitemap";
 import { SSR_FALLBACK_HTML } from "../server/ssr-fallback";
-import { RETIRED_BLOG_REDIRECTS } from "../shared/redirects";
+import { RETIRED_BLOG_REDIRECTS, RETIRED_PAGE_REDIRECTS } from "../shared/redirects";
 import { allCities, cityToSlug, cityPageRedirect } from "../shared/cities";
 
 const require = createRequire(import.meta.url);
@@ -32,6 +32,9 @@ async function page(url: string) {
   let body = "";
   try { body = await render(url); } catch (e) { console.error("RENDER FAIL", url, (e as Error).message); }
   html = html.replace("<!--SSR_BODY-->", body || SSR_FALLBACK_HTML);
+  // React puts the hero image preload inside <body>; repeat it in <head> so the browser starts on it at once.
+  const hero = body.match(/<link rel="preload" as="image"[^>]*fetchPriority="high"[^>]*>/i)?.[0];
+  if (hero && !html.slice(0, html.indexOf("</head>")).includes('as="image"')) html = html.replace('<link rel="preload" as="font"', hero + '\n    <link rel="preload" as="font"');
   const notFound = body.includes('data-testid="page-not-found"');
   if (notFound) html = html.replace("<!-- SSR_META -->", "").replace("</head>", '<meta name="robots" content="noindex" />\n</head>');
   return { html, notFound, empty: !body };
@@ -62,6 +65,7 @@ const redirects: Record<string, string> = {
   "/quality-masonry-in-naperville-il": "/service-area",
   "/quality-masonry-in-glenview": "/service-area",
 };
+Object.assign(redirects, RETIRED_PAGE_REDIRECTS);
 for (const [slug, to] of Object.entries(RETIRED_BLOG_REDIRECTS)) redirects[`/blog/${slug}`] = to;
 for (const prefix of ["/service-area", "/concrete-services", "/masonry-services", "/commercial-bollard-installation"]) {
   for (const c of allCities) {

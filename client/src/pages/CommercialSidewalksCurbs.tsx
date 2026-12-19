@@ -153,7 +153,7 @@ export default function CommercialSidewalksCurbs() {
           <div className="grid md:grid-cols-3 gap-6">
             {[
               { title: "Parking Lot Concrete", link: "/parking-lot-concrete" },
-              { title: "Commercial Concrete Contractor", link: "/commercial-concrete-contractor" },
+              { title: "Commercial Concrete Contractor", link: "/commercial-concrete" },
               { title: "Commercial Retaining Walls", link: "/commercial-retaining-walls" },
               { title: "Loading Dock Concrete", link: "/loading-dock-concrete" },
               { title: "Industrial Concrete Slabs", link: "/industrial-concrete-slabs" },

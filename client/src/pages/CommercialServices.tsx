@@ -16,7 +16,7 @@ import { commercialServicesFaqItems as faqItems } from "@/data/faqData";
 const commercialConcreteServices = [
   {
     title: "Commercial Concrete Contractor",
-    link: "/commercial-concrete-contractor",
+    link: "/commercial-concrete",
     desc: "Full-service commercial concrete contractor for parking lots, sidewalks, loading docks, slabs, and ADA-compliant flatwork.",
     icon: <HardHat className="h-7 w-7 text-primary" />,
   },
@@ -62,12 +62,6 @@ const commercialConcreteServices = [
     desc: "Engineered commercial retaining walls for grade changes, erosion control, and property management. Block, poured concrete, and stone options.",
     icon: <Building2 className="h-7 w-7 text-primary" />,
   },
-  {
-    title: "Commercial Concrete Overview",
-    link: "/commercial-concrete",
-    desc: "Complete overview of our commercial concrete capabilities including flatwork, structural pours, and specialty applications.",
-    icon: <CheckCircle2 className="h-7 w-7 text-primary" />,
-  },
 ];
 
 const commercialMasonryServices = [
@@ -91,7 +85,7 @@ const commercialMasonryServices = [
   },
   {
     title: "Tuckpointing Contractor",
-    link: "/tuckpointing-contractor",
+    link: "/tuckpointing",
     desc: "Professional tuckpointing services for commercial properties. Mortar joint restoration, color matching, and waterproofing for brick buildings.",
     icon: <Shield className="h-7 w-7 text-primary" />,
   },
@@ -115,7 +109,7 @@ const commercialMasonryServices = [
   },
   {
     title: "Foundation Repair Contractor",
-    link: "/foundation-repair-contractor",
+    link: "/foundation-repair",
     desc: "Experienced foundation repair contractor for commercial and residential properties. Free assessments with honest recommendations.",
     icon: <CheckCircle2 className="h-7 w-7 text-primary" />,
   },

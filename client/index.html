@@ -17,21 +17,31 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
     <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- SSR_HERO_PRELOAD -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/montserrat.woff2" crossorigin>
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/inter.woff2" crossorigin>
+    <!-- Fonts are served from this site, so no outside request holds up the page -->
+    <style>
+      @font-face { font-family: 'Inter'; font-weight: 100 900; font-display: swap; src: url(/fonts/inter.woff2) format('woff2'); }
+      @font-face { font-family: 'Montserrat'; font-weight: 100 900; font-display: swap; src: url(/fonts/montserrat.woff2) format('woff2'); }
+    </style>
     <link rel="ai-content" href="https://rccmasonryconcrete.com/llms.txt" />
     <link rel="ai-content" href="https://rccmasonryconcrete.com/llms-full.txt" />
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-11137363763"></script>
     <script>
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
       gtag('config', 'AW-11137363763');
+      // Load Google's tag after the page itself, so it never slows the first view.
+      // Anything recorded before then waits in dataLayer.
+      addEventListener('load', function () {
+        var s = document.createElement('script');
+        s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=AW-11137363763';
+        document.head.appendChild(s);
+      });
     </script>
     <!-- SSR_GA4 -->
   </head>

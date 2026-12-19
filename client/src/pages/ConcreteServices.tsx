@@ -419,7 +419,7 @@ export default function ConcreteServices() {
                 <li><Link href="/pool-decks" className="text-slate-600 hover:text-primary transition-colors">Concrete Pool Deck Installation</Link></li>
                 <li><Link href="/concrete-repair" className="text-slate-600 hover:text-primary transition-colors">Professional Concrete Repair</Link></li>
                 <li><Link href="/garage-floors" className="text-slate-600 hover:text-primary transition-colors">Garage Floor & Slab Pouring</Link></li>
-                <li><Link href="/commercial-concrete-contractor" className="text-slate-600 hover:text-primary transition-colors">Commercial Concrete Contractor</Link></li>
+                <li><Link href="/commercial-concrete" className="text-slate-600 hover:text-primary transition-colors">Commercial Concrete Contractor</Link></li>
                 <li><Link href="/parking-lot-concrete" className="text-slate-600 hover:text-primary transition-colors">Parking Lot Concrete</Link></li>
                 <li><Link href="/warehouse-concrete-floors" className="text-slate-600 hover:text-primary transition-colors">Warehouse Concrete Floors</Link></li>
                 <li><Link href="/loading-dock-concrete" className="text-slate-600 hover:text-primary transition-colors">Loading Dock Concrete Repair</Link></li>

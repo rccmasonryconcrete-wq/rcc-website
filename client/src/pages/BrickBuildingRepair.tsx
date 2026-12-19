@@ -271,12 +271,11 @@ export default function BrickBuildingRepair() {
             <div>
               <h3 className="font-bold text-primary mb-3 text-sm uppercase tracking-wider">Masonry Services</h3>
               <ul className="space-y-2">
-                <li><Link href="/tuckpointing-contractor" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
-                <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Services</Link></li>
+                <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors">Tuckpointing Contractor</Link></li>
                 <li><Link href="/chimney-repair" className="text-slate-600 hover:text-primary transition-colors">Chimney Repair</Link></li>
                 <li><Link href="/commercial-masonry-contractor" className="text-slate-600 hover:text-primary transition-colors">Commercial Masonry Contractor</Link></li>
                 <li><Link href="/apartment-building-masonry-repair" className="text-slate-600 hover:text-primary transition-colors">Apartment Building Masonry</Link></li>
-                <li><Link href="/foundation-repair-contractor" className="text-slate-600 hover:text-primary transition-colors">Foundation Repair Contractor</Link></li>
+                <li><Link href="/foundation-repair" className="text-slate-600 hover:text-primary transition-colors">Foundation Repair Contractor</Link></li>
               </ul>
             </div>
             <div>

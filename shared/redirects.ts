@@ -19,7 +19,7 @@ export const RETIRED_BLOG_REDIRECTS: Record<string, string> = {
   "concrete-pool-deck-contractor-near-me": "/pool-decks",
   "concrete-curb-gutter-installation-near-me": "/commercial-sidewalks-curbs",
   "parking-lot-concrete-contractor-near-me": "/parking-lot-concrete",
-  "commercial-concrete-contractor-near-me": "/commercial-concrete-contractor",
+  "commercial-concrete-contractor-near-me": "/commercial-concrete",
   "concrete-sidewalk-replacement-near-me": "/concrete-sidewalks",
   "concrete-foundation-repair-near-me": "/foundation-repair",
   "concrete-steps-repair-near-me": "/concrete-steps",
@@ -28,3 +28,14 @@ export const RETIRED_BLOG_REDIRECTS: Record<string, string> = {
 export function isRetiredBlogSlug(slug: string): boolean {
   return Object.prototype.hasOwnProperty.call(RETIRED_BLOG_REDIRECTS, slug);
 }
+
+// Service pages merged into the stronger page for the same search (Dec 2026).
+// Each pair was competing for one search; the old address forwards.
+export const RETIRED_PAGE_REDIRECTS: Record<string, string> = {
+  "/tuckpointing-mchenry-county-il": "/tuckpointing",
+  "/tuckpointing-contractor": "/tuckpointing",
+  "/foundation-repair-contractor": "/foundation-repair",
+  "/retaining-walls-northern-illinois": "/retaining-walls",
+  "/commercial-concrete-contractor": "/commercial-concrete",
+  "/masonry-contractor-near-me": "/masonry-services",
+};

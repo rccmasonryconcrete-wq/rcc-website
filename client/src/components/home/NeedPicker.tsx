@@ -33,7 +33,7 @@ const paths = [
     primary: { label: "See commercial services", href: "/commercial-services" },
     links: [
       { label: "Commercial masonry", href: "/commercial-masonry-contractor" },
-      { label: "Commercial concrete", href: "/commercial-concrete-contractor" },
+      { label: "Commercial concrete", href: "/commercial-concrete" },
       { label: "Parking lots", href: "/parking-lot-concrete" },
       { label: "Safety bollards", href: "/commercial-bollard-installation" },
     ],

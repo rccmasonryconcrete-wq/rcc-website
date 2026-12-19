@@ -24,7 +24,7 @@ export default function FoundationRepair() {
   return (
     <div className="min-h-screen bg-concrete-pattern font-sans text-foreground">
       <SEO 
-        title="Foundation Repair in McHenry County, IL"
+        title="Foundation Repair in McHenry & Lake County, IL"
         description="Structural foundation repair in McHenry & Lake County, IL. Crack injection, wall stabilization & waterproofing by licensed contractors. Free estimates — (224) 441-5284."
         canonical="/foundation-repair"
         faqItems={faqItems}
