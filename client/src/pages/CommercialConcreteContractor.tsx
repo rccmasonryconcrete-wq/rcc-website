@@ -39,7 +39,8 @@ export default function CommercialConcreteContractor() {
               Licensed Commercial Contractor
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Commercial <span className="text-primary">Concrete Contractor</span>
+              Commercial <span>Concrete Contractor</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               RCC Masonry & Concrete is your full-service commercial concrete contractor in McHenry and Lake County. From parking lots and warehouse floors to loading docks and ADA-compliant flatwork, we deliver projects on time and built to last.

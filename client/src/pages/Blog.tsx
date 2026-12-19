@@ -91,7 +91,7 @@ export default function Blog() {
         <div className="container mx-auto px-4 md:px-6 relative z-20 max-w-5xl text-center">
           <p className="text-primary font-bold uppercase tracking-widest text-sm mb-4" data-testid="text-blog-label">RCC Masonry & Concrete Blog</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white font-heading leading-tight mb-6" data-testid="text-blog-heading">
-            Masonry & Concrete <span className="text-primary">Blog</span>
+            Masonry & Concrete <span>Blog</span>
           </h1>
           <p className="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto leading-relaxed" data-testid="text-blog-subtitle">
             Our comprehensive guides cover everything homeowners and business owners need to know about masonry and concrete work. From detailed cost breakdowns for tuckpointing and chimney repair to step-by-step guides on finding qualified contractors and understanding concrete maintenance, we share insider knowledge backed by 6 years of professional experience. Each article provides actionable advice to help you make informed decisions, prevent costly mistakes, and protect your investment in masonry and concrete improvements.

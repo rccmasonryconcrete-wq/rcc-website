@@ -1,3 +1,4 @@
+import NearbyWork from "@/components/NearbyWork";
 import { Phone, CheckCircle2, MapPin, ArrowRight, ChevronRight, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useParams } from "wouter";
@@ -520,7 +521,7 @@ export default function CityPage() {
             <MapPin className="h-4 w-4" /> {county}, Illinois
           </div>
           <h1 className="text-4xl md:text-6xl font-black text-white mb-6 font-heading leading-tight">
-            Top-Rated Masonry & Concrete Contractor in {city}, IL
+            Masonry & Concrete Contractor in {city}, IL
           </h1>
           <p className="text-xl md:text-2xl text-slate-300 mb-10 max-w-3xl mx-auto leading-relaxed">
             Licensed masonry & concrete contractor serving {city}, {county}{isNorthShoreCity(city) ? " — just minutes from our Northfield office at 2450 Waukegan Rd" : ""}. Expert tuckpointing, chimney repair, foundation stabilization, brick veneer, stone masonry, driveways, patios, stamped concrete, and commercial flatwork.
@@ -544,7 +545,7 @@ export default function CityPage() {
             <div className="flex">
               {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />)}
             </div>
-            <p className="text-white font-medium">5-Star Rated by {city} Homeowners</p>
+            <p className="text-white font-medium">Rated 4.8 out of 5 on Google</p>
           </div>
         </div>
       </section>
@@ -619,7 +620,7 @@ export default function CityPage() {
                 <CheckCircle2 className="w-8 h-8 text-primary" />
               </div>
               <h3 className="font-bold text-lg mb-2">Expert Craftsmanship</h3>
-              <p className="text-slate-600 text-sm">Thousands of completed masonry and concrete projects across Northern Illinois since 2020.</p>
+              <p className="text-slate-600 text-sm">500+ completed masonry and concrete projects across Northern Illinois since 2020.</p>
             </div>
           </div>
         </div>
@@ -680,6 +681,8 @@ export default function CityPage() {
           </div>
         </div>
       </section>
+
+      <NearbyWork city={city} county={county} />
 
       {data.testimonials.length > 0 && (
         <section className="py-20 bg-white border-b">

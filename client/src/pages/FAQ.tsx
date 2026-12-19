@@ -292,7 +292,7 @@ export default function FAQ() {
               Expert Answers
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Frequently Asked <span className="text-primary">Questions</span>
+              Frequently Asked <span>Questions</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-4 max-w-2xl mx-auto font-medium drop-shadow">
               62 expert answers to the most common questions about concrete and masonry services in Northern Illinois — written by the team at RCC Masonry & Concrete.

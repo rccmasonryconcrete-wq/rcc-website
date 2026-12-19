@@ -40,6 +40,7 @@ export default function ConcreteSidewalks() {
           <div className="container mx-auto px-4 max-w-5xl text-center">
             <h1 className="text-4xl md:text-6xl font-black mb-6 font-heading">
               Concrete <span className="text-primary">Sidewalks</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-xl text-slate-300 mb-10 leading-relaxed">
               Durable, trip-free walkways designed to last through Illinois winters.

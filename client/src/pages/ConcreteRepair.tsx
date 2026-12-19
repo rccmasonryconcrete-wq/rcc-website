@@ -47,7 +47,8 @@ export default function ConcreteRepair() {
               Fix It Before It Spreads
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Expert <span className="text-primary">Concrete Repair</span>
+              <span>Concrete Repair</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Cracked, sunken, or crumbling concrete doesn't always need full replacement. Our professional repair services restore structural integrity and curb appeal at a fraction of the cost — saving you time and money across McHenry and Lake County.

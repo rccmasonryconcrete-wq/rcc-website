@@ -45,7 +45,8 @@ export default function PoolDecks() {
               Beautiful & Safe Pool Surrounds
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Concrete <span className="text-primary">Pool Decks</span>
+              Concrete <span>Pool Decks</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Create a stunning, slip-resistant pool deck that's built to handle Illinois weather. From new pours to resurfacing existing decks, RCC Masonry & Concrete delivers pool surrounds that are as safe as they are beautiful.

@@ -60,6 +60,11 @@ export default function Home() {
               "image": "https://rccmasonryconcrete.com/images/rcc_new_driveway_residential.webp",
               "telephone": "+1-224-441-5284",
               "email": "rccmanagement@outlook.com",
+              "foundingDate": "2020",
+              "sameAs": [
+                "https://www.google.com/maps/place/RCC+Masonry+%26+Concrete/@42.328919,-88.1972363,17z/data=!3m1!4b1!4m6!3m5!1s0x880fc7ebbf39b2ff:0x8a734f3f0956b2c6!8m2!3d42.328919!4d-88.1972363!16s%2Fg%2F11vx0zcncc",
+                "https://mchenrychamberofcomm.chambermaster.com/list/member/rcc-masonry-and-concrete-9941"
+              ],
               "priceRange": "$$",
               "currenciesAccepted": "USD",
               "paymentAccepted": "Cash, Check, Credit Card",

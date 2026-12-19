@@ -51,7 +51,8 @@ export default function ChimneyRepair() {
               Safety & Structural Integrity
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Expert <span className="text-primary">Chimney Repair</span>
+              <span>Chimney Repair</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               From Level 2 inspections and flu cleaning to full structural rebuilds and custom caps. We keep your family safe and your chimney functioning perfectly through harsh Illinois winters.

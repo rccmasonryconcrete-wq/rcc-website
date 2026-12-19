@@ -49,7 +49,8 @@ export default function MasonryCleaning() {
               Restore & Protect Your Masonry
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Masonry <span className="text-primary">Cleaning</span>
+              Masonry <span>Cleaning</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Erase years of dirt, algae, and pollution stains. Then, lock out moisture permanently with commercial-grade silane-siloxane waterproofing that extends the life of your brick and stone.

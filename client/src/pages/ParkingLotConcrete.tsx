@@ -39,7 +39,8 @@ export default function ParkingLotConcrete() {
               Engineered for Heavy Traffic
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Parking Lot <span className="text-primary">Concrete</span>
+              Parking Lot <span>Concrete</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Concrete parking lots outlast asphalt by decades. RCC builds commercial parking surfaces engineered for heavy traffic, proper drainage, and full ADA compliance across McHenry and Lake County.

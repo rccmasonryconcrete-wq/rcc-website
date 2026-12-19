@@ -52,7 +52,8 @@ export default function Tuckpointing() {
               Restore & Protect Your Brickwork
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Professional <span className="text-primary">Tuckpointing</span>
+              <span>Tuckpointing</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Don't let crumbling mortar lead to expensive structural damage. We provide expert color-matched tuckpointing services across McHenry and Lake County to restore your masonry to its original strength and beauty.

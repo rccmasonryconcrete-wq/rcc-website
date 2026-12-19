@@ -100,7 +100,8 @@ export default function HistoricMasonryRestoration() {
               Pre-War & Historic Buildings
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Historic Masonry <span className="text-primary">Restoration</span> & Structural Preservation
+              Historic Masonry <span>Restoration</span> & Structural Preservation
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Pre-1920s brick and stone buildings weren't built with modern materials — and they can't be repaired with them. We restore historic masonry with period-compatible lime mortar, stabilize limestone and rubble foundations, and handle the historic district reviews and permits that come with older properties across McHenry and Lake County.

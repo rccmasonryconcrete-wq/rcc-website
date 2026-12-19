@@ -37,7 +37,8 @@ export default function BrickBuildingRepair() {
               Brick Repair Experts
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Brick Building <span className="text-primary">Repair</span>
+              Brick Building <span>Repair</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Complete brick building repair services — from tuckpointing repair and brick replacement to lintel repair and full masonry restoration. We restore brick buildings to their original strength and appearance.

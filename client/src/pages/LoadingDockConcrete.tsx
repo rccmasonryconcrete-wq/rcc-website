@@ -39,7 +39,8 @@ export default function LoadingDockConcrete() {
               Heavy-Duty Concrete Solutions
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Loading Dock <span className="text-primary">Concrete</span>
+              Loading Dock <span>Concrete</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Loading docks take more abuse than any other concrete surface on your property. RCC builds and repairs heavy-duty dock slabs engineered to withstand semi-truck traffic, forklift loads, and years of impact and abrasion.

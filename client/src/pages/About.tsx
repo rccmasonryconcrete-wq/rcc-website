@@ -43,7 +43,7 @@ export default function About() {
               Family-Owned Since 2020
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              About <span className="text-primary">RCC Masonry</span> & Concrete
+              About <span>RCC Masonry</span> & Concrete
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Built on hard work, transparent fixed-scope proposals, and craftsmanship that lasts. We're your trusted local masonry and concrete contractor in McHenry and Lake County, Illinois.

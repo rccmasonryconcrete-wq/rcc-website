@@ -34,8 +34,9 @@ export default function CommercialSidewalksCurbs() {
         <div className="container mx-auto px-4 md:px-6 relative z-20 max-w-4xl">
           <p className="text-primary font-bold uppercase tracking-widest text-sm mb-4">Commercial Concrete Services</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white font-heading leading-tight mb-6" data-testid="text-hero-heading">
-            Commercial Sidewalks <span className="text-primary">& Curbs</span>
-          </h1>
+            Commercial Sidewalks <span>& Curbs</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
+            </h1>
           <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium">
             ADA-compliant commercial sidewalks, curb and gutter installation, and trip hazard repair for commercial properties throughout McHenry and Lake County, IL.
           </p>

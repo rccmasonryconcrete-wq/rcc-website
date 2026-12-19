@@ -33,8 +33,9 @@ export default function CommercialBuildingRestoration() {
         <div className="container mx-auto px-4 md:px-6 relative z-20 max-w-4xl">
           <p className="text-primary font-bold uppercase tracking-widest text-sm mb-4">Commercial Masonry Services</p>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white font-heading leading-tight mb-6" data-testid="text-hero-heading">
-            Commercial Building <span className="text-primary">Restoration</span>
-          </h1>
+            Commercial Building <span>Restoration</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
+            </h1>
           <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium">
             Full-facade masonry restoration for commercial buildings. Expert tuckpointing, brick replacement, lintel repair, and historic preservation — protecting your building's value and structural integrity.
           </p>

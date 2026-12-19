@@ -147,8 +147,9 @@ export default function CommercialServices() {
             <Building2 className="h-4 w-4" /> Commercial Division
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-black text-white font-heading leading-tight mb-6" data-testid="text-hero-heading">
-            Commercial Masonry & <span className="text-primary">Concrete Services</span>
-          </h1>
+            Commercial Masonry & <span>Concrete Services</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
+            </h1>
           <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium">
             Full-service commercial masonry and concrete contractor serving McHenry & Lake County, IL. Parking lots, building restoration, foundation repair, warehouse floors, loading docks, and more — built to code and on schedule.
           </p>

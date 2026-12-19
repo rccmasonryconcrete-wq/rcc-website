@@ -9,9 +9,9 @@ import ProudlyServingSection from "@/components/ProudlyServingSection";
 import TrustBar from "@/components/TrustBar";
 import FinancingBanner from "@/components/FinancingBanner";
 import logoImage from "@assets/rcc-logo_1772650162043.webp";
-import mortarChart1 from "@assets/IMG_9322_1776118620337.JPG";
-import mortarChart2 from "@assets/IMG_9324_1776118620337.JPG";
-import mortarChart3 from "@assets/IMG_9326_1776118620331.JPG";
+import mortarChart1 from "@assets/IMG_9322_1776118620337.webp";
+import mortarChart2 from "@assets/IMG_9324_1776118620337.webp";
+import mortarChart3 from "@assets/IMG_9326_1776118620331.webp";
 import { mortarColorCatalog, mortarColorCategories } from "@/data/mortarColorCatalog";
 import type { MortarColor } from "@/data/mortarColorCatalog";
 

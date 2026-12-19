@@ -36,7 +36,7 @@ export default function UnevenSidewalkRepair() {
               Tripping Hazard & Liability Risk
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg" data-testid="text-page-title">
-              Uneven Sidewalk Repair <span className="text-primary">in McHenry & Lake County</span>
+              Uneven Sidewalk Repair <span>in McHenry & Lake County</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               Lifted, sunken, or heaved sidewalk panels are tripping hazards and liability risks for homeowners. RCC Masonry & Concrete levels, replaces, and reinforces sidewalk sections to eliminate hazards and bring your walkways up to code.

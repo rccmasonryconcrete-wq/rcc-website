@@ -26,7 +26,7 @@ export default function ContactUs() {
               Get In Touch
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg" data-testid="text-page-title">
-              Contact <span className="text-primary">RCC</span>
+              Contact <span>RCC</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-3xl font-medium drop-shadow leading-relaxed">
               Whether you need tuckpointing to protect your home from freeze-thaw damage, a new driveway, chimney repair, foundation crack injection, or commercial concrete work, RCC Masonry & Concrete is here to deliver expert craftsmanship. Our licensed, bonded team provides honest assessments and detailed written estimates with no pressure and no obligation. Contact us today for a free on-site inspection and quote. We respond quickly and work around your schedule.

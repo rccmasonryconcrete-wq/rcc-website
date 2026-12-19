@@ -64,7 +64,8 @@ export default function DrivewaysPatios() {
               Built to Last Through Every Season
             </div>
             <h1 className="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 drop-shadow-lg">
-              Professional <span className="text-primary">Driveways & Patios</span>
+              <span>Concrete Driveways & Patios</span>
+              <span className="block text-[0.48em] leading-snug mt-3"> in McHenry &amp; Lake County, IL</span>
             </h1>
             <p className="text-lg md:text-xl text-slate-200 mb-8 max-w-2xl font-medium drop-shadow">
               From cracked, sunken slabs to brand-new installations, RCC Masonry & Concrete delivers durable, expertly finished concrete driveways and patios designed to withstand Illinois freeze-thaw cycles for decades.

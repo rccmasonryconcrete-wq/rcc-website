@@ -1,3 +1,4 @@
+import { cityToSlug, isPriorityCitySlug } from "@shared/cities";
 import { Phone, MapPin, Calendar, Ruler, ArrowLeft, ChevronRight, Clock, Mail, Star, Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link, useParams } from "wouter";
@@ -346,6 +347,9 @@ export default function ProjectPage() {
     );
   }
 
+  const cityName = project.location.split(",")[0];
+  const cityPath = isPriorityCitySlug(cityToSlug(cityName)) ? `/service-area/${cityToSlug(cityName)}` : null;
+
   const relatedProjects = projects
     .filter((p) => p.slug !== project.slug && p.tags.some((t) => project.tags.includes(t)))
     .slice(0, 3);
@@ -376,7 +380,7 @@ export default function ProjectPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/85 via-slate-900/70 to-slate-800/50 z-10"></div>
           <img loading="eager" fetchPriority="high" 
             src={project.images[0]} 
-            alt={project.title}
+            alt={`${project.title} by RCC Masonry & Concrete in ${project.location}`}
             className="w-full h-full object-cover"
           />
         </div>
@@ -417,7 +421,7 @@ export default function ProjectPage() {
                     <div key={i} className={`rounded-lg overflow-hidden shadow-md ${i === 0 ? "md:col-span-2" : ""}`}>
                       <img loading="lazy" decoding="async" 
                         src={img} 
-                        alt={`${project.title} - Photo ${i + 1}`}
+                        alt={`${project.title} in ${project.location}, photo ${i + 1}`}
                         className="w-full h-auto object-cover hover:scale-105 transition-transform duration-500"
                         data-testid={`img-project-${i}`}
                       />
@@ -437,6 +441,7 @@ export default function ProjectPage() {
                       <div>
                         <div className="text-xs uppercase tracking-wider text-slate-400 font-bold">Location</div>
                         <div className="text-slate-800 font-semibold" data-testid="text-project-location">{project.location}</div>
+                        {cityPath && <Link href={cityPath} className="text-sm text-primary font-semibold hover:underline">More about our work in {cityName}</Link>}
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
@@ -487,7 +492,7 @@ export default function ProjectPage() {
                 <Link key={rp.slug} href={`/projects/${rp.slug}`}>
                   <div className="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transition-shadow cursor-pointer group" data-testid={`card-related-${rp.slug}`}>
                     <div className="aspect-[4/3] overflow-hidden">
-                      <img loading="lazy" decoding="async" src={rp.images[0]} alt={rp.title} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
+                      <img loading="lazy" decoding="async" src={rp.images[0]} alt={`${rp.title} in ${rp.location}`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
                     </div>
                     <div className="p-4">
                       <div className="flex flex-wrap gap-1 mb-2">
