@@ -51,7 +51,7 @@ export function HeroWall() {
         </div>
       </section>
       <section className="hs hs-area">
-        <img src="/images/rcc_stamped_patio_firepit.webp" alt="Patio with a fire pit and stone seat walls built by RCC" width={1179} height={871} decoding="async" />
+        <img src="/images/home_hero-1024.webp" srcSet="/images/home_hero-640.webp 640w, /images/home_hero-1024.webp 1024w, /images/home_hero-1600.webp 1400w" sizes="(max-width: 800px) 100vw, 58vw" alt="Home with a stone chimney and stone walls" width={1400} height={1050} decoding="async" />
         <div>
           <h2>Serving McHenry County, Lake County and the North Shore</h2>
           <p>Licensed, bonded and insured. Based in Lakemoor, with quotes back within 24 hours.</p>
