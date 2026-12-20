@@ -65,4 +65,4 @@ jobs:
         run: |
           [ -s urls.txt ] || exit 0
           jq -Rn '{host:"rccmasonryconcrete.com", key:"7c1f0e5ad2b94d6f8e3a4b5c6d7e8f90", urlList:[inputs]}' urls.txt > body.json
-          curl -sS -o /dev/null -w "IndexNow answered %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d @body.json
+          curl -sS -w "\nIndexNow answered %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d @body.json
