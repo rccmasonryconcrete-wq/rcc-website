@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "where-to-pile-snow-away-from-foundation",
+    category: "how-to",
+    title: "Quick Fact: Where You Pile Your Snow Matters to Your Foundation",
+    metaTitle: "Where to Pile Snow Near Your Foundation | RCC Masonry",
+    metaDescription:
+      "Snow banked against your house melts right where your foundation is weakest. How far to move it, why it matters, and what to check this winter.",
+    excerpt:
+      "Every shovelful of snow you toss against the house is water you will have to deal with later. Here's why snow piles belong a few feet away from your foundation, brick and window wells, and the simple numbers extension engineers use.",
+    date: "December 21, 2026",
+    dateISO: "2026-12-21",
+    readTime: "3 min read",
+    heroImage: "/images/foundation_repair_2.webp",
+  },
+  {
     slug: "white-stains-on-brick-efflorescence",
     category: "masonry",
     title: "White Stains on Brick: What Efflorescence Is Telling You and How to Remove It",

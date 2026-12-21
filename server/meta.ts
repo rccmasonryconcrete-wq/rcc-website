@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "where-to-pile-snow-away-from-foundation": {
+    title: "Where to Pile Snow So It Doesn't Hurt Your Foundation",
+    description: "Snow banked against your house melts right where your foundation is weakest. How far to move it, why it matters, and what to check this winter.",
+    datePublished: "2026-12-21",
+  },
   "white-stains-on-brick-efflorescence": {
     title: "White Stains on Brick: What Efflorescence Is Telling You",
     description: "White powder on brick is usually efflorescence: salt left behind by moving water. What causes it, why it shows up in winter, and how to remove it safely.",

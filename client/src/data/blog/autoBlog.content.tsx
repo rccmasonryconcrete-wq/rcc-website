@@ -6,6 +6,76 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "where-to-pile-snow-away-from-foundation": {
+    faqItems: [
+      {
+        question: "How far from my house should I pile snow?",
+        answer:
+          "North Dakota State University Extension says that where the ground slopes away from the house at about 1 inch per foot, moving snow just 3 to 5 feet away reduces snowmelt problems. If your yard is flatter than that, or slopes toward the house, move it farther.",
+      },
+      {
+        question: "Can snow piled against the house cause a wet basement?",
+        answer:
+          "Yes. When snow melts, the water can run down along the basement walls and seep in, especially through cracks or gaps. NDSU Extension estimates that piled or compacted snow holds about 2 to 3 gallons of water per cubic foot.",
+      },
+      {
+        question: "Should I clear snow out of my window wells?",
+        answer:
+          "Yes. The City of Winnipeg's spring-melt guidance specifically recommends removing snow that has collected in window wells, since the meltwater sits right against the foundation and the window.",
+      },
+      {
+        question: "How far should downspouts carry water from the house?",
+        answer:
+          "University of Maryland Extension recommends sending downspout water at least 5 feet from homes with crawlspaces and 10 feet from homes with basements, onto ground that can soak it up.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          After a big snowfall, the easiest place to throw snow is right next to the house. It feels harmless while it is frozen. But every pile is stored water, and when it melts it lands exactly where your <Link href="/foundation-repair" className="text-primary font-semibold hover:underline">foundation</Link> is most likely to let it in.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Quick Fact</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Snow holds more water than it looks like. North Dakota State University (NDSU) Extension estimates that drifted, piled or compacted snow holds about <strong>2 to 3 gallons of water per cubic foot</strong>. A pile 10 feet high and 20 feet across can hold 2,000 to 3,000 gallons. Bank snow against the house and much of that water can run down along the basement walls when it thaws.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The good news is that you don't have to move it far. NDSU Extension says that if the ground slopes away from the house at about 1 inch per foot, moving snow just <strong>3 to 5 feet</strong> from the house will reduce problems.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why It Matters for Masonry and Concrete</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Water that soaks in along a foundation looks for any way inside: a hairline crack, a gap where a pipe passes through, or a joint between the wall and the floor. Over time that is how small <Link href="/foundation-wall-crack-repair" className="text-primary font-semibold hover:underline">foundation wall cracks</Link> turn into damp basements.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Brick and stone above the ground are affected too. A snowbank against a wall keeps the bottom courses wet for weeks, and in Northern Illinois that wet masonry goes through <Link href="/learn/freeze-thaw" className="text-primary font-semibold hover:underline">freeze-thaw cycles</Link> all winter. On brick veneer, a bank of snow can also bury the <Link href="/blog/what-are-weep-holes-in-brick-walls" className="text-primary font-semibold hover:underline">weep holes</Link> near the base of the wall that let water drain out from behind the brick.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">A Quick Winter Checklist</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Pile snow at least a few feet out</strong>, on ground that slopes away from the house, not against the walls, steps or patio edge.</li>
+          <li><strong>Clear window wells.</strong> The City of Winnipeg, which deals with a lot of spring melt, specifically recommends removing snow that collects in them.</li>
+          <li><strong>Point downspouts away.</strong> University of Maryland Extension suggests carrying roof water at least 5 feet from homes with crawlspaces and 10 feet from homes with basements.</li>
+          <li><strong>Test the sump pump</strong> before the thaw by pouring water into the pit, and keep its discharge hose on sloped ground so it drains and doesn't freeze.</li>
+        </ul>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">When to Call Someone</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          If you already see damp spots inside after a thaw, cracks in the foundation, crumbling brick near the ground, or concrete next to the house that has sunk and now tips water toward the walls, it's worth having it looked at before spring. Settled slabs can often be fixed; see our page on <Link href="/sinking-concrete-driveway-repair" className="text-primary font-semibold hover:underline">sinking concrete repair</Link>.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete repairs foundations, brick and concrete across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.ag.ndsu.edu/news/newsreleases/2011/feb-28-2011/reduce-snowmelt-problems-now" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">North Dakota State University Extension, Reduce Snowmelt Problems Now</a></li>
+          <li><a href="https://extension.umd.edu/sites/extension.umd.edu/files/2021-03/Downspout_ExtensionBrief.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">University of Maryland Extension, Disconnecting and Redirecting Your Downspouts</a></li>
+          <li><a href="https://www.winnipeg.ca/people-culture/our-city-our-stories/5-tips-keeping-your-basement-dry-during-spring-melt" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">City of Winnipeg, 5 Tips for Keeping Your Basement Dry During the Spring Melt</a></li>
+        </ul>
+      </>
+    ),
+  },
   "white-stains-on-brick-efflorescence": {
     faqItems: [
       {
