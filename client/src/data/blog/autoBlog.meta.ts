@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "mortar-joint-profiles-weather-resistance",
+    category: "masonry",
+    title: "Mortar Joint Profiles: Why the Shape of the Joint Decides How Long Your Brick Lasts",
+    metaTitle: "Mortar Joint Profiles and Weather | RCC Masonry",
+    metaDescription:
+      "Concave, V, struck, raked, flush: the shape of a mortar joint changes how well a wall sheds water. Which profiles hold up to Illinois winters and why.",
+    excerpt:
+      "Look closely at the mortar between your bricks and you'll see it has a shape. That shape isn't only for looks. Some joint profiles shed rain and snowmelt; others give water a ledge to sit on. Here's how to tell them apart and why it matters in a freeze-thaw climate.",
+    date: "December 23, 2026",
+    dateISO: "2026-12-23",
+    readTime: "7 min read",
+    heroImage: "/images/rcc_historic_brick_restoration.webp",
+  },
+  {
     slug: "where-to-pile-snow-away-from-foundation",
     category: "how-to",
     title: "Quick Fact: Where You Pile Your Snow Matters to Your Foundation",

@@ -6,6 +6,117 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "mortar-joint-profiles-weather-resistance": {
+    faqItems: [
+      {
+        question: "What is the best mortar joint for outdoor brick walls?",
+        answer:
+          "For walls exposed to weather, the concave joint is the standard recommendation. The Brick Industry Association says concave, V and grapevine joints best resist water penetration because tooling presses the mortar against the brick and makes a dense surface. The Portland Cement Association calls the concave joint the most popular and durable of all joints.",
+      },
+      {
+        question: "Are raked mortar joints bad?",
+        answer:
+          "Raked joints are not recommended for walls exposed to weather. The raking tool scoops mortar out of the joint instead of compacting it, and it leaves a small shelf on the top of each brick where water can sit. The Concrete Masonry & Hardscapes Association notes that a raked joint is not weather-resistant. It's fine indoors.",
+      },
+      {
+        question: "When should mortar joints be tooled?",
+        answer:
+          "When the mortar is thumbprint hard: pressing your thumb into it leaves a clear print, but no mortar sticks to your thumb. Tooling too early smears mortar and can lighten the joint color; tooling too late means the surface can't be properly compacted.",
+      },
+      {
+        question: "Should new mortar match the old joint shape when tuckpointing?",
+        answer:
+          "Yes, especially on older buildings. The National Park Service's guidance on repointing says new mortar should match the historic mortar in color, texture and tooling, so the repaired wall looks and behaves like the original.",
+      },
+      {
+        question: "Can I tell what kind of joint I have just by looking?",
+        answer:
+          "Usually. A concave joint looks like a shallow, smooth curve pressed into the mortar. A V joint has a crisp groove. A raked joint sits recessed behind the brick face with a flat back. A struck joint slopes inward from top to bottom, leaving a ledge at the bottom of each joint.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          Most people look at a brick wall and see the brick. Masons look at the mortar. Run a finger along the joints on your house and you'll notice they have a shape: a smooth curve, a sharp groove, a flat face, or a recess set back behind the brick. That shape is called the joint profile, and it does more than set the look of the wall. It decides whether rain and snowmelt run off the wall or sit on it, and that matters a lot in a <Link href="/learn/freeze-thaw" className="text-primary font-semibold hover:underline">freeze-thaw climate</Link> like ours.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What "Tooling" a Joint Means</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          When a mason lays brick, the mortar squeezes out of the joints. Once it firms up a little, the mason runs a metal tool called a jointer along each joint. This step is called tooling, and it does two jobs at once: it gives the joint its final shape, and it presses the mortar tight against the edges of the brick.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          That second job is the one most homeowners never hear about. The Brick Industry Association (BIA) explains that the best joints produce "a dense and weather-tight surface" because the mortar is pressed against the brick and consolidated as it is tooled. A well-compacted joint has fewer tiny gaps where it meets the brick, and those hairline gaps are one of the main ways water gets into a wall.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Timing matters too. Both the BIA and the Concrete Masonry &amp; Hardscapes Association (CMHA) say joints should be tooled when the mortar is <strong>"thumbprint hard"</strong>: you can press a clear thumbprint into it, but no mortar comes off on your thumb. Tool too early and the mortar smears onto the brick and the joint can dry lighter in color. Tool too late and the surface can't be properly compacted, and the joint can come out darker.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Common Joint Profiles, From Best to Worst Outdoors</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The industry groups agree on the basic rule. CMHA puts it simply: for walls exposed to weather, use tooled joints that compact the mortar and don't create ledges that hold water. Here is how the common profiles stack up.
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Concave.</strong> A shallow curved groove made with a rounded jointer. It is the default for good reason. The Portland Cement Association (PCA) calls it "the most popular and durable of all joints," and CMHA says that unless something else is specified, joints should be tooled to a concave profile. The curve compacts the mortar and lets water run down and off the wall face.</li>
+          <li><strong>V joint.</strong> A crisp V-shaped groove. It is tooled and compacted like a concave joint, and BIA groups it with concave as one of the profiles that best resist water. It casts a sharper shadow line, which some people prefer for the look.</li>
+          <li><strong>Grapevine.</strong> A narrow line pressed into a flush joint, common on older and reproduction brickwork. BIA lists it with concave and V as weather-resistant. CMHA is more cautious, noting that it sheds water but doesn't get quite the same surface compaction.</li>
+          <li><strong>Weathered.</strong> The mortar slopes inward from the bottom of the upper brick so the joint leans out at the bottom. Sources differ here: PCA ranks it among the next most durable after concave, while BIA and CMHA don't put it in their recommended group for exterior walls because of how it is formed and compacted.</li>
+          <li><strong>Struck.</strong> The reverse of weathered: the joint is recessed at the bottom, which leaves a little shelf along the top edge of each brick below. CMHA warns that this shape "provides a ledge for rain, ice or snow" and is not recommended for walls exposed to weather.</li>
+          <li><strong>Raked.</strong> The mortar is scraped back behind the face of the brick, up to about 1/2 inch deep according to CMHA, leaving a square recess. It creates strong shadow lines and is popular on modern buildings, but the raking removes mortar instead of compacting it, and it leaves a ledge at every course. CMHA says plainly that the raked joint is not weather-resistant.</li>
+          <li><strong>Beaded.</strong> A rounded bead of mortar sticks out from the wall. It looks traditional, but CMHA notes the bead can collect water, ice or snow and doesn't recommend it for weather-exposed walls.</li>
+          <li><strong>Flush and extruded.</strong> A flush joint is simply cut off level with the brick face, without much compaction; it is usually meant for walls that will be plastered or stuccoed. An extruded (or "squeezed") joint is the mortar left as it oozed out. Both are generally reserved for interior walls.</li>
+        </ul>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why This Matters More in Northern Illinois</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A little ledge of mortar sounds harmless. But every course of brick on a wall with struck or raked joints has one, and every one of them catches rain, sleet and melting snow. Water that sits on a ledge has time to soak into the brick and the mortar instead of running off.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          In a mild climate that might not matter much; the PCA notes that joints in milder climates and on interior walls can be finished in any style. Here, wet masonry freezes and thaws many times each winter. Water expands as it freezes, and over the years that is what loosens mortar, pops the faces off bricks (<Link href="/spalling-brick-repair" className="text-primary font-semibold hover:underline">spalling</Link>) and leaves the white salt stains of <Link href="/blog/white-stains-on-brick-efflorescence" className="text-primary font-semibold hover:underline">efflorescence</Link>. A joint that sheds water simply gives freeze-thaw less to work with.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          None of this means a house with raked joints is doomed. Plenty of well-built walls use them, and a wall also depends on good flashing, open <Link href="/blog/what-are-weep-holes-in-brick-walls" className="text-primary font-semibold hover:underline">weep holes</Link>, gutters and full mortar joints. It does mean those walls are worth watching more closely, especially on sides that take the most wind-driven rain.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What It Means When You Repoint</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          When worn mortar is ground out and replaced, called <Link href="/tuckpointing" className="text-primary font-semibold hover:underline">tuckpointing</Link> or repointing, the new joints get tooled too. This is where the profile question comes back:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Match the original on older buildings.</strong> The National Park Service's Preservation Brief 2 says new mortar must match the historic mortar in color, texture and tooling. A mismatched joint profile is one of the quickest ways to make a repair stand out, and on historic brick it changes the character of the wall. See our page on <Link href="/historic-masonry-restoration" className="text-primary font-semibold hover:underline">historic masonry restoration</Link>.</li>
+          <li><strong>Remove enough old mortar.</strong> The same brief says old mortar should be removed to a depth of at least 2 to 2-1/2 times the width of the joint, which works out to roughly 1/2 to 1 inch for most brick joints. A thin skim of new mortar over old, crumbling mortar won't stay put.</li>
+          <li><strong>Don't overfill.</strong> The NPS cautions that overfilled joints hide the real joint width and change the look of the brickwork, and on old brick with worn, rounded edges, a thin feather edge of mortar spread over the brick face breaks off easily and lets water in.</li>
+          <li><strong>Mind the mortar itself.</strong> On older brick the new mortar should be softer and more vapor-permeable than the brick. We covered that in more detail in <Link href="/blog/lime-mortar-vs-portland-cement-historic-brick" className="text-primary font-semibold hover:underline">lime mortar vs. Portland cement</Link>. The <Link href="/mortar-colors" className="text-primary font-semibold hover:underline">mortar color</Link> should be matched as well.</li>
+        </ul>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What to Look for on Your Own Walls</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          You don't need a ladder for a first look. On a dry day, walk around the house and check:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>The shape of the joints.</strong> Curved or V-grooved joints are the weather-friendly kind. Recessed or sloped joints with ledges are worth keeping an eye on.</li>
+          <li><strong>Joints that have eroded.</strong> Even a good concave joint wears back over decades. If the mortar has receded well behind the brick face, it is now acting like a raked joint, ledge and all. Our guide to <Link href="/blog/signs-brick-building-needs-tuckpointing" className="text-primary font-semibold hover:underline">signs your brick needs tuckpointing</Link> has more on this.</li>
+          <li><strong>Where the damage gathers.</strong> Crumbling joints, stains or spalled brick concentrated under windowsills, near downspouts or low on the wall point to where water is sitting longest.</li>
+          <li><strong>Patchy repairs.</strong> Old repairs smeared over the brick or tooled to a different shape than the rest of the wall may not be compacted well and often fail first.</li>
+        </ul>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Bottom Line</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The shape of a mortar joint is a small detail with a long reach. A compacted, curved or V-shaped joint helps a wall shed water for decades; a joint with a ledge gives water a place to sit. When it's time to repoint, ask how the joints will be tooled and make sure the profile matches the rest of the wall.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete repoints and repairs brick, block and stone across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://gobrick.com/media/file/7b-water-penetration-resistance-construction-and-workmanship.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 7B: Water Penetration Resistance, Construction and Workmanship</a></li>
+          <li><a href="https://www.cmha.org/resource/tek-05-16/" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Concrete Masonry &amp; Hardscapes Association, TEK 05-16: Aesthetic Design With Concrete Masonry</a></li>
+          <li><a href="https://www.cement.org/materials-applications/masonry/masonry-construction/joint-types-and-weather-resistance" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Portland Cement Association, Joint Types and Weather Resistance</a></li>
+          <li><a href="https://www.nps.gov/orgs/1739/upload/preservation-brief-02-repointing.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">National Park Service, Preservation Brief 2: Repointing Mortar Joints in Historic Masonry Buildings</a></li>
+        </ul>
+      </>
+    ),
+  },
   "where-to-pile-snow-away-from-foundation": {
     faqItems: [
       {

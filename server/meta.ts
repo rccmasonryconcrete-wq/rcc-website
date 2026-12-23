@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "mortar-joint-profiles-weather-resistance": {
+    title: "Mortar Joint Profiles: Why the Shape of the Joint Matters",
+    description: "Concave, V, struck, raked, flush: the shape of a mortar joint changes how well a wall sheds water. Which profiles hold up to Illinois winters and why.",
+    datePublished: "2026-12-23",
+  },
   "where-to-pile-snow-away-from-foundation": {
     title: "Where to Pile Snow So It Doesn't Hurt Your Foundation",
     description: "Snow banked against your house melts right where your foundation is weakest. How far to move it, why it matters, and what to check this winter.",
