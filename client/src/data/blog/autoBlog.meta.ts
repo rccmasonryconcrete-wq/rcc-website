@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "chimney-crown-cracks-winter",
+    category: "chimney",
+    title: "Quick Fact: The Concrete Top of Your Chimney Is Its Roof",
+    metaTitle: "Chimney Crown Cracks: Why They Matter | RCC Masonry",
+    metaDescription:
+      "The concrete slab on top of a chimney is its crown. Why thin mortar crowns crack, what a good one looks like, and what to check this winter.",
+    excerpt:
+      "The flat-looking slab at the very top of a masonry chimney is called the crown, and it does the same job a roof does for your house. Here's why so many crowns crack, what a well-built one looks like, and what to look for while the fireplace is getting its holiday use.",
+    date: "December 25, 2026",
+    dateISO: "2026-12-25",
+    readTime: "3 min read",
+    heroImage: "/images/rcc_chimney_cap_roof.webp",
+  },
+  {
     slug: "mortar-joint-profiles-weather-resistance",
     category: "masonry",
     title: "Mortar Joint Profiles: Why the Shape of the Joint Decides How Long Your Brick Lasts",

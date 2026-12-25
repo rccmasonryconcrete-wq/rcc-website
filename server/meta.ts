@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "chimney-crown-cracks-winter": {
+    title: "The Concrete Top of Your Chimney Is Its Roof",
+    description: "The concrete slab on top of a chimney is its crown. Why thin mortar crowns crack, what a good one looks like, and what to check this winter.",
+    datePublished: "2026-12-25",
+  },
   "mortar-joint-profiles-weather-resistance": {
     title: "Mortar Joint Profiles: Why the Shape of the Joint Matters",
     description: "Concave, V, struck, raked, flush: the shape of a mortar joint changes how well a wall sheds water. Which profiles hold up to Illinois winters and why.",

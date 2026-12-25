@@ -6,6 +6,74 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "chimney-crown-cracks-winter": {
+    faqItems: [
+      {
+        question: "What is a chimney crown?",
+        answer:
+          "The crown, sometimes called the chimney wash, is the cement-based slab that covers the top of a masonry chimney, from the flue liner out to the outer edge of the brick. Its job is to shed rain and snowmelt away from the chimney.",
+      },
+      {
+        question: "Is a chimney crown the same as a chimney cap?",
+        answer:
+          "Not quite. The crown is the masonry or concrete top of the chimney. A chimney cap, or rain cover, is usually a metal cover that sits over the flue opening to keep out rain, snow and animals. The Chimney Safety Institute of America treats them as two separate items, and a full-width cap can also help protect the crown.",
+      },
+      {
+        question: "Why do chimney crowns crack?",
+        answer:
+          "Many crowns are just a thin layer of mortar troweled over the top, and those usually crack from shrinkage. Crowns that are bonded tight to the flue liner can also crack when the liner heats up and expands. Once water gets into a crack, freezing and thawing widens it.",
+      },
+      {
+        question: "Can I seal or paint over a cracked chimney crown?",
+        answer:
+          "The Chimney Safety Institute of America says paint or clear sealers should never be used on chimney masonry, and that any water repellent should go on only after repairs are made and should be fully vapor permeable. A badly cracked or crumbling crown generally needs to be repaired or replaced rather than coated.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          This time of year a lot of fireplaces get their biggest workout. While you're enjoying the fire, it's worth knowing about the one part of the chimney you probably never see: the slab on the very top. It's called the crown, and it does the same job for your chimney that the roof does for your house.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Quick Fact</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A chimney stands in the weather on every side, and the crown is its only flat, upward-facing surface. The Chimney Safety Institute of America (CSIA) describes it as the top element of a masonry chimney, sealing everything from the flue liner to the outer edge. If the crown lets water in, that water goes straight down into the brick and mortar below.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The trouble is that many crowns aren't built like a roof at all. Masonry Magazine, published by the Mason Contractors Association of America, notes that many are just a thin coat of mortar troweled over the top, and that these usually crack from shrinkage. The CSIA says the same thing about common mortar mix: it will crack, chip or deteriorate.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What a Good Crown Looks Like</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>It slopes.</strong> The top should pitch down from the flue toward the edges so water runs off instead of sitting.</li>
+          <li><strong>It overhangs.</strong> The CSIA recommends the crown project at least 2 inches past every side of the chimney, with a drip edge underneath so runoff falls clear instead of running down the brick.</li>
+          <li><strong>It isn't glued to the flue.</strong> The clay flue liner grows when it heats up. Masonry Magazine recommends leaving a small gap (about 3/8 to 1/2 inch) around the liner filled with a flexible sealant, so the liner can move without cracking the crown.</li>
+          <li><strong>It's thick enough to last.</strong> The Brick Industry Association warns against crowns that taper to a thin, feathered edge, and calls for reinforcement in cast-in-place crowns to control cracking from shrinkage and temperature changes.</li>
+          <li><strong>The flue sticks up above it.</strong> The Brick Industry Association calls for the flue liner to extend at least 2 inches above the crown.</li>
+        </ul>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why It Matters in Northern Illinois</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A hairline crack in a crown doesn't stay small here. Water gets in, freezes, expands and pushes the crack wider, over and over through the winter. That's the <Link href="/learn/freeze-thaw" className="text-primary font-semibold hover:underline">freeze-thaw cycle</Link> at work. Over time the water reaches the mortar joints and brick below, and the CSIA notes it can also rust steel and cast-iron parts like the damper and cause musty odors when it mixes with creosote.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What to Check</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          You don't need to climb on the roof. From the ground with binoculars, or from a window, look for cracks or missing chunks at the top, brick or mortar near the top that looks crumbly or stained, and white staining (<Link href="/blog/white-stains-on-brick-efflorescence" className="text-primary font-semibold hover:underline">efflorescence</Link>) on the chimney. Inside, watch for water stains near the fireplace or a damp, musty smell. If you see any of these, our list of <Link href="/blog/how-to-know-when-chimney-needs-repair" className="text-primary font-semibold hover:underline">chimney warning signs</Link> covers what else to look for.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete handles <Link href="/chimney-repair" className="text-primary font-semibold hover:underline">chimney repair</Link>, including crowns, across McHenry and Lake County, IL. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.csia.org/water_and_masonry" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Chimney Safety Institute of America, Water and Your Masonry Chimney</a></li>
+          <li><a href="https://www.masonrymagazine.com/masonry-chimney-checklist-for-weather-resistance/" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Masonry Magazine (Mason Contractors Association of America), Masonry Chimney Checklist for Weather Resistance</a></li>
+          <li><a href="https://www.gobrick.com/media/file/19b-residential-chimneys---design-and-construction.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 19B: Residential Chimneys, Design and Construction</a></li>
+        </ul>
+      </>
+    ),
+  },
   "mortar-joint-profiles-weather-resistance": {
     faqItems: [
       {
