@@ -6,6 +6,123 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "should-you-seal-brick-water-repellent": {
+    faqItems: [
+      {
+        question: "Does brick need to be sealed?",
+        answer:
+          "Usually not. The Brick Industry Association says a water repellent is not necessary for water resistance in normal exposure when the materials, detailing, construction and maintenance are sound. The General Services Administration's historic preservation guidance goes further and calls masonry water repellents generally not necessary and not recommended.",
+      },
+      {
+        question: "Can sealing brick cause spalling?",
+        answer:
+          "It can, with the wrong product or the wrong wall. Film-forming coatings slow evaporation, so if water is still getting into the wall, it gets trapped behind the coating. In freezing weather that moisture, and salts carried with it, can break the face off the brick. The Brick Industry Association does not recommend film-forming coatings on brick in freezing climates for that reason.",
+      },
+      {
+        question: "Will a sealer stop water coming through my mortar joints?",
+        answer:
+          "Probably not. Most water gets into brick walls through mortar joints and cracks, and the Brick Industry Association notes that penetrating repellents seldom stop water through cracks wider than about 0.02 inch. Worn or cracked joints need to be repointed.",
+      },
+      {
+        question: "How long does a brick water repellent last?",
+        answer:
+          "It depends on the type. The Brick Industry Association says most coatings must be reapplied every 5 to 15 years. It lists silanes and siloxanes at 10 years or more, acrylics at 5 to 7 years, and some silicone products as needing reapplication about once a year.",
+      },
+      {
+        question: "Will a sealer get rid of efflorescence?",
+        answer:
+          "Not reliably. A breathable repellent may reduce efflorescence somewhat, but the GSA warns that salts can build up just behind the treated surface and cause spalling. The better fix is finding and stopping the water that is carrying the salts.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          Walk down the masonry aisle at any home store and you'll find clear sealers for brick, sold with promises of keeping water out and protecting against winter. In a place like Northern Illinois, where brick gets soaked and frozen over and over every winter, that sounds like cheap insurance. The organizations that study brick for a living are a lot more cautious. Most brick walls don't need a clear coating at all, and the wrong one can make winter damage worse instead of better.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Brick Is Supposed to Get Wet and Dry Out</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Brick and mortar are porous. A brick wall takes on some water when it rains and gives it back as vapor when the weather dries out. A well-built wall is designed around that: water that gets past the face drains down behind the brick and out through flashing and <Link href="/blog/what-are-weep-holes-in-brick-walls" className="text-primary font-semibold hover:underline">weep holes</Link>, and the rest evaporates.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The trouble starts when water gets in and can't get out. Wet masonry that freezes is what pops the faces off bricks (<Link href="/spalling-brick-repair" className="text-primary font-semibold hover:underline">spalling</Link>), crumbles mortar, and leaves the white salt deposits of <Link href="/blog/white-stains-on-brick-efflorescence" className="text-primary font-semibold hover:underline">efflorescence</Link>. So the question with any coating is not only "does it keep water out?" but also "does it still let the wall dry?"
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What the Experts Actually Say</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The Brick Industry Association (BIA), in its technical note on clear coatings, says a water repellent is <strong>"not necessary to achieve water resistance"</strong> on brick in normal exposure, as long as the materials, detailing, construction and upkeep are sound. It also does not recommend them on newly built brick walls designed to drain.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The U.S. General Services Administration, which looks after many historic federal buildings, puts it more bluntly: masonry water repellents are "generally not necessary and not recommended." The National Park Service's preservation guidance on cleaning and water-repellent treatments takes the same line: a building that is kept watertight and in good repair generally doesn't need one, and coatings are not permanent, so they have to be put on again.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Two Very Different Kinds of "Sealer"</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A lot of products get called sealers, but they fall into two groups that behave very differently on brick:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Film-forming coatings</strong>, such as acrylics, urethanes and some silicone products, leave a thin layer on the surface. The BIA says they slow evaporation, and if the source of the water isn't fixed they can cause clouding and spalling. Its conclusion is that film-forming products are not recommended for brick in climates with freezing weather. That includes ours.</li>
+          <li><strong>Penetrating repellents</strong>, mainly silanes and siloxanes, soak into the surface, up to about 3/8 inch according to the BIA, and coat the walls of the pores instead of bridging over them. That lets water vapor keep escaping far better than a film does. The GSA notes that siloxanes give good water repellency on both brick and more alkaline materials like concrete. Silanes work less well on brick on their own; the BIA says they need an added catalyst on less alkaline surfaces like brick.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          If a coating is used at all, the BIA recommends a breathable one, and suggests a treated sample should lose no more than about 10 percent of its ability to pass water vapor compared with untreated brick. "Breathable" on a label is a good sign, but it is not the same as a test result.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why a Sealer Won't Fix a Leaky Wall</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Most water doesn't soak in through the face of a good brick. The BIA says it usually gets in through the mortar joints and through cracks, and that penetrating repellents seldom stop water through cracks wider than about 0.02 inch, roughly the thickness of a few sheets of paper. A coating sprayed over worn joints, open cracks or a failed flashing leaves the real leak where it was.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          It can also make things worse. The GSA points out that repellents slow evaporation, so moisture rising from the ground can climb higher in a wall. And salts carried by that moisture can collect just behind the treated surface, where they can break off the face of the brick, which is exactly the damage people were hoping to prevent. The NPS adds that a coating should never go onto a damp wall.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Fix These First</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Before anyone talks about a coating, the BIA lays out the repairs to make first. In plain terms:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Repoint worn or cracked mortar joints.</strong> This is the single most common fix. See our page on <Link href="/tuckpointing" className="text-primary font-semibold hover:underline">tuckpointing</Link>.</li>
+          <li><strong>Replace spalled or broken brick</strong>, and fill gaps and separations in the wall.</li>
+          <li><strong>Redo failed sealant</strong> around windows, doors and other openings. Our <Link href="/caulking-expansion-joints" className="text-primary font-semibold hover:underline">caulking and expansion joint</Link> page covers this.</li>
+          <li><strong>Clear the weep holes and repair flashing</strong> so water behind the brick has a way out.</li>
+          <li><strong>Handle roof water.</strong> The NPS lists leaking roofs, clogged gutters and downspouts, and missing mortar among the moisture problems to correct before any treatment.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          After those repairs, the BIA advises waiting several months to see how the wall behaves before deciding whether a coating is needed at all. Very often it isn't.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">When a Repellent Can Make Sense</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          There are cases where a breathable penetrating repellent is reasonable: a wall that still lets water through after the repairs above, or brick that is especially absorbent. A few rules of thumb from the guidance:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Choose a penetrating, vapor-permeable product</strong>, not a film-forming one, on any wall that freezes.</li>
+          <li><strong>Try a test area first</strong> and look at it before and after. The BIA says the look of a treated wall is best judged that way, by comparing a sample area before and after treatment.</li>
+          <li><strong>Only on dry, sound masonry.</strong> Never over damp brick or open joints.</li>
+          <li><strong>Plan on reapplying.</strong> The BIA says most coatings need to be redone every 5 to 15 years. Its table lists silanes and siloxanes at 10 years or more and acrylics at 5 to 7, and says many silicone products need it about every year.</li>
+          <li><strong>Be extra careful on older brick.</strong> Coatings can be very hard to remove later, and on historic brick the wall's ability to dry matters even more. See our notes on <Link href="/historic-masonry-restoration" className="text-primary font-semibold hover:underline">historic masonry restoration</Link>.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Painting brick is a separate question with its own trade-offs; we won't cover it here, but the same principle applies: anything that traps moisture in a wall that freezes is a risk.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Bottom Line</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          A clear sealer is not a winter-proofing step for most brick homes. Sound mortar, working flashing and weep holes, and good gutters do far more to protect a wall than anything sprayed on its face. If you're seeing damp spots, crumbling joints or flaking brick this winter, that is a sign water is getting in somewhere, and the fix is to find where. Our <Link href="/learn/brick-doctor" className="text-primary font-semibold hover:underline">brick doctor</Link> page can help you narrow down what you're looking at.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete repoints, repairs and cleans brick, block and stone across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.gobrick.com/media/file/6a-colorless-coatings-for-brick-masonry.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 6A: Colorless Coatings for Brick Masonry</a></li>
+          <li><a href="https://www.nps.gov/orgs/1739/upload/preservation-brief-01-cleaning-masonry.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">National Park Service, Preservation Brief 1: Assessing Cleaning and Water-Repellent Treatments for Historic Masonry Buildings</a></li>
+          <li><a href="https://gsa.gov/real-estate/historic-preservation/historic-preservation-policy-tools/preservation-tools-resources/technical-procedures/types-of-masonry-water-repellents" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">U.S. General Services Administration, Types of Masonry Water Repellents</a></li>
+        </ul>
+      </>
+    ),
+  },
   "chimney-crown-cracks-winter": {
     faqItems: [
       {

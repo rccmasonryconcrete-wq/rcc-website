@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "should-you-seal-brick-water-repellent": {
+    title: "Should You Seal Your Brick? What Water Repellents Do",
+    description: "Clear brick sealers are sold as winter protection, but brick and preservation experts say most walls don't need one. When they help and when they hurt.",
+    datePublished: "2026-12-27",
+  },
   "chimney-crown-cracks-winter": {
     title: "The Concrete Top of Your Chimney Is Its Roof",
     description: "The concrete slab on top of a chimney is its crown. Why thin mortar crowns crack, what a good one looks like, and what to check this winter.",

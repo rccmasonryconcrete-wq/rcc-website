@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "should-you-seal-brick-water-repellent",
+    category: "masonry",
+    title: "Should You Seal Your Brick? What Water Repellents Do, and When They Do Harm",
+    metaTitle: "Should You Seal Brick? Water Repellents | RCC Masonry",
+    metaDescription:
+      "Clear brick sealers are sold as winter protection, but brick and preservation experts say most walls don't need one. When they help and when they hurt.",
+    excerpt:
+      "Clear sealers for brick are easy to buy and easy to spray on, and they sound like cheap insurance against an Illinois winter. The groups that study brick are more cautious. Here's what these coatings actually do, why the wrong one can make freeze-thaw damage worse, and what to fix before you ever think about one.",
+    date: "December 27, 2026",
+    dateISO: "2026-12-27",
+    readTime: "7 min read",
+    heroImage: "/images/tuckpointing_brick_3.webp",
+  },
+  {
     slug: "chimney-crown-cracks-winter",
     category: "chimney",
     title: "Quick Fact: The Concrete Top of Your Chimney Is Its Roof",
