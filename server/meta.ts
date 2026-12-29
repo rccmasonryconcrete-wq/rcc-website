@@ -754,6 +754,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "rusty-steel-lintel-cracks-above-windows": {
+    title: "Quick Fact: Rust Can Lift the Brick Above Your Windows",
+    description: "Rust takes up about three times the space of the steel it came from. Why a rusting lintel cracks the brick over windows and doors, and what to look for.",
+    datePublished: "2026-12-29",
+  },
   "should-you-seal-brick-water-repellent": {
     title: "Should You Seal Your Brick? What Water Repellents Do",
     description: "Clear brick sealers are sold as winter protection, but brick and preservation experts say most walls don't need one. When they help and when they hurt.",

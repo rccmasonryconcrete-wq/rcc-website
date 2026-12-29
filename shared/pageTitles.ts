@@ -2,6 +2,7 @@
 // Used by server/meta.ts so SSR <title> matches the client-side title for the same page.
 
 export const blogTitles: Record<string, string> = {
+  "rusty-steel-lintel-cracks-above-windows": "Rusty Steel Lintels and Cracked Brick | RCC Masonry",
   "should-you-seal-brick-water-repellent": "Should You Seal Brick? Water Repellents | RCC Masonry",
   "chimney-crown-cracks-winter": "Chimney Crown Cracks: Why They Matter | RCC Masonry",
   "mortar-joint-profiles-weather-resistance": "Mortar Joint Profiles and Weather | RCC Masonry",

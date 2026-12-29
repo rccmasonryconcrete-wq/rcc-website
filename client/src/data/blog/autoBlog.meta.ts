@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "rusty-steel-lintel-cracks-above-windows",
+    category: "masonry",
+    title: "Quick Fact: Rust Can Lift the Brick Above Your Windows",
+    metaTitle: "Rusty Steel Lintels and Cracked Brick | RCC Masonry",
+    metaDescription:
+      "Rust takes up about three times the space of the steel it came from. Why a rusting lintel cracks the brick over windows and doors, and what to look for.",
+    excerpt:
+      "Over most windows and doors in a brick wall sits a steel angle called a lintel. When it rusts, the rust swells and pushes the brick around it. Here's why that happens, the signs to watch for, and why it's a repair to handle sooner rather than later.",
+    date: "December 29, 2026",
+    dateISO: "2026-12-29",
+    readTime: "3 min read",
+    heroImage: "/images/rcc_lintel_rust_jacking.webp",
+  },
+  {
     slug: "should-you-seal-brick-water-repellent",
     category: "masonry",
     title: "Should You Seal Your Brick? What Water Repellents Do, and When They Do Harm",

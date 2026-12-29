@@ -6,6 +6,78 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "rusty-steel-lintel-cracks-above-windows": {
+    faqItems: [
+      {
+        question: "What is a lintel?",
+        answer:
+          "A lintel is the beam that carries the brick over a window, door or other opening. In most brick homes it is a steel angle, an L-shaped piece of steel whose bottom leg the brick sits on. The Brick Industry Association notes that most building codes allow steel angle lintels over openings up to 8 feet wide.",
+      },
+      {
+        question: "Why does a rusty lintel crack the brick?",
+        answer:
+          "Rust takes up more room than the steel it forms from. Federal Highway Administration research puts the volume of iron oxide at about three times that of solid steel. As layers of rust build up on the lintel, they push on the brick and mortar around it, which can crack joints, lift the brick and break off pieces.",
+      },
+      {
+        question: "What are the signs of a failing lintel?",
+        answer:
+          "Look for rust you can see on the steel, rust streaks on the brick below it, cracks in the brick or mortar at the corners of the opening, a gap or bulge in the course of brick sitting on the lintel, and a lintel that sags in the middle. The National Park Service lists cracking or displacement of masonry around openings as a common problem caused by lintels that deflect or rust.",
+      },
+      {
+        question: "Can I just paint a rusty lintel?",
+        answer:
+          "Cleaning and painting exposed steel is routine upkeep, and the Brick Industry Association says ungalvanized steel lintels need periodic maintenance to avoid corrosion. But paint does not undo rust that has already built up between the steel and the brick, or a lintel that has lost steel or started to sag. Those usually mean taking down the brick above the opening and replacing the lintel.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          Here's a fact that surprises most homeowners: rust takes up roughly <strong>three times the space</strong> of the steel it came from. That's the figure Federal Highway Administration researchers use for iron oxide when they study why bridges crack. It also explains a crack you may have over a window right now.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Steel You Don't Notice</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Brick can't span an opening on its own, so above most windows and doors in a brick house sits a <strong>lintel</strong>: usually an L-shaped steel angle, with the bottom row of brick resting on its lower leg. The Brick Industry Association (BIA) notes that most building codes allow these steel angle lintels over openings up to 8 feet wide. All you normally see of it is a thin dark strip just above the window frame.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">How Rust Pushes Brick Around</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          When water reaches that steel year after year, it rusts. Because rust is so much bulkier than steel, it doesn't just eat the lintel; it swells. Layers of rust build up between the steel and the brick and press on everything around them. Masons often call this <strong>rust jacking</strong>, because the swelling steel acts like a jack under the wall. The National Park Service's glossary of masonry problems describes the same chain of events: water makes embedded metal rust, the rust builds pressure inside the masonry, and pieces break off.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The NPS also lists cracking and displacement around openings as one of the common problems with brick buildings, and says plainly that iron and steel lintels cause cracking as they deflect or rust over time. Freeze-thaw winters like ours make it worse: once a crack opens, water gets in more easily and the cycle speeds up. Our <Link href="/learn/freeze-thaw" className="text-primary font-semibold hover:underline">freeze-thaw explainer</Link> shows how.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What to Look For</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Flaking or layered rust</strong> on the exposed edge of the steel above windows and doors.</li>
+          <li><strong>Rust stains</strong> running down the brick or the window trim.</li>
+          <li><strong>Cracks at the top corners of the opening</strong>, often stepping up through the mortar joints.</li>
+          <li><strong>A lifted or bulging row of brick</strong> right above the steel, or mortar joints there that have opened up.</li>
+          <li><strong>A lintel that sags</strong> in the middle, or a window or door that has started to stick.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Why it happens in the first place usually comes down to water. The BIA says flashing should run over steel lintels, even galvanized ones, with <Link href="/blog/what-are-weep-holes-in-brick-walls" className="text-primary font-semibold hover:underline">weep holes</Link> at lintel level so water that gets behind the brick drains back out. It also says that in harsh climates, plain steel lintels need periodic maintenance to keep corrosion in check.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why Not Wait</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Light surface rust caught early can be cleaned and protected. But once rust has built up behind the brick or the steel has lost thickness, the NPS notes that the usual repair is replacing the failed part and rebuilding the masonry around the opening. A rotted lintel is also what holds up the brick over your window, so a sagging one is not something to leave through another winter. You can read how we handle it on our <Link href="/lintel-repair" className="text-primary font-semibold hover:underline">lintel repair</Link> page.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete inspects and replaces steel lintels and repairs the brick around them across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.fhwa.dot.gov/publications/research/infrastructure/bridge/11060/007.cfm" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">U.S. Federal Highway Administration, Multiple Corrosion-Protection Systems for Reinforced Concrete Bridge Components (FHWA-HRT-11-060), Appendix B</a></li>
+          <li><a href="https://www.gobrick.com/media/file/31b-structural-steel-lintels.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 31B: Structural Steel Lintels</a></li>
+          <li><a href="https://www.nps.gov/articles/common-problems-with-brick-masonry.htm" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">National Park Service, Common Problems with Brick Masonry</a></li>
+          <li><a href="https://www.nps.gov/orgs/1739/upload/book-glossary-masonry-deterioration.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">National Park Service, A Glossary of Historic Masonry Deterioration Problems and Preservation Treatments</a></li>
+        </ul>
+      </>
+    ),
+  },
   "should-you-seal-brick-water-repellent": {
     faqItems: [
       {
