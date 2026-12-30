@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import { Link } from "wouter";
-import { cityToSlug, isPriorityCitySlug } from "@shared/cities";
+import { cityToSlug, isPriorityCitySlug, isSinglePageCitySlug } from "@shared/cities";
 
 type CityPrefix = "/service-area" | "/concrete-services" | "/masonry-services";
 
 /** URL for a town's page, or the hub page when the town has no page of its own. */
 export function cityHref(prefix: CityPrefix, city: string): string {
   const slug = cityToSlug(city);
+  if (isSinglePageCitySlug(slug)) return `/service-area/${slug}`;
   return isPriorityCitySlug(slug) ? `${prefix}/${slug}` : prefix;
 }
 
@@ -31,7 +32,7 @@ export default function CityLink({
   const slug = cityToSlug(city);
   if (isPriorityCitySlug(slug)) {
     return (
-      <Link href={`${prefix}/${slug}`} className={className} data-testid={testId}>
+      <Link href={cityHref(prefix, city)} className={className} data-testid={testId}>
         {children}
       </Link>
     );

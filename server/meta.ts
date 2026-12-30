@@ -111,6 +111,8 @@ const SERVICE_AREA_CITIES: { name: string; zip: string }[] = [
   { name: "Waukegan", zip: "60085" },
   { name: "Winthrop Harbor", zip: "60096" },
   { name: "Zion", zip: "60099" },
+  { name: "Arlington Heights", zip: "60004" },
+  { name: "Lincolnwood", zip: "60712" },
   { name: "Des Plaines", zip: "60016" },
   { name: "Evanston", zip: "60201" },
   { name: "Glencoe", zip: "60022" },

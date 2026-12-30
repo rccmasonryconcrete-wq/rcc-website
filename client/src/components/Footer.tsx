@@ -235,12 +235,12 @@ export default function Footer() {
             <div>
               <h5 className="text-primary font-bold text-sm uppercase tracking-wider mb-3">North Shore</h5>
               <div className="flex flex-wrap gap-x-1 gap-y-1">
-                {["Northfield", "Northbrook", "Glenview", "Winnetka", "Wilmette", "Evanston", "Skokie", "Park Ridge"].map((city, i) => (
+                {["Northfield", "Northbrook", "Glenview", "Winnetka", "Wilmette", "Glencoe", "Highland Park", "Lake Forest", "Evanston", "Skokie", "Park Ridge", "Deerfield", "Arlington Heights"].map((city, i) => (
                   <span key={city}>
                     <Link href={`/service-area/${city.toLowerCase().replace(/\s+/g, "-")}`}>
                       <span className="text-slate-400 hover:text-primary transition-colors text-sm cursor-pointer" data-testid={`link-footer-city-${city.toLowerCase().replace(/\s+/g, "-")}`}>{city}</span>
                     </Link>
-                    {i < 7 && <span className="text-slate-600 text-sm"> · </span>}
+                    {i < 12 && <span className="text-slate-600 text-sm"> · </span>}
                   </span>
                 ))}
               </div>

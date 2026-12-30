@@ -1,5 +1,5 @@
 import { getSitemapSources } from "./meta";
-import { priorityCities, cityToSlug } from "@shared/cities";
+import { priorityCities, singlePageCities, cityToSlug } from "@shared/cities";
 import { isRetiredBlogSlug } from "@shared/redirects";
 
 const SITE_URL = "https://rccmasonryconcrete.com";
@@ -54,7 +54,7 @@ function collectEntries(): SitemapEntry[] {
 
   // Per-city service pages
   for (const prefix of CITY_SERVICE_PREFIXES) {
-    for (const city of priorityCities) {
+    for (const city of priorityCities.filter((c) => !singlePageCities.includes(c))) {
       add({
         path: `${prefix}/${cityToSlug(city)}`,
         changefreq: "monthly",

@@ -359,7 +359,7 @@ export default function Home() {
             </div>
             <div>
               <h3 className="text-2xl font-black text-slate-900 mb-6 border-b-2 border-primary pb-3 font-heading flex items-center gap-2">
-                <MapPin className="w-6 h-6 text-primary" /> North Shore
+                <MapPin className="w-6 h-6 text-primary" /> North Shore & North Suburbs
               </h3>
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">
                 {northShoreCities.map(city => (

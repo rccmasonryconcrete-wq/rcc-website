@@ -1,5 +1,6 @@
 /** Plain local-knowledge section: a heading, short paragraphs, then towns linked to their pages. */
 import { Link } from "wouter";
+import { cityHref } from "@/components/CityLink";
 import { cityToSlug, isPriorityCitySlug } from "@shared/cities";
 
 export default function LocalNotes({ id, heading, notes, towns, hub }: {
@@ -8,7 +9,7 @@ export default function LocalNotes({ id, heading, notes, towns, hub }: {
   notes: { title: string; body: string }[];
   towns: string[];
   /** Which town page to link to, e.g. "/masonry-services" */
-  hub: string;
+  hub: "/service-area" | "/concrete-services" | "/masonry-services";
 }) {
   return (
     <section id={id} className="py-20 bg-slate-50 border-y border-slate-200">
@@ -27,7 +28,7 @@ export default function LocalNotes({ id, heading, notes, towns, hub }: {
           {towns.filter((t) => isPriorityCitySlug(cityToSlug(t))).map((t, i, all) => (
             <span key={t}>
               {i > 0 ? (i === all.length - 1 ? " and " : ", ") : ""}
-              <Link href={`${hub}/${cityToSlug(t)}`} className="text-primary font-semibold hover:underline">{t}</Link>
+              <Link href={cityHref(hub, t)} className="text-primary font-semibold hover:underline">{t}</Link>
             </span>
           ))}
           .
