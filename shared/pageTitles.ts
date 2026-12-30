@@ -95,7 +95,6 @@ export const projectTitles: Record<string, string> = {
   "concrete-driveways-smooth-border": "Concrete Driveways with Smooth Borders - Northern Illinois",
   "commercial-knee-wall-rebuild-lake-county": "Commercial Knee Wall Rebuild - Lake County, IL",
   "commercial-brick-facades-northern-illinois": "Commercial Brick Facade Work - Northern Illinois",
-  "basement-floor-saw-cutting-mchenry-county": "Interior Concrete Floor Cutting - McHenry County, IL",
   "backyard-concrete-slab-barrington": "Backyard Concrete Slab Prep - Barrington, IL",
   "office-entry-concrete-steps": "Office Entry Concrete Steps - Northern Illinois",
   "commercial-sidewalk-panel-replacement": "Commercial Sidewalk Panel Replacement - Northern Illinois",

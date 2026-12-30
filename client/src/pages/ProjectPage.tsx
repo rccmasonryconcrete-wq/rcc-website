@@ -183,23 +183,6 @@ export const projects: Project[] = [
     relatedService: { title: "Commercial Masonry", link: "/commercial-masonry-contractor" },
   },
   {
-    slug: "basement-floor-saw-cutting-mchenry-county",
-    title: "Interior Concrete Floor Cutting",
-    tags: ["Concrete Cutting", "Residential"],
-    overview: "A section of concrete floor had to be opened up inside this finished McHenry County space. We marked the cut lines in orange, covered the surrounding floor, hung plastic sheeting to contain the mess and cut with a water-fed saw, which keeps the dust down. Cutting first gives a straight, clean edge, so the patch afterward sits tight against the old floor.",
-    location: "McHenry County, IL",
-    scope: "Layout, floor protection and wet saw cutting",
-    completion: "November 2026",
-    serviceType: "Concrete",
-    images: [
-      "/images/rcc_basement_saw_cutting.webp",
-    ],
-    videos: [
-      { src: "/videos/rcc_basement_saw_cutting_clip.mp4", poster: "/images/rcc_basement_saw_cutting_clip_poster.webp", caption: "Wet cutting along the marked line" },
-    ],
-    relatedService: { title: "Concrete Repair", link: "/concrete-repair" },
-  },
-  {
     slug: "backyard-concrete-slab-barrington",
     title: "Backyard Concrete Slab Prep",
     tags: ["Driveways & Patios", "Residential"],

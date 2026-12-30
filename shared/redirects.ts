@@ -32,6 +32,7 @@ export function isRetiredBlogSlug(slug: string): boolean {
 // Service pages merged into the stronger page for the same search (Dec 2026).
 // Each pair was competing for one search; the old address forwards.
 export const RETIRED_PAGE_REDIRECTS: Record<string, string> = {
+  "/projects/basement-floor-saw-cutting-mchenry-county": "/projects",
   "/tuckpointing-mchenry-county-il": "/tuckpointing",
   "/tuckpointing-contractor": "/tuckpointing",
   "/foundation-repair-contractor": "/foundation-repair",
