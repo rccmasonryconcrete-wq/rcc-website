@@ -33,6 +33,8 @@ export function isRetiredBlogSlug(slug: string): boolean {
 // Each pair was competing for one search; the old address forwards.
 export const RETIRED_PAGE_REDIRECTS: Record<string, string> = {
   "/projects/basement-floor-saw-cutting-mchenry-county": "/projects",
+  "/projects/long-front-walkway-northern-illinois": "/projects/long-front-walkway-lake-zurich",
+  "/projects/commercial-brick-facades-northern-illinois": "/projects/commercial-brick-facade-grayslake",
   "/tuckpointing-mchenry-county-il": "/tuckpointing",
   "/tuckpointing-contractor": "/tuckpointing",
   "/foundation-repair-contractor": "/foundation-repair",
