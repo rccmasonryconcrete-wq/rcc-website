@@ -28,7 +28,7 @@ export default function CommercialSidewalksCurbs() {
 
       <section className="relative pt-20 pb-32 md:pt-32 md:pb-40 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/images/rcc_large_driveway_pour.webp" alt="Commercial sidewalk and curb concrete installation in Grayslake IL" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
+          <img src="/images/rcc_commercial_sidewalk_panel.webp" alt="New sidewalk panel in front of a commercial building" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/70 to-transparent"></div>
         </div>
         <div className="container mx-auto px-4 md:px-6 relative z-20 max-w-4xl">

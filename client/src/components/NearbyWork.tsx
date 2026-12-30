@@ -6,6 +6,8 @@ import { isRetiredBlogSlug } from "@shared/redirects";
 
 // Photos too small to show large without looking blurry
 const TOO_SMALL = /cracked_brick|tuckpointing_crew|boulder|flagstone|commercial_concrete_staircase|concrete_porch|nicodemus/;
+// Too far away, or the job page names only a county or region instead of a town
+const NO_TOWN = /Elwood|Woodridge| County|Northern Illinois/;
 const town = (location: string) => location.split(",")[0];
 const region = (city: string) =>
   mcHenryCountyCities.includes(city) ? "McHenry" : lakeCountyCities.includes(city) ? "Lake" : "Cook";
@@ -14,7 +16,7 @@ const region = (city: string) =>
 export default function NearbyWork({ city }: { city: string; county: string }) {
   const here = region(city);
   const start = city.length; // different towns lead with different jobs
-  const pool = projects.filter((p) => p.images[0].startsWith("/images/rcc_") && !TOO_SMALL.test(p.images[0]) && town(p.location) !== "Elwood");
+  const pool = projects.filter((p) => p.images[0].startsWith("/images/rcc_") && !TOO_SMALL.test(p.images[0]) && !NO_TOWN.test(p.location));
   const rank = (p: (typeof pool)[number]) => (town(p.location) === city ? 0 : region(town(p.location)) === here ? 1 : 2);
   const jobs = pool
     .map((p, i) => ({ p, i: (i + start) % pool.length }))

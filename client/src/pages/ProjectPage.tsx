@@ -18,10 +18,264 @@ export interface Project {
   completion: string;
   serviceType: string;
   images: string[];
+  videos?: { src: string; poster: string; caption: string }[];
   relatedService: { title: string; link: string };
 }
 
 export const projects: Project[] = [
+  {
+    slug: "white-brick-home-exterior-libertyville",
+    title: "White Brick Home Exterior",
+    tags: ["Brick Veneer", "Residential"],
+    overview: "Our masons laid the white brick on this Libertyville home, from the foundation line up to the peak of the steep front gable. The front entry sits inside a rounded brick arch, laid over a temporary plywood form that stays in place until the mortar has set. Along the side of the house we built a long raised planter: concrete block with steel bars inside, white brick on the outside held to the block with metal ties, and a cap along the top. The photos and videos follow the job from house wrap and scaffolding to the finished brick face.",
+    location: "Libertyville, IL",
+    scope: "White brick on the front gable and side return, arched entry, raised block-and-brick planter",
+    completion: "Photographed October to December 2026",
+    serviceType: "Masonry",
+    images: [
+      "/images/rcc_libertyville_brick_home.webp",
+      "/images/rcc_libertyville_brick_scaffold.webp",
+      "/images/rcc_libertyville_brick_gable.webp",
+      "/images/rcc_libertyville_brick_arch.webp",
+      "/images/rcc_libertyville_block_backup.webp",
+      "/images/rcc_libertyville_brick_dusk.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_libertyville_brick_walkaround.mp4", poster: "/images/rcc_libertyville_brick_walkaround_poster.webp", caption: "Walk around the white brick front, arched entry and side planter" },
+      { src: "/videos/rcc_libertyville_planter_wall.mp4", poster: "/images/rcc_libertyville_planter_wall_poster.webp", caption: "The raised brick planter with its cap in place" },
+    ],
+    relatedService: { title: "Brick Veneer Services", link: "/brick-veneer" },
+  },
+  {
+    slug: "warehouse-trench-drain-floor-woodridge",
+    title: "Warehouse Trench Drain & Floor Slab",
+    tags: ["Commercial Concrete", "Commercial"],
+    overview: "Inside this Woodridge warehouse, long strips of the existing floor were cut out and removed to make room for new trench drains and underground plumbing. Before the pour, a yellow vapor barrier went down over the stone base and a grid of steel rebar was tied on top, with bars set into the edges of the old slab so the new concrete is locked to it. Our crew then placed and hand-troweled the new concrete around the drain channels, access covers and columns, level with the surrounding floor. The last video shows the finished drains with their grates in.",
+    location: "Woodridge, IL",
+    scope: "Slab removal, vapor barrier, rebar, trench drain strips and floor infill",
+    completion: "November to December 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_woodridge_trench_drain_pour.webp",
+      "/images/rcc_woodridge_slab_removal.webp",
+      "/images/rcc_woodridge_slab_trench.webp",
+      "/images/rcc_woodridge_rebar_grid.webp",
+      "/images/rcc_woodridge_rebar_vapor_barrier.webp",
+      "/images/rcc_woodridge_slab_daylight.webp",
+      "/images/rcc_woodridge_slab_covers.webp",
+      "/images/rcc_woodridge_slab_forms.webp",
+      "/images/rcc_woodridge_trowel_strip.webp",
+      "/images/rcc_woodridge_strip_aisle.webp",
+      "/images/rcc_woodridge_strip_finish.webp",
+      "/images/rcc_woodridge_trench_drain_long.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_woodridge_slab_walk.mp4", poster: "/images/rcc_woodridge_slab_walk_poster.webp", caption: "Freshly finished floor slab" },
+      { src: "/videos/rcc_woodridge_trench_drain_walk.mp4", poster: "/images/rcc_woodridge_trench_drain_walk_poster.webp", caption: "Both trench drain strips after the pour" },
+      { src: "/videos/rcc_woodridge_trench_drain_done.mp4", poster: "/images/rcc_woodridge_trench_drain_done_poster.webp", caption: "Finished trench drains with grates installed" },
+    ],
+    relatedService: { title: "Warehouse Concrete Floors", link: "/warehouse-concrete-floors" },
+  },
+  {
+    slug: "raised-concrete-patio-steps-mchenry-county",
+    title: "Raised Concrete Patio with Steps",
+    tags: ["Driveways & Patios", "Stair Repair", "Residential"],
+    overview: "The yard drops away behind this McHenry County home, so the new patio had to be raised to meet the back door. We formed a concrete wall around the outside, tied steel rebar inside the forms and poured the patio on top. Five solid concrete steps lead down to a new walkway, finished with a broom texture for grip and a smooth border around each panel. The photos start with the broken-out concrete and wall forms and end with the finished patio.",
+    location: "McHenry County, IL",
+    scope: "Formed concrete perimeter wall, raised patio, steps and bordered walkway",
+    completion: "October 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_raised_patio_steps.webp",
+      "/images/rcc_raised_patio_corner.webp",
+      "/images/rcc_patio_walkway_steps.webp",
+      "/images/rcc_patio_wall_forms.webp",
+      "/images/rcc_patio_rebar_forms.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_mchenry_county_patio.mp4", poster: "/images/rcc_mchenry_county_patio_poster.webp", caption: "The finished raised patio" },
+    ],
+    relatedService: { title: "Driveways & Patios", link: "/driveways-patios" },
+  },
+  {
+    slug: "concrete-walkway-round-lake-beach",
+    title: "Concrete Walkway & Front Landing",
+    tags: ["Driveways & Patios", "Residential"],
+    overview: "This Round Lake Beach home got a new concrete walkway along the driveway, turning at the house and widening into a landing at the front steps. The videos show the evening pour, with the concrete still wet inside its wood forms and work lights set up so the crew could finish the surface properly after sunset. The daytime photo shows the finished walk with its joints cut and fresh soil along the edge.",
+    location: "Round Lake Beach, IL",
+    scope: "New walkway along the driveway and landing at the front steps",
+    completion: "November 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_round_lake_beach_walkway.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_round_lake_beach_walkway_pour.mp4", poster: "/images/rcc_round_lake_beach_walkway_pour_poster.webp", caption: "Fresh concrete in the forms at the front steps" },
+      { src: "/videos/rcc_round_lake_beach_landing_pour.mp4", poster: "/images/rcc_round_lake_beach_landing_pour_poster.webp", caption: "Walkway and landing on the evening of the pour" },
+    ],
+    relatedService: { title: "Concrete Sidewalks", link: "/concrete-sidewalks" },
+  },
+  {
+    slug: "long-front-walkway-northern-illinois",
+    title: "Long Front Walkway",
+    tags: ["Driveways & Patios", "Residential"],
+    overview: "A straight new concrete walk now runs from the front gate to the door of this older home, with a small landing at the entry. The video was taken right after the pour, with the wood forms still in place and one of our crew finishing the far end. The photo shows the finished walk after the forms came off.",
+    location: "Northern Illinois",
+    scope: "New front walkway from gate to entry, with landing",
+    completion: "December 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_long_front_walkway.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_long_front_walkway_pour.mp4", poster: "/images/rcc_long_front_walkway_pour_poster.webp", caption: "The walkway right after the pour, forms still in place" },
+    ],
+    relatedService: { title: "Concrete Sidewalks", link: "/concrete-sidewalks" },
+  },
+  {
+    slug: "concrete-driveways-smooth-border",
+    title: "Concrete Driveways with Smooth Borders",
+    tags: ["Driveways & Patios", "Residential"],
+    overview: "Two recent driveways, both finished with a light broom texture for grip and a smooth border around the panels. The border is a small detail that gives plain concrete a clean, framed look. The photos show a new single-car driveway still taped off while the concrete cures. The video shows a two-car driveway in McHenry County, including the flared section between the sidewalk and the street.",
+    location: "Northern Illinois",
+    scope: "New driveways with broom finish and smooth troweled borders",
+    completion: "2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_bordered_driveway.webp",
+      "/images/rcc_bordered_driveway_side.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_mchenry_county_driveway.mp4", poster: "/images/rcc_mchenry_county_driveway_poster.webp", caption: "Two-car driveway in McHenry County" },
+    ],
+    relatedService: { title: "Driveways & Patios", link: "/driveways-patios" },
+  },
+  {
+    slug: "commercial-knee-wall-rebuild-lake-county",
+    title: "Commercial Knee Wall Rebuild",
+    tags: ["Commercial Concrete", "Commercial"],
+    overview: "The low concrete wall under this commercial entry in Lake County was broken out and rebuilt. The video shows our crew taking down the damaged section by hand while the opening above was framed and closed in. The photo shows the rebuilt wall with its new face and top finished.",
+    location: "Lake County, IL",
+    scope: "Demolition and rebuild of a low concrete wall",
+    completion: "December 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_commercial_knee_wall.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_commercial_knee_wall_demo.mp4", poster: "/images/rcc_commercial_knee_wall_demo_poster.webp", caption: "Breaking out the old wall" },
+    ],
+    relatedService: { title: "Commercial Concrete Services", link: "/commercial-concrete" },
+  },
+  {
+    slug: "commercial-brick-facades-northern-illinois",
+    title: "Commercial Brick Facade Work",
+    tags: ["Brick Veneer", "Commercial"],
+    overview: "Brickwork on commercial buildings from this fall. In the first photo our crew is setting red and dark brick beside a storefront door, working from the bottom up with spacers holding every joint even. The second shows work on the brick above a wide overhead door, done from scaffolding.",
+    location: "Northern Illinois",
+    scope: "Storefront brick facing and brickwork above an overhead door",
+    completion: "October to November 2026",
+    serviceType: "Masonry",
+    images: [
+      "/images/rcc_thin_brick_storefront.webp",
+      "/images/rcc_commercial_brick_scaffold.webp",
+    ],
+    relatedService: { title: "Commercial Masonry", link: "/commercial-masonry-contractor" },
+  },
+  {
+    slug: "basement-floor-saw-cutting-mchenry-county",
+    title: "Interior Concrete Floor Cutting",
+    tags: ["Concrete Cutting", "Residential"],
+    overview: "A section of concrete floor had to be opened up inside this finished McHenry County space. We marked the cut lines in orange, covered the surrounding floor, hung plastic sheeting to contain the mess and cut with a water-fed saw, which keeps the dust down. Cutting first gives a straight, clean edge, so the patch afterward sits tight against the old floor.",
+    location: "McHenry County, IL",
+    scope: "Layout, floor protection and wet saw cutting",
+    completion: "November 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_basement_saw_cutting.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_basement_saw_cutting_clip.mp4", poster: "/images/rcc_basement_saw_cutting_clip_poster.webp", caption: "Wet cutting along the marked line" },
+    ],
+    relatedService: { title: "Concrete Repair", link: "/concrete-repair" },
+  },
+  {
+    slug: "backyard-concrete-slab-barrington",
+    title: "Backyard Concrete Slab Prep",
+    tags: ["Driveways & Patios", "Residential"],
+    overview: "What happens before the concrete arrives matters most. At this Barrington home we removed the sod, set level wood forms and spread a stone base, then packed it down by hand. A firm, even base helps keep a slab from settling and cracking later.",
+    location: "Barrington, IL",
+    scope: "Sod removal, forms and compacted stone base for a backyard slab",
+    completion: "October 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_barrington_slab_base.webp",
+    ],
+    videos: [
+      { src: "/videos/rcc_barrington_slab_tamping.mp4", poster: "/images/rcc_barrington_slab_tamping_poster.webp", caption: "Packing the stone base by hand" },
+    ],
+    relatedService: { title: "Driveways & Patios", link: "/driveways-patios" },
+  },
+  {
+    slug: "office-entry-concrete-steps",
+    title: "Office Entry Concrete Steps",
+    tags: ["Stair Repair", "Commercial"],
+    overview: "Wide concrete entry steps at a brick office building, open on two sides with metal handrails. The photos were taken in the evening once the work was done, showing even step edges and a clean top landing at the door.",
+    location: "Northern Illinois",
+    scope: "Concrete entry steps and landing",
+    completion: "October 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_office_entry_steps.webp",
+      "/images/rcc_office_entry_steps_side.webp",
+    ],
+    relatedService: { title: "Concrete Steps", link: "/concrete-steps" },
+  },
+  {
+    slug: "commercial-sidewalk-panel-replacement",
+    title: "Commercial Sidewalk Panel Replacement",
+    tags: ["Commercial Concrete", "Commercial"],
+    overview: "One bad section does not mean replacing the whole sidewalk. At this commercial building we replaced a single panel on the walk to the main entrance and patched the curb next to it. The new concrete was poured level with the panels on both sides and given a broom finish for grip.",
+    location: "Northern Illinois",
+    scope: "Single sidewalk panel replacement and curb patch",
+    completion: "Fall season",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_commercial_sidewalk_panel.webp",
+      "/images/rcc_sidewalk_curb_patch.webp",
+    ],
+    relatedService: { title: "Commercial Sidewalks & Curbs", link: "/commercial-sidewalks-curbs" },
+  },
+  {
+    slug: "car-wash-concrete-pad",
+    title: "Car Wash Concrete Pad",
+    tags: ["Commercial Concrete", "Commercial"],
+    overview: "New concrete at a car wash, poured around electrical conduit for new equipment. The photos show the pad formed with a stone base, the finished pad with its broom texture, and the cut-out sections at the pay lanes prepared for new concrete.",
+    location: "Northern Illinois",
+    scope: "Formed equipment pad and pay lane cut-outs",
+    completion: "Summer season",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_car_wash_pad_finished.webp",
+      "/images/rcc_car_wash_pad_formed.webp",
+      "/images/rcc_car_wash_lane_cutout.webp",
+    ],
+    relatedService: { title: "Commercial Concrete Services", link: "/commercial-concrete" },
+  },
+  {
+    slug: "concrete-patio-evening-pour",
+    title: "Concrete Patio Evening Pour",
+    tags: ["Driveways & Patios", "Residential"],
+    overview: "Concrete sets on its own schedule, so sometimes the finishing runs past sunset. This backyard patio was poured beside the house and finished under work lights, with the walls covered to keep splashes off the brick.",
+    location: "Northern Illinois",
+    scope: "Formed and poured backyard patio slab",
+    completion: "November 2026",
+    serviceType: "Concrete",
+    images: [
+      "/images/rcc_patio_slab_night.webp",
+    ],
+    relatedService: { title: "Driveways & Patios", link: "/driveways-patios" },
+  },
   {
     slug: "historic-restoration-nicodemus-kansas",
     title: "National Historic Site Restoration — Nicodemus, Kansas",
@@ -429,6 +683,22 @@ export default function ProjectPage() {
                   ))}
                 </div>
               </div>
+
+              {project.videos && (
+                <div className="mt-12" data-testid="section-project-videos">
+                  <h3 className="text-xl font-bold text-slate-900 mb-6 font-heading">{project.videos.length > 1 ? "Project Videos" : "Project Video"}</h3>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    {project.videos.map((v) => (
+                      <figure key={v.src}>
+                        <video controls muted playsInline preload="none" poster={v.poster} width={720} height={1280} aria-label={v.caption} className="w-full h-auto aspect-[9/16] object-cover rounded-lg shadow-md bg-slate-900">
+                          <source src={v.src} type="video/mp4" />
+                        </video>
+                        <figcaption className="mt-2 text-sm text-slate-600">{v.caption}</figcaption>
+                      </figure>
+                    ))}
+                  </div>
+                </div>
+              )}
             </div>
 
             <div className="lg:col-span-1">

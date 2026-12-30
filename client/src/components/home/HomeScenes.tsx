@@ -186,6 +186,10 @@ export function TuckpointDemo() {
 
 // Only photos whose content was checked; each links to the project or service it shows.
 const jobs = [
+  ["rcc_libertyville_brick_home", "White brick home, Libertyville", "Masons working on a white brick home with an arched entry", "/projects/white-brick-home-exterior-libertyville", 1400, 1050],
+  ["rcc_woodridge_trench_drain_pour", "Warehouse trench drains, Woodridge", "Fresh concrete along two trench drains in a warehouse floor", "/projects/warehouse-trench-drain-floor-woodridge", 1400, 1049],
+  ["rcc_raised_patio_steps", "Raised patio, McHenry County", "Raised concrete patio with solid concrete steps behind a home", "/projects/raised-concrete-patio-steps-mchenry-county", 1400, 1050],
+  ["rcc_bordered_driveway", "Driveway with smooth border", "New concrete driveway with a smooth border around each panel", "/projects/concrete-driveways-smooth-border", 1400, 1050],
   ["rcc_real_5351", "Nicodemus National Historic Site, Kansas", "RCC crew on a lift restoring a historic limestone building", "/projects/historic-restoration-nicodemus-kansas", 900, 1200],
   ["rcc_stamped_patio_firepit", "Patio, fire pit and seat walls", "Patio with a fire pit and stone seat walls", "/projects/decorative-stamped-patio-johnsburg", 1179, 872],
   ["rcc_chimney_cap", "Chimney crown and cap, Wauconda", "Stone chimney with a newly formed crown and metal cap", "/projects/full-chimney-reconstruction-wauconda", 853, 1020],

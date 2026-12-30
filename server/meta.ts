@@ -1026,6 +1026,18 @@ function getMetaForRoute(url: string): RouteMeta {
   // Keep keys in sync with `projects` in client/src/pages/ProjectPage.tsx.
   // Falls back to slug-derived title for projects not listed here.
   const projectPageMeta: Record<string, { title: string; description: string }> = {
+    "white-brick-home-exterior-libertyville": {
+      title: "White Brick Home Exterior - Libertyville, IL",
+      description: "White brick home exterior in Libertyville, IL: arched entry, tall front gable and a raised brick planter. See photos and videos from the job.",
+    },
+    "warehouse-trench-drain-floor-woodridge": {
+      title: "Warehouse Trench Drain & Floor Slab - Woodridge, IL",
+      description: "Trench drains and new floor slab in a Woodridge, IL warehouse: slab removal, vapor barrier, rebar and finished concrete. Photos and videos.",
+    },
+    "raised-concrete-patio-steps-mchenry-county": {
+      title: "Raised Concrete Patio with Steps - McHenry County, IL",
+      description: "Raised concrete patio with solid steps and a bordered walkway behind a McHenry County home. See it from wall forms to finished patio.",
+    },
     "historic-restoration-nicodemus-kansas": {
       title: "National Historic Site Restoration — Nicodemus, Kansas",
       description: `RCC Masonry restored a building at Nicodemus National Historic Site in Kansas: full tuckpointing, stone replacement, window repair & a new chimney cap.`,

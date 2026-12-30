@@ -87,6 +87,20 @@ export const blogTitles: Record<string, string> = {
 };
 
 export const projectTitles: Record<string, string> = {
+  "white-brick-home-exterior-libertyville": "White Brick Home Exterior - Libertyville, IL",
+  "warehouse-trench-drain-floor-woodridge": "Warehouse Trench Drain & Floor Slab - Woodridge, IL",
+  "raised-concrete-patio-steps-mchenry-county": "Raised Concrete Patio with Steps - McHenry County, IL",
+  "concrete-walkway-round-lake-beach": "Concrete Walkway & Front Landing - Round Lake Beach, IL",
+  "long-front-walkway-northern-illinois": "Long Front Walkway - Northern Illinois",
+  "concrete-driveways-smooth-border": "Concrete Driveways with Smooth Borders - Northern Illinois",
+  "commercial-knee-wall-rebuild-lake-county": "Commercial Knee Wall Rebuild - Lake County, IL",
+  "commercial-brick-facades-northern-illinois": "Commercial Brick Facade Work - Northern Illinois",
+  "basement-floor-saw-cutting-mchenry-county": "Interior Concrete Floor Cutting - McHenry County, IL",
+  "backyard-concrete-slab-barrington": "Backyard Concrete Slab Prep - Barrington, IL",
+  "office-entry-concrete-steps": "Office Entry Concrete Steps - Northern Illinois",
+  "commercial-sidewalk-panel-replacement": "Commercial Sidewalk Panel Replacement - Northern Illinois",
+  "car-wash-concrete-pad": "Car Wash Concrete Pad - Northern Illinois",
+  "concrete-patio-evening-pour": "Concrete Patio Evening Pour - Northern Illinois",
   "historic-restoration-nicodemus-kansas": "National Historic Site Restoration — Nicodemus, Kansas",
   "commercial-mortar-repair-mchenry": "Commercial Building Mortar Repair - McHenry, IL",
   "full-chimney-reconstruction-wauconda": "Full Chimney Reconstruction - Wauconda, IL",

@@ -27,7 +27,7 @@ export default function NewConstruction() {
 
       <section className="relative pt-20 pb-32 md:pt-32 md:pb-40 overflow-hidden">
         <div className="absolute inset-0 z-0">
-          <img src="/images/new_construction_1.webp" alt="New construction masonry brick wall being built in Lake County IL" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
+          <img src="/images/rcc_libertyville_brick_scaffold.webp" alt="Masons laying white brick on a home in Libertyville IL" className="w-full h-full object-cover" loading="eager" fetchPriority="high" />
           <div className="absolute inset-0 bg-gradient-to-r from-slate-950/90 via-slate-900/70 to-transparent"></div>
         </div>
         
@@ -61,7 +61,7 @@ export default function NewConstruction() {
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative rounded-xl overflow-hidden shadow-2xl group">
-              <img src="/images/new_construction_1.webp" alt="New brick construction wall with block foundation in McHenry County" className="w-full aspect-4/3 object-cover" loading="lazy" />
+              <img src="/images/rcc_new_home_scaffolding.webp" alt="Scaffolding frames in a trailer beside a new home under construction" className="w-full aspect-4/3 object-cover" loading="lazy" />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6 z-10">
                 <p className="text-white font-medium">Expert masonry for new residential and commercial construction projects</p>
               </div>

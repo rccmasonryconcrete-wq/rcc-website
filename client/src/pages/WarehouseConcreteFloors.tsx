@@ -67,9 +67,9 @@ export default function WarehouseConcreteFloors() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative rounded-xl overflow-hidden shadow-2xl group">
               <div className="absolute inset-0 border-4 border-primary/20 z-10 rounded-xl pointer-events-none group-hover:border-primary/40 transition-colors"></div>
-              <img src="/images/garage_floor_2.webp" alt="Polished concrete warehouse floor installation in Gurnee IL" className="w-full aspect-4/3 object-cover" loading="lazy" decoding="async" width="600" height="450" />
+              <img src="/images/rcc_woodridge_trench_drain_long.webp" alt="New concrete along a trench drain in a Woodridge IL warehouse floor" className="w-full aspect-4/3 object-cover" loading="lazy" decoding="async" width="600" height="450" />
               <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6 z-10">
-                <p className="text-white font-medium">Precision-flat warehouse floors engineered for industrial operations</p>
+                <p className="text-white font-medium">Trench drain and floor infill at a warehouse in Woodridge</p>
               </div>
             </div>
             
