@@ -1,3 +1,4 @@
+import { AGGREGATE_RATING } from "@shared/reviews";
 import NearbyWork from "@/components/NearbyWork";
 import { Phone, CheckCircle2, MapPin, ArrowRight, ChevronRight, Star, HardHat } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -199,9 +200,9 @@ export default function CityConcretePage() {
           </div>
           <div className="mt-10 flex items-center justify-center gap-3">
             <div className="flex">
-              {[1,2,3,4,5].map(i => <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />)}
+              {[1,2,3,4,5].map(i => <Star key={i} className={i <= Math.floor(AGGREGATE_RATING.ratingValue) ? "w-5 h-5 fill-yellow-400 text-yellow-400" : "w-5 h-5 text-yellow-400"} />)}
             </div>
-            <p className="text-white font-medium">Rated 4.8 out of 5 on Google</p>
+            <p className="text-white font-medium">Rated {AGGREGATE_RATING.ratingValue.toFixed(1)} out of 5 on Google</p>
           </div>
         </div>
       </section>
