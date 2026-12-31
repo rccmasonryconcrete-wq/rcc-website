@@ -34,6 +34,8 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
 
+      // Carry the ad click over to the quote form, which lives on rcccrm.com
+      gtag('set', 'linker', { domains: ['rccmasonryconcrete.com', 'rcccrm.com'] });
       gtag('config', 'AW-11137363763');
       // Load Google's tag after the page itself, so it never slows the first view.
       // Anything recorded before then waits in dataLayer.

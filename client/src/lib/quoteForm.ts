@@ -1,3 +1,5 @@
+import { cameFromGoogleAd } from "@/lib/adTracking";
+
 export const QUOTE_FORM_URL = "https://rcccrm.com/intake/1";
 
 /**
@@ -43,7 +45,8 @@ export function installQuoteClickTracking(): () => void {
     const anchor = target.closest("a");
     if (!anchor) return;
     const href = anchor.getAttribute("href") || "";
-    if (href !== QUOTE_FORM_URL) return;
+    if (href.split("?")[0] !== QUOTE_FORM_URL) return;
+    if (cameFromGoogleAd()) anchor.setAttribute("href", `${QUOTE_FORM_URL}?from=google-ads`);
     const label =
       (anchor.getAttribute("data-testid") || anchor.textContent || "")
         .trim()

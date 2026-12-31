@@ -32,9 +32,15 @@ function ScrollToTop() {
 }
 import MobileCTABar from "@/components/MobileCTABar";
 import { installQuoteClickTracking } from "@/lib/quoteForm";
+import { rememberAdVisit, trackCallsOnThisPage } from "@/lib/adTracking";
 
 function QuoteClickTracker() {
-  useEffect(() => installQuoteClickTracking(), []);
+  const [location] = useLocation();
+  useEffect(() => {
+    rememberAdVisit();
+    return installQuoteClickTracking();
+  }, []);
+  useEffect(() => trackCallsOnThisPage(), [location]);
   return null;
 }
 
