@@ -12,6 +12,7 @@ const paths = [
       { label: "Chimney repair", href: "/chimney-repair" },
       { label: "Concrete repair", href: "/concrete-repair" },
       { label: "Foundation repair", href: "/foundation-repair" },
+      { label: "Basement leaks", href: "/basement-waterproofing" },
     ],
   },
   {

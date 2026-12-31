@@ -1261,6 +1261,29 @@ export const foundationWallCrackRepairFaqItems: FaqItem[] = [
   }
 ];
 
+export const basementWaterproofingFaqItems: FaqItem[] = [
+  {
+    question: "Why does my basement leak when it rains?",
+    answer: "Rain soaks the soil around the house, and the water presses against the foundation until it finds a way in. The usual places are a crack in the wall, the joint where the wall meets the floor, and gaps around pipes or basement windows. Overflowing gutters and short downspouts make it worse by dropping roof water right next to the wall."
+  },
+  {
+    question: "How much does it cost to waterproof a basement?",
+    answer: "Sealing one leaking crack usually runs $400 to $1,500. Interior drain tile with a sump pump runs about $3,000 to $8,000. Exterior waterproofing, which means digging down to the footing, starts around $5,000 and can pass $15,000 on a long or deep wall. We look at the basement first and give you a free written estimate."
+  },
+  {
+    question: "Is it better to waterproof from the inside or the outside?",
+    answer: "It depends on where the water comes in. A single crack can usually be sealed from inside. Water along the floor edge is best handled with interior drain tile. Exterior waterproofing keeps water off the wall itself, but it costs more and needs room to dig, so it makes the most sense when the wall also needs repair from the outside."
+  },
+  {
+    question: "Can a basement be waterproofed in winter?",
+    answer: "Yes, for indoor work. Crack injection and interior drain tile can be done while the ground outside is frozen. Exterior waterproofing usually waits until the ground thaws because the soil has to be dug out along the wall."
+  },
+  {
+    question: "Will waterproof paint stop a basement leak?",
+    answer: "Not for long. Paint on the inside of the wall doesn't stop the water pushing from behind it, so it tends to bubble and peel. It can help with light dampness, but a crack or a leaking floor joint needs to be repaired."
+  },
+];
+
 export const underpinningFaqItems: FaqItem[] = [
   {
     question: "What is foundation underpinning and how does it work?",

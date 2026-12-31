@@ -45,6 +45,7 @@ const problemLinks = [
   { title: "Sinking Driveway Repair", href: "/sinking-concrete-driveway-repair" },
   { title: "Uneven Sidewalk Repair", href: "/uneven-sidewalk-repair" },
   { title: "Foundation Wall Cracks", href: "/foundation-wall-crack-repair" },
+  { title: "Basement Leaks & Waterproofing", href: "/basement-waterproofing" },
 ];
 
 const serviceAreaLinks = [

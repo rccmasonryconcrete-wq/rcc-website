@@ -120,6 +120,7 @@ export const routeDefs: RouteDef[] = [
   { path: "/sinking-concrete-driveway-repair", component: lazyPage(() => import("@/pages/SinkingConcreteDrivewayRepair")) },
   { path: "/uneven-sidewalk-repair", component: lazyPage(() => import("@/pages/UnevenSidewalkRepair")) },
   { path: "/foundation-wall-crack-repair", component: lazyPage(() => import("@/pages/FoundationWallCrackRepair")) },
+  { path: "/basement-waterproofing", component: lazyPage(() => import("@/pages/BasementWaterproofing")) },
   { path: "/chimney-repair-lake-county-il", component: lazyPage(() => import("@/pages/ChimneyRepairLakeCounty")) },
   { path: "/concrete-driveway-lakemoor-il", component: lazyPage(() => import("@/pages/ConcreteDrivewayLakemoor")) },
   { path: "/stamped-concrete-mchenry-il", component: lazyPage(() => import("@/pages/StampedConcreteMcHenry")) },

@@ -553,6 +553,12 @@ const serviceRouteConfigs: Record<string, ServiceRouteConfig> = {
     serviceName: "Foundation Wall Crack Repair",
     serviceDescription: "Professional foundation wall crack repair including epoxy injection, carbon fiber reinforcement, and wall stabilization.",
   },
+  "/basement-waterproofing": {
+    title: "Basement Waterproofing & Leak Repair | McHenry & Lake County",
+    description: `Water in your basement? Leaking crack repair, drain tile, sump pumps and exterior waterproofing in McHenry & Lake County, IL. Free estimates: ${PHONE}.`,
+    serviceName: "Basement Waterproofing",
+    serviceDescription: "Basement leak repair, crack injection, interior drain tile, sump pumps and exterior waterproofing.",
+  },
   "/chimney-repair-lake-county-il": {
     title: "Chimney Repair in Lake County, IL | RCC Masonry",
     description: `Chimney repair across Lake County, IL — Libertyville, Grayslake, Wauconda, Lake Zurich & more. Rebuilds, crowns, caps. Free estimates — ${PHONE}.`,

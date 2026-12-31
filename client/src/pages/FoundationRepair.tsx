@@ -506,6 +506,7 @@ export default function FoundationRepair() {
                 <li><Link href="/concrete-repair" className="text-slate-600 hover:text-primary transition-colors">Concrete Crack Repair & Resurfacing</Link></li>
                 <li><Link href="/stair-repair" className="text-slate-600 hover:text-primary transition-colors">Stair Repair & Rebuilding</Link></li>
                 <li><Link href="/foundation-wall-crack-repair" className="text-slate-600 hover:text-primary transition-colors">Foundation Wall Crack Repair</Link></li>
+                <li><Link href="/basement-waterproofing" className="text-slate-600 hover:text-primary transition-colors">Basement Leaks & Waterproofing</Link></li>
                 <li><Link href="/historic-masonry-restoration" className="text-slate-600 hover:text-primary transition-colors">Historic Rubble & Limestone Foundation Stabilization</Link></li>
                 <li><Link href="/tuckpointing" className="text-slate-600 hover:text-primary transition-colors">Professional Tuckpointing Services</Link></li>
               </ul>
