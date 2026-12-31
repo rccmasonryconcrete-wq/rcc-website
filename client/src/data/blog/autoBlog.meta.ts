@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "fireplace-firebox-firebrick-refractory-mortar",
+    category: "chimney",
+    title: "Inside Your Fireplace: Why the Firebox Is Built Differently, and Signs It Needs Repair",
+    metaTitle: "Fireplace Firebox, Firebrick and Mortar | RCC Masonry",
+    metaDescription:
+      "Why fireplace fireboxes use firebrick and refractory mortar, what heat does to ordinary masonry, and the warning signs that a firebox needs repair.",
+    excerpt:
+      "The brick box where the fire actually burns takes more punishment than any other masonry in your house. Here's how a firebox is supposed to be built, why firebrick and refractory mortar matter, and what to look for after a winter of fires.",
+    date: "December 31, 2026",
+    dateISO: "2026-12-31",
+    readTime: "7 min read",
+    heroImage: "/images/rcc_stone_fireplace.webp",
+  },
+  {
     slug: "rusty-steel-lintel-cracks-above-windows",
     category: "masonry",
     title: "Quick Fact: Rust Can Lift the Brick Above Your Windows",

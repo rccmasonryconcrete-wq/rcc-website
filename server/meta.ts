@@ -762,6 +762,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "fireplace-firebox-firebrick-refractory-mortar": {
+    title: "Inside Your Fireplace: Why the Firebox Is Built Differently",
+    description: "Why fireplace fireboxes use firebrick and refractory mortar, what heat does to ordinary masonry, and the warning signs that a firebox needs repair.",
+    datePublished: "2026-12-31",
+  },
   "rusty-steel-lintel-cracks-above-windows": {
     title: "Quick Fact: Rust Can Lift the Brick Above Your Windows",
     description: "Rust takes up about three times the space of the steel it came from. Why a rusting lintel cracks the brick over windows and doors, and what to look for.",

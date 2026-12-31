@@ -6,6 +6,116 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "fireplace-firebox-firebrick-refractory-mortar": {
+    faqItems: [
+      {
+        question: "What is a fireplace firebox?",
+        answer:
+          "The firebox is the part of a masonry fireplace where the fire burns: the hearth, the opening, the combustion chamber and the throat above it. Because it takes direct flame and heat, the Brick Industry Association recommends lining it with firebrick or other brick suited to the job and laying it with mortar made for high heat.",
+      },
+      {
+        question: "Can you use regular mortar inside a fireplace?",
+        answer:
+          "The Brick Industry Association's design note for fireplaces recommends refractory mortar meeting ASTM C199 (medium duty) in the combustion chamber, laid in thin joints. A Masonry magazine article on refractory mortar says older job-site mixes of fireclay and portland cement lose strength as they pass through about 600 to 800 degrees, which is why factory-made refractory mortar has become the accepted standard.",
+      },
+      {
+        question: "Why do the mortar joints in my firebox keep opening up?",
+        answer:
+          "Heat makes firebrick, steel and the surrounding masonry expand by different amounts, and repeated heating and cooling works on the joints. Thick joints, the wrong mortar, and parts like dampers and lintels mortared in tight with no room to expand all make it worse. The Brick Industry Association also notes that running a fire with glass doors closed can raise temperatures enough to break down firebox mortar joints early.",
+      },
+      {
+        question: "How often should a fireplace and chimney be inspected?",
+        answer:
+          "The Chimney Safety Institute of America points to NFPA 211, the national fire code standard for chimneys and fireplaces, which calls for chimneys and venting systems to be inspected every year. A more detailed inspection is recommended after a chimney fire, a storm or other event that may have caused damage, a change in fuel or appliance, and when a home is sold.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          The last night of the year is a busy one for fireplaces. While yours is getting its holiday workout, it's worth knowing that the brick box the fire sits in is built differently from every other piece of masonry in your house, and that it wears out in its own ways. Here's what's inside a well-built firebox, why the materials matter, and what to look for once the ashes cool.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What the Firebox Is</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The Brick Industry Association (BIA), whose technical notes are a standard reference for brick construction, describes the firebox as the working part of a fireplace: the <strong>hearth</strong> the fire sits on, the <strong>opening</strong> you look into, the <strong>combustion chamber</strong> (the back and side walls), and the <strong>throat</strong> above it, where smoke leaves for the damper and the chimney. Above the throat sits the smoke chamber, which funnels smoke into the flue.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Every part of that assembly faces heat, flame and the corrosive gases a wood fire gives off. The bricks on the face of your fireplace mostly see warm air. The bricks lining the combustion chamber see the fire itself. That's why the BIA treats them as a separate job with separate materials.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Firebrick: Brick Made for Heat</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The usual lining for a combustion chamber is <strong>firebrick</strong>, a refractory brick made to stand up to high temperatures and to sudden swings in temperature, which engineers call thermal shock. The BIA's fireplace design note calls for firebrick meeting ASTM C27 (low duty) and says the walls of the combustion chamber should be nominal 4-inch brick. Building codes allow the total wall to be thinner when it's lined with firebrick, because the lining does so much of the work.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The BIA also lists solid, weather-grade (Grade SW) building or face brick as an acceptable alternative in a wood-burning firebox, though it notes that ordinary brick may not be as durable there as firebrick. One thing it says not to use: salvaged brick, whose history and quality nobody can vouch for.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Refractory Mortar and Thin Joints</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The mortar holding that firebrick together matters as much as the brick. For the combustion chamber, the BIA recommends <strong>refractory mortar</strong> meeting ASTM C199 (medium duty), made mostly from fireclay with a binder, and it stresses that refractory mortar has to be laid in thin joints. Its construction note gives a preferred joint of about 1/16 to 3/16 of an inch for firebrick, specifically to cut down on heat movement and mortar joint deterioration. Even its fallback option, ordinary weather-grade brick with portland cement-lime mortar, caps joints at 1/2 inch.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Why not regular mortar? A refractory mortar article published by the Mason Contractors Association of America in <em>Masonry</em> magazine explains that the old job-site mixes of fireclay and portland cement break down and lose strength as they pass through roughly 600 to 800 degrees, and that factory-made refractory mortar is now the widely accepted standard. The same article draws a distinction worth knowing in a damp climate like ours: premixed refractory mortars that come in a pail are water soluble and can wash out even after drying, so the authors prefer the bagged, non-water-soluble kind in colder and wetter places and anywhere moisture can reach the joints.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Built to Move: Why Fireboxes Crack</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Every fire heats the firebox and every morning it cools again. Firebrick, ordinary brick and steel all expand by different amounts, and if the parts are locked together, something gives. The BIA's guidance is built around giving them room:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li>A <strong>1-inch air space</strong> between the firebrick lining and the surrounding brickwork, which may be filled with compressible, noncombustible insulation, so the hot inner box can move on its own.</li>
+          <li><strong>Dampers that are not mortared in solid</strong> at the ends, but set on a thin bed and wrapped with compressible material, because a damper that can't expand can crack the masonry around it.</li>
+          <li><strong>Steel lintels</strong> over the opening with room at their ends for the same reason. (Steel over openings has a way of causing trouble; our <Link href="/blog/rusty-steel-lintel-cracks-above-windows" className="text-primary font-semibold hover:underline">post on rusty lintels</Link> covers the outdoor version.)</li>
+          <li><strong>No fires for 30 days</strong> after a new firebox is built, so heat doesn't drive off the moisture the mortar needs to cure.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          How you use the fireplace counts too. The BIA warns that burning with glass doors closed can push temperatures in the combustion chamber higher, expand the doors and the steel lintel, and lead to early disintegration of the firebox mortar joints. And a fireplace is designed for wood: the BIA notes that fireboxes are not built for fuels that burn hotter than wood does.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">The Hearth in Front</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The floor of the firebox and the apron in front of it are part of the same safety system. The BIA summarizes the model building code rules this way: the inner hearth must be noncombustible and at least 4 inches thick, and the hearth extension must be noncombustible and run at least 16 inches in front of the opening and 8 inches past each side. For openings larger than 6 square feet, those numbers grow to 20 inches in front and 12 inches to each side. Your local code is the final word, but a hearth that's cracked, sunken or pulling away from the firebox is worth having looked at, since its whole job is to keep embers and heat away from the wood floor.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Signs Your Firebox Needs Attention</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          With the fire out and the firebox cool, take a flashlight and look for:
+        </p>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Open, crumbling or missing mortar joints</strong> between the firebricks, especially on the back wall where the fire is hottest.</li>
+          <li><strong>Firebricks that are cracked through, loose, or have pieces falling away</strong> from the face.</li>
+          <li><strong>Gaps where the firebox meets the hearth</strong> or the brick or stone surround.</li>
+          <li><strong>A damper that's rusted, warped or hard to open and close</strong>. Warped damper metal is one of the signs of a past chimney fire listed by the Chimney Safety Institute of America (CSIA).</li>
+          <li><strong>Water stains, rust or dampness</strong> inside the firebox, which point to water getting in from above, often through a cracked <Link href="/blog/chimney-crown-cracks-winter" className="text-primary font-semibold hover:underline">chimney crown</Link> or a missing cap.</li>
+          <li><strong>Cracked tiles, bits of liner or flaky, puffy creosote</strong> on the smoke shelf or hearth.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          That last one matters because many chimney fires go unnoticed. The CSIA says most of them are slow-burning fires that nobody sees, yet they can reach around 2,000 degrees, hot enough to melt mortar, crack flue tiles and damage the masonry around them.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Make It an Annual Habit</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          The CSIA points to NFPA 211, the national standard for chimneys and fireplaces, which says chimneys and venting systems should be inspected every year. A more detailed inspection is called for after a chimney fire, a storm or other event that may have caused damage, a change in fuel or appliance, or the sale of a house. Our <Link href="/blog/chimney-inspection-repair-schedule" className="text-primary font-semibold hover:underline">chimney inspection and repair schedule</Link> lays out what to check through the year.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Damaged firebrick and worn joints are repairable, and catching them early is far simpler than waiting until heat has reached the masonry behind them. Our winters add their own pressure: water that gets into a chimney freezes and thaws all season long, as our <Link href="/learn/freeze-thaw" className="text-primary font-semibold hover:underline">freeze-thaw explainer</Link> shows.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete builds and repairs <Link href="/masonry-fireplaces" className="text-primary font-semibold hover:underline">masonry fireplaces</Link> and handles <Link href="/chimney-repair" className="text-primary font-semibold hover:underline">chimney repair</Link> across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.gobrick.com/media/file/19-residential-fireplace-design.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 19: Residential Fireplace Design</a></li>
+          <li><a href="https://www.gobrick.com/media/file/19a-residential-fireplaces-details-and-construction.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Brick Industry Association, Technical Note 19A: Residential Fireplaces, Details and Construction</a></li>
+          <li><a href="https://www.masonrymagazine.com/blog/2012/11/27/refractory-mortar/" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Masonry magazine (Mason Contractors Association of America), Refractory Mortar</a></li>
+          <li><a href="https://www.csia.org/latest-news/levels-of-inspection" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Chimney Safety Institute of America, Levels of Inspection</a></li>
+          <li><a href="https://www.csia.org/latest-news/preventing-chimney-fires" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Chimney Safety Institute of America, Preventing Chimney Fires</a></li>
+        </ul>
+      </>
+    ),
+  },
   "rusty-steel-lintel-cracks-above-windows": {
     faqItems: [
       {
