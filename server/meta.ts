@@ -762,6 +762,11 @@ function buildStaticRoutes(): Record<string, RouteMeta> {
 const staticRoutes = buildStaticRoutes();
 
 const questionBlogMeta: Record<string, { title: string; description: string; datePublished: string }> = {
+  "radon-foundation-cracks-sealing": {
+    title: "Quick Fact: Sealing Foundation Cracks Won't Fix Radon on Its Own",
+    description: "January is Radon Action Month. Radon gets in through foundation cracks, but the EPA says sealing them alone has not been shown to lower radon reliably.",
+    datePublished: "2027-01-01",
+  },
   "fireplace-firebox-firebrick-refractory-mortar": {
     title: "Inside Your Fireplace: Why the Firebox Is Built Differently",
     description: "Why fireplace fireboxes use firebrick and refractory mortar, what heat does to ordinary masonry, and the warning signs that a firebox needs repair.",

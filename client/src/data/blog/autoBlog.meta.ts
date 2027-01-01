@@ -7,6 +7,20 @@ import type { BlogArticleMeta } from "@/data/blog/types";
 //   - an entry in questionBlogMeta in server/meta.ts (title, description, date)
 export const autoBlogMeta: BlogArticleMeta[] = [
   {
+    slug: "radon-foundation-cracks-sealing",
+    category: "masonry",
+    title: "Quick Fact: Sealing Foundation Cracks Won't Fix Radon on Its Own",
+    metaTitle: "Radon and Foundation Cracks: Is Sealing Enough? | RCC",
+    metaDescription:
+      "January is Radon Action Month. Radon gets in through foundation cracks, but the EPA says sealing them alone has not been shown to lower radon reliably.",
+    excerpt:
+      "January is Radon Action Month in Illinois. Radon gas gets into houses through foundation cracks and other openings, so it's natural to think patching them is the fix. The EPA says otherwise. Here's what sealing does and doesn't do, and where a test fits in.",
+    date: "January 1, 2027",
+    dateISO: "2027-01-01",
+    readTime: "3 min read",
+    heroImage: "/images/foundation_crack_repair.webp",
+  },
+  {
     slug: "fireplace-firebox-firebrick-refractory-mortar",
     category: "chimney",
     title: "Inside Your Fireplace: Why the Firebox Is Built Differently, and Signs It Needs Repair",

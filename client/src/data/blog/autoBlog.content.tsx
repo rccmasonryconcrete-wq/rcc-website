@@ -6,6 +6,71 @@ import type { ArticleBody } from "@/data/blog/types";
 // Follow the same markup and class names as concreteFacts.content.tsx.
 
 export const autoBlogContent: Record<string, ArticleBody> = {
+  "radon-foundation-cracks-sealing": {
+    faqItems: [
+      {
+        question: "Does sealing foundation cracks get rid of radon?",
+        answer:
+          "Not on its own. The U.S. Environmental Protection Agency says it does not recommend sealing alone to reduce radon, because by itself sealing has not been shown to lower radon levels significantly or consistently. Sealing is still a basic part of most radon reduction systems, because it limits how much radon flows in and helps the main system work better.",
+      },
+      {
+        question: "How does radon get into a house?",
+        answer:
+          "The EPA explains that the air pressure inside a home is usually lower than the pressure in the soil around the foundation, so the house acts like a vacuum and draws radon in through foundation cracks and other openings. Soil gas is the main source of high radon in U.S. homes. Radon can also come from well water and be released into the air during showering and other water use.",
+      },
+      {
+        question: "What radon level needs to be fixed?",
+        answer:
+          "The EPA recommends fixing a home when radon is confirmed at 4 picocuries per liter (pCi/L) or higher, based on one long-term test or the average of two short-term tests. It says homeowners may also want to consider fixing levels between 2 and 4 pCi/L.",
+      },
+      {
+        question: "Where can I get a radon test kit in Illinois?",
+        answer:
+          "The Illinois Emergency Management Agency and Office of Homeland Security (IEMA-OHS) says test kits are sold at most hardware and department stores, through the American Lung Association, and through the Illinois Radon HelpLine at 800-325-1245. It recommends starting with a short-term test, which usually takes 2 to 7 days, and calling the HelpLine for guidance if a result is at or above 4.0 pCi/L.",
+      },
+    ],
+    content: () => (
+      <>
+        <p className="text-lg text-slate-700 leading-relaxed mb-6">
+          January is National Radon Action Month, and Illinois uses it every year to remind homeowners to test. Here's a fact that catches a lot of people off guard: radon comes in through foundation cracks, but <strong>sealing those cracks alone is not considered a fix</strong>. That's not our opinion; it's the position of the U.S. Environmental Protection Agency (EPA).
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">How Radon Gets In</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          Radon is a radioactive gas that comes from the ground. You can't see it or smell it. The EPA's <em>Consumer's Guide to Radon Reduction</em> explains that the air pressure inside a house is usually a little lower than the pressure in the soil around the foundation. That difference makes the house act like a vacuum, pulling soil gas in through foundation cracks and other openings. The EPA names soil gas as the main source of high radon in American homes. Radon can also come from well water and escape into the air when the water is used.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          It's a serious health issue. Illinois emergency management officials estimate that more than 1,100 people in the state develop radon-related lung cancer each year.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Why Patching Cracks Isn't Enough</h2>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          If radon comes through cracks, closing the cracks sounds like the answer. The EPA says it doesn't recommend sealing alone because, by itself, sealing has not been shown to lower radon levels significantly or consistently. The reason is practical: it's hard to find every place radon is getting in, and hard to seal them all permanently. A foundation has many small openings, and the pressure that pulls gas inside is still there after you patch the ones you can see.
+        </p>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          That doesn't make sealing useless. The same EPA guide calls sealing cracks and openings <strong>a basic part of most radon reduction approaches</strong>, because it limits how much radon flows in and makes the main system more effective. The method the EPA calls the most common and usually the most reliable is <strong>active subslab suction</strong> (also called subslab depressurization), which pulls radon from under the floor and vents it outside before it can get in.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">What to Do This Winter</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><strong>Test first.</strong> IEMA-OHS recommends starting with a short-term test, which usually takes 2 to 7 days. Kits are sold at most hardware stores and through the Illinois Radon HelpLine at 800-325-1245.</li>
+          <li><strong>Know the number.</strong> The EPA recommends fixing a home when radon is confirmed at 4 pCi/L or higher, and says you may want to consider it between 2 and 4 pCi/L.</li>
+          <li><strong>Use a licensed radon professional</strong> for mitigation. Illinois officials direct homeowners with high results to the HelpLine for a follow-up test and a licensed mitigation professional.</li>
+          <li><strong>Still repair the cracks.</strong> Open cracks also let in water, and water plus our freeze-thaw winters make cracks grow. Our <Link href="/blog/foundation-crack-repair-guide" className="text-primary font-semibold hover:underline">foundation crack repair guide</Link> explains which cracks to watch.</li>
+        </ul>
+        <p className="text-slate-600 leading-relaxed mb-6">
+          RCC Masonry &amp; Concrete is a masonry and concrete contractor, not a radon mitigation company. We repair cracked and leaking foundation walls through our <Link href="/foundation-wall-crack-repair" className="text-primary font-semibold hover:underline">foundation wall crack repair</Link> and <Link href="/basement-waterproofing" className="text-primary font-semibold hover:underline">basement waterproofing</Link> services across <Link href="/service-area" className="text-primary font-semibold hover:underline">McHenry and Lake County, IL</Link>. <a href={QUOTE_FORM_URL} target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Request a free estimate</a> or call <a href="tel:224-441-5284" className="text-primary font-semibold hover:underline">(224) 441-5284</a>.
+        </p>
+
+        <h2 className="text-2xl font-black font-heading text-slate-900 mt-10 mb-4">Sources</h2>
+        <ul className="list-disc pl-6 text-slate-600 leading-relaxed mb-6 space-y-2">
+          <li><a href="https://www.epa.gov/sites/default/files/2016-12/documents/2016_consumers_guide_to_radon_reduction.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">U.S. Environmental Protection Agency, Consumer's Guide to Radon Reduction</a></li>
+          <li><a href="https://www.illinois.gov/content/dam/soi/en/web/illinois/iisnewsattachments/32093-011426-2026-01-14-iema-ohs-and-lung-assoc-radon-action-month-release.pdf.pdf" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Illinois Emergency Management Agency and Office of Homeland Security, Radon Action Month release (January 2026)</a></li>
+          <li><a href="https://iemaohs.illinois.gov/news/press-release.30808.html" target="_blank" rel="noopener noreferrer" className="text-primary font-semibold hover:underline">Illinois Emergency Management Agency and Office of Homeland Security, January Is National Radon Action Month (January 2025)</a></li>
+        </ul>
+      </>
+    ),
+  },
   "fireplace-firebox-firebrick-refractory-mortar": {
     faqItems: [
       {
